@@ -9,6 +9,9 @@ Sources (Texel 0.9.2 specs and families, see https://github.com/FlaminFoxxo/texe
   textures_src/armor/   -> RP/textures/models/armor/<name>.png   (shsky_<tier>_1 / _2)
 
 Family member ids use '-' (Texel's rule); output files use '_' to match Bedrock texture names.
+Hand-made PNGs placed directly in textures_src/<kind>/ are copied as they are and override a generated
+texture of the same name (an optional <name>.png.flipbook.json holds {"ticks_per_frame": n} for strips).
+Entity textures (RP/textures/entity/shsky/) are never touched by this script.
 Animated textures compile to a vertical strip; their Java .png.mcmeta is converted into an entry in
 RP/textures/flipbook_textures.json. The build fails if Texel reports any error.
 """
@@ -109,6 +112,14 @@ def main(argv: list[str]) -> int:
                         })
             for member, brief, palette, layout in briefs_of(doc):
                 briefs.append((kind, member.replace("-", "_"), brief, palette, layout))
+        # Hand-made PNGs (e.g. painted in Blockbench) sit next to the specs and win over generated ones.
+        for png in sorted(src_dir.glob("*.png")):
+            shutil.copyfile(png, dest / png.name)
+            written += 1
+            mcmeta = png.with_name(png.name + ".flipbook.json")
+            if mcmeta.is_file():
+                flipbooks.append({"flipbook_texture": f"{atlas_prefix}/{png.stem}", "atlas_tile": f"shsky:{png.stem}",
+                                  **json.loads(mcmeta.read_text())})
 
     (RP / "textures" / "flipbook_textures.json").write_text(json.dumps(flipbooks, indent=2) + "\n")
     write_briefs(briefs)
