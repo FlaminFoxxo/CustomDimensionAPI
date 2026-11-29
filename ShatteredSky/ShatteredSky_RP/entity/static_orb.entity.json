@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:static_orb",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/static_orb"
+      },
+      "geometry": {
+        "default": "geometry.shsky.static_orb"
+      },
+      "animations": {
+        "crackle": "animation.shsky.static_orb.crackle"
+      },
+      "scripts": {
+        "animate": [
+          "crackle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ]
+    }
+  }
+}

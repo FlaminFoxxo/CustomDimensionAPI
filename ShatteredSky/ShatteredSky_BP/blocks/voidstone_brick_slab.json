@@ -34,7 +34,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#1D1828",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -51,6 +50,7 @@
       },
       "minecraft:light_dampening": 0,
       "shsky:slab": {},
+      "minecraft:map_color": "#1D1828",
       "minecraft:loot": "loot_tables/shsky/blocks/voidstone_brick_slab.json"
     },
     "permutations": [

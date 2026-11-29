@@ -1,0 +1,99 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "shsky:skywhale": {
+        "volume": 1.0,
+        "pitch": [
+          0.4,
+          0.5
+        ],
+        "events": {
+          "ambient": "mob.dolphin.idle",
+          "hurt": "mob.dolphin.hurt",
+          "death": "mob.dolphin.death"
+        }
+      },
+      "shsky:gale_wisp": {
+        "volume": 0.8,
+        "pitch": [
+          1.2,
+          1.4
+        ],
+        "events": {
+          "ambient": "mob.breeze.idle_air",
+          "hurt": "mob.breeze.hurt",
+          "death": "mob.breeze.death"
+        }
+      },
+      "shsky:shardling": {
+        "volume": 0.8,
+        "pitch": [
+          1.4,
+          1.6
+        ],
+        "events": {
+          "hurt": "mob.irongolem.hit",
+          "death": "mob.irongolem.death",
+          "step": "mob.irongolem.walk"
+        }
+      },
+      "shsky:lumenari_sentinel": {
+        "volume": 1.0,
+        "pitch": [
+          0.8,
+          0.9
+        ],
+        "events": {
+          "hurt": "mob.irongolem.hit",
+          "death": "mob.irongolem.death"
+        }
+      },
+      "shsky:stormhawk": {
+        "volume": 0.9,
+        "pitch": [
+          0.8,
+          1.0
+        ],
+        "events": {
+          "ambient": "mob.parrot.idle",
+          "hurt": "mob.parrot.hurt",
+          "death": "mob.parrot.death"
+        }
+      },
+      "shsky:sunmoth": {
+        "volume": 0.4,
+        "pitch": [
+          1.4,
+          1.6
+        ],
+        "events": {
+          "hurt": "mob.bat.hurt",
+          "death": "mob.bat.death"
+        }
+      },
+      "shsky:tempest_colossus": {
+        "volume": 2.0,
+        "pitch": [
+          0.4,
+          0.5
+        ],
+        "events": {
+          "hurt": "mob.irongolem.hit",
+          "death": "mob.irongolem.death",
+          "step": "mob.irongolem.walk"
+        }
+      },
+      "shsky:storm_conduit": {
+        "volume": 1.0,
+        "pitch": [
+          1.0,
+          1.2
+        ],
+        "events": {
+          "hurt": "random.glass",
+          "death": "random.glass"
+        }
+      }
+    }
+  }
+}

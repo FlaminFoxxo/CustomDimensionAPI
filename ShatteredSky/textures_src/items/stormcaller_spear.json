@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "stormcaller_spear",
+  "layout": "item",
+  "description": "Stormcaller Spear: an Aurium shaft tipped with a Stormglass blade.",
+  "palette": {
+    "outline": "#141A36",
+    "hot": "#F2F7FF",
+    "accent": "#4F8CFF",
+    "gold": "#E3C25A"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        ".............###",
+        "............#hh#",
+        "...........#hha#",
+        "..........#haa#.",
+        ".........#aa##..",
+        "........#gg#....",
+        ".......#gg#.....",
+        "......#gg#......",
+        ".....#gg#.......",
+        "....#gg#........",
+        "...#gg#.........",
+        "..#gg#..........",
+        ".#gg#...........",
+        "#gg#............",
+        "#g#.............",
+        "##.............."
+      ]
+    }
+  ]
+}

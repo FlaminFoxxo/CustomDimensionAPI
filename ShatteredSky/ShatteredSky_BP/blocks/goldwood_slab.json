@@ -34,7 +34,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#C9A15A",
       "minecraft:sound": {
         "sound": "wood"
       },
@@ -51,6 +50,7 @@
       },
       "minecraft:light_dampening": 0,
       "shsky:slab": {},
+      "minecraft:map_color": "#C9A15A",
       "minecraft:flammable": {
         "catch_chance_modifier": 5,
         "destroy_chance_modifier": 20

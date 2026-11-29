@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:zephyr_fan"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "SES",
+      "E E",
+      "K K"
+    ],
+    "key": {
+      "S": {
+        "item": "shsky:sunmoth_silk"
+      },
+      "E": {
+        "item": "shsky:wind_essence"
+      },
+      "K": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "shsky:zephyr_fan",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:sunmoth_silk"
+      }
+    ]
+  }
+}

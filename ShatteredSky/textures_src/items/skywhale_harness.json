@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "skywhale_harness",
+  "layout": "item",
+  "description": "Skywhale Harness: a leather saddle with gold buckles and long straps.",
+  "palette": {
+    "outline": "#3E2A16",
+    "hot": "#C99A62",
+    "light": "#A87A44",
+    "mid": "#8A6234",
+    "dark": "#6A4826",
+    "gold": "#E3C25A"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "...##########...",
+        "..#hllllllllm#..",
+        ".#hllllllllllm#.",
+        ".#lllmmmmmmmmd#.",
+        ".#mg#######gmd#.",
+        "..#g#.....#g#...",
+        "..#g#.....#g#...",
+        "...#.......#....",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

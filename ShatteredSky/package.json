@@ -1,6 +1,6 @@
 {
   "name": "shattered-sky",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Shattered Sky - Minecraft Bedrock add-on (dev tooling only; nothing here ships in the packs).",
   "scripts": {

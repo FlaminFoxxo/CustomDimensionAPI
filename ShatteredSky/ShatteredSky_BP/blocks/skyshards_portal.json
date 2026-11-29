@@ -1,0 +1,71 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:skyshards_portal",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "shsky:axis": [
+          "x",
+          "z"
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:skyshards_portal.name",
+      "minecraft:destructible_by_mining": false,
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:skyshards_portal",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:sound": {
+        "sound": "glass"
+      },
+      "minecraft:tags": [],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:collision_box": false,
+      "minecraft:light_dampening": 0,
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:map_color": "#8FC8F0",
+      "minecraft:light_emission": 11
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('shsky:axis') == 'x'",
+        "components": {
+          "minecraft:transformation": {
+            "scale": [
+              1,
+              1,
+              0.125
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('shsky:axis') == 'z'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              0.125
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#4F8CFF",
       "minecraft:sound": {
         "sound": "deepslate"
       },
@@ -30,6 +29,7 @@
         "stone"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#4F8CFF",
       "minecraft:light_emission": 4,
       "shsky:ore": {
         "drop": "shsky:stormglass_shard",

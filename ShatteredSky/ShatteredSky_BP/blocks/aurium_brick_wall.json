@@ -28,7 +28,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#EAD38C",
       "minecraft:sound": {
         "sound": "metal"
       },
@@ -59,6 +58,7 @@
           16
         ]
       },
+      "minecraft:map_color": "#EAD38C",
       "minecraft:loot": "loot_tables/shsky/blocks/aurium_brick_wall.json"
     },
     "permutations": [

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "tempest_altar",
+  "layout": "block",
+  "description": "Tempest Altar: storm slate bound with bronze bands.",
+  "palette": {
+    "base": "#4A5268",
+    "bronze": "#B08A34"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "stone",
+      "seed": 5
+    },
+    {
+      "op": "rect",
+      "target": "block",
+      "y": 0,
+      "h": 2,
+      "color": "bronze"
+    },
+    {
+      "op": "rect",
+      "target": "block",
+      "y": 7,
+      "h": 2,
+      "color": "bronze"
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "jitter": 4,
+      "seed": 7
+    }
+  ]
+}

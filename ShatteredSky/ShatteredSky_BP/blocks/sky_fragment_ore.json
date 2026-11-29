@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#8FC8F0",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -30,6 +29,7 @@
         "stone"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#8FC8F0",
       "shsky:ore": {
         "drop": "shsky:sky_fragment",
         "xp": [

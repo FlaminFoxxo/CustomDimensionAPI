@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sky_pie",
+  "layout": "item",
+  "description": "Sky Pie: a golden-crusted pie dotted with cloudberries.",
+  "palette": {
+    "outline": "#6E4A20",
+    "crust": "#E8C27A",
+    "fruit": "#F2A43A",
+    "dark": "#B88A44"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "fruit",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "....########....",
+        "..##ccbccbcc##..",
+        ".#cccccccccccc#.",
+        ".#cbccccbccbcc#.",
+        ".#cccccccccccc#.",
+        "..#dddddddddd#..",
+        "...##########...",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

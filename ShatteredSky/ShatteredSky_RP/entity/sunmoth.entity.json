@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:sunmoth",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/sunmoth"
+      },
+      "geometry": {
+        "default": "geometry.shsky.sunmoth"
+      },
+      "animations": {
+        "flutter": "animation.shsky.sunmoth.flutter"
+      },
+      "scripts": {
+        "animate": [
+          "flutter"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#F5E6A8",
+        "overlay_color": "#E3C25A"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:cloudfluff",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:cloudfluff.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.3
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.3
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:cloudfluff",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:sound": {
+        "sound": "cloth"
+      },
+      "minecraft:tags": [],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#FFFFFF",
+      "minecraft:entity_fall_on": {
+        "min_fall_distance": 1
+      },
+      "shsky:cloudfluff": {}
+    }
+  }
+}

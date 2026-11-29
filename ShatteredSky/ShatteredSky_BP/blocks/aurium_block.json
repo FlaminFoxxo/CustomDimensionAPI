@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#E3C25A",
       "minecraft:sound": {
         "sound": "metal"
       },
@@ -30,6 +29,7 @@
         "metal"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#E3C25A",
       "minecraft:loot": "loot_tables/shsky/blocks/aurium_block.json"
     }
   }

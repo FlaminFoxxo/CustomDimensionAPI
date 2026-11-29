@@ -590,6 +590,15 @@ The full per-item balance table is a Phase 6 deliverable (`docs/BALANCE.md`). Th
 | 5 | Hollow Throne: generator, zones, Hollow Gate, gravity pads, collapsing platforms, Void Hunger, Star Anchor, 6 mobs, Gravekeeper, Starborn Maw, ending and sky heal, Hollow Lance, Starbreaker | The full endgame |
 | 6 | Fallen Shrine and meteor event, the structure blueprint tool with all structures, full journal content, trinkets, elixirs, balance pass, `BALANCE.md`, art briefs complete, packaging guide, testing checklist | A full playthrough |
 
+### 11.1 Phase 3 build notes (how the Skyshards were actually built)
+
+- **The Lumenari Skyway.** A 3-wide gold bridge at Y 120 runs east along z = 0 from the Arrival Plaza to the Tempest Arena (1,600 blocks), so the boss can be reached without flight. Structure sites keep clear of it.
+- **Structures are built by script** as their chunks generate (`worldgen/skyshards_gen.js`), not from `.mcstructure` files. The blueprint tool in Phase 6 can replace them without changing placement.
+- **Tempest Colossus changes:** the five phase-2 platforms are joined by stone spokes, not updrafts. When the shield drops, the Colossus crashes onto the centre platform so melee players can hit it during the 12 s stagger. The fight's lightning bolts are cosmetic for players in the arena; all boss damage is scripted and dealt by the Colossus, so armor applies and Grounded takes 10% off storm attacks rather than nullifying them. The fight resets after 30 s with nobody in the arena and returns the Storm Sigil.
+- **Journal chapters in Phase 3:** I (first Sky Fragment), II (Into the Blue), III (Updraft Rider, standing in for the Echo of the Archivist until Phase 6), IV (The Tempest Falls). V–VIII appear sealed.
+- **Deferred:** the Sky Temple wind-chime puzzle door and the Echoes (Phase 6); held 3D models for the spear and fan (icons for now); the Underglow Rift opened by the Colossus (Phase 4).
+- **Testing helpers:** `/shsky:kit skyshards` and `/shsky:goto <plaza|arena|sky_temple|wind_spire|sky_vault>` (cheats only).
+
 ---
 
 ## 12. Decisions I made that you may want to change

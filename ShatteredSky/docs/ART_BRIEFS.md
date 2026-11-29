@@ -10,11 +10,18 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 |---|---|---|---|
 | `charged_stormslate` | block | Charged Stormslate: storm slate split by electric cracks that pulse (4 frames). | base `#4A5268`, spark `#7FB8FF`, core `#F2F7FF` |
 | `chiseled_sunstone` | block | Chiseled Sunstone: a sun disc with rays carved into a framed sandstone-gold block. | base `#E2C98A`, carve `#B8924A`, gold `#FFD45A`, hot `#FFF4CC` |
+| `cloudberry_bush_0` | plant | Cloudberry bush. | leaf `#7DBE6A`, dark `#4E8A44`, fruit `#F2A43A`, ripe `#C0701E` |
+| `cloudberry_bush_1` | plant | Cloudberry bush. | leaf `#7DBE6A`, dark `#4E8A44`, fruit `#F2A43A`, ripe `#C0701E` |
+| `cloudberry_bush_2` | plant | Cloudberry bush. | leaf `#7DBE6A`, dark `#4E8A44`, fruit `#F2A43A`, ripe `#C0701E` |
+| `cloudberry_bush_3` | plant | Cloudberry bush. | leaf `#7DBE6A`, dark `#4E8A44`, fruit `#F2A43A`, ripe `#C0701E` |
+| `cloudfluff` | block | Cloudfluff: soft white cloud stuff with a faint blue shade. | base `#F8FBFF`, shade `#DCE8F4`, light `#FFFFFF` |
+| `crumbling_skystone` | block | Crumbling Skystone: pale Skystone webbed with deep cracks; the arena floor. | base `#B9B2A2`, crack `#5E574A` |
 | `glimmerite_cluster` | plant | Glimmerite Cluster: teal crystal spikes growing from the floor (cross model). | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD` |
 | `goldwood_leaves` | block | Goldwood Leaves: gold-yellow leaves with gaps (alpha-tested). | leaf `#E2B93B`, light `#F5DC6E`, dark `#B88A22` |
 | `goldwood_log` | block_column | Goldwood log: gold-brown bark with vertical streaks on the side, growth rings on the end. | bark `#8A6A3A`, ring `#C9A15A`, ringDark `#9C7A3E` |
 | `stripped_goldwood_log` | block_column | Goldwood log: gold-brown bark with vertical streaks on the side, growth rings on the end. | bark `#D9B26A`, ring `#E8C985`, ringDark `#C9A15A` |
 | `goldwood_planks` | block | Goldwood Planks: warm golden boards with dark seams. | wood `#C9A15A`, seam `#8A6A3A` |
+| `goldwood_sapling` | plant | Goldwood Sapling: a little golden tree. | leaf `#E2B93B`, light `#F5DC6E`, trunk `#8A6A3A` |
 | `aurium_ore` | block | Aurium Ore: gold-white flecks with a sky-blue glint in Skystone. | host `#CFC8B8`, ore `#F6E7A8`, oreMid `#E3C25A`, oreShadow `#9C7A2E`, glint `#8FC8F0`, hot `#FFFDF2` |
 | `sky_fragment_ore` | block | Sky Fragment Ore: pale sky glass rimmed with gold in stone; one white star. | host `#8A8A8A`, ore `#BFE6FF`, oreMid `#8FC8F0`, oreShadow `#B88A2E`, glint `#FFFFFF`, hot `#FFFDF2` |
 | `end_stone_sky_fragment_ore` | block | End Stone Sky Fragment Ore: sky glass with a violet rim in end stone. | host `#DCD8A2`, ore `#BFE6FF`, oreMid `#8FC8F0`, oreShadow `#7A3FD0`, glint `#FFFFFF`, hot `#FFFDF2` |
@@ -24,8 +31,11 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `raw_aurium_block` | block | Raw ore block: packed raw ore lumps. | base `#E3C25A`, light `#F6E7A8`, dark `#9C7A2E` |
 | `raw_rotsteel_block` | block | Raw ore block: packed raw ore lumps. | base `#6F7F4E`, light `#9AA872`, dark `#4E5A3A` |
 | `rotsteel_grate` | block | Rotsteel Grate: a corroded olive lattice with see-through gaps. | metal `#6F7F4E`, rot `#9B45B8` |
+| `sky_lantern` | block | Sky Lantern: a gold frame around warm glowing glass. | gold `#E3C25A`, glow `#FFF4CC`, core `#FFFFFF` |
 | `sky_soil` | block | Sky Soil: sandy beige-brown earth of the floating isles. | base `#B39A72`, light `#CDB892`, dark `#8C7452` |
+| `skybloom` | plant | Skybloom: a pale-gold star-shaped flower on a slim stem. | petal `#F6E7A8`, core `#FFFFFF`, stem `#7DBE6A`, dark `#5E9E50` |
 | `skygrass` | block_bottom_top | Skygrass: pale gold-green meadow grass over Sky Soil; the side shows a ragged grass fringe. | grass `#C3D27A`, grassLight `#E2E89C`, grassDark `#98AC52`, soil `#B39A72`, soilLight `#CDB892`, soilDark `#8C7452` |
+| `skyshards_portal` | block | Skyshards Portal: a swirl of sky blue and Lumenari gold (4 frames). | sky `#8FC8F0`, light `#DDF2FF`, gold `#F3DFA2` |
 | `starstone` | block | Starstone: Voidstone shot through with glowing white star specks. | base `#1D1828`, star `#FFFFFF`, glow `#C9C4FF` |
 | `skystone_bricks` | block | Running-bond bricks: lit top rows, shadowed bottoms, mortar a few steps darker. | base `#CFC8B8` |
 | `umbral_bricks` | block | Running-bond bricks: lit top rows, shadowed bottoms, mortar a few steps darker. | base `#3B4A53` |
@@ -47,7 +57,16 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `stormglass_block` | block | Storage block: the material in a raised double frame with a centre diamond. | base `#4F8CFF`, accent `#F2F7FF` |
 | `glimmerite_block` | block | Storage block: the material in a raised double frame with a centre diamond. | base `#3FE0D0`, accent `#7A3FD0` |
 | `voidglass_block` | block | Storage block: the material in a raised double frame with a centre diamond. | base `#2A2442`, accent `#FFFFFF` |
+| `storm_infuser` | block | Storm Infuser: an Aurium workbench etched with electric-blue circuits. | base `#E3C25A`, line `#4F8CFF` |
 | `stormglass_ore` | block | Stormglass Ore: electric-blue crystals in Stormslate whose cores flicker (4 frames). | host `#4A5268`, ore `#A9C8FF`, oreMid `#4F8CFF`, oreShadow `#2E4DA8`, glint `#C77DFF`, hot `#F2F7FF` |
+| `sunmoth_hive_full` | block | Sunmoth Hive side (full): the holes drip with Sunhoney. | wood `#C9A15A`, hole `#5E4416`, honey `#FFC93C` |
+| `sunmoth_hive_side` | block | Sunmoth Hive side: golden wood with round moth holes. | wood `#C9A15A`, hole `#5E4416`, honey `#FFC93C` |
+| `sunmoth_hive_top` | block | Sunmoth Hive top: concentric golden wood rings. | wood `#C9A15A`, ring `#9C7A3E` |
+| `tempest_altar` | block | Tempest Altar: storm slate bound with bronze bands. | base `#4A5268`, bronze `#B08A34` |
+| `updraft_vent_side` | block | Updraft Vent side: Skystone bricks banded with bronze. | base `#CFC8B8`, mortar `#8C8576`, bronze `#B08A34` |
+| `updraft_vent_top` | block | Updraft Vent top: a bronze grille over a glowing cyan shaft. | bronze `#B08A34`, dark `#5E4416`, wind `#9FE6F5` |
+| `vault_core` | block | Vault Core: a gold block with a carved sun that glows when the vault wakes. | base `#E3C25A`, carve `#9C7A2E`, glow `#FFF4CC` |
+| `wind_chime` | block | Wind Chime: polished Lumenari gold, used on the chime model. | base `#E3C25A` |
 
 ## Items
 
@@ -67,6 +86,10 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `glimmerite_chestplate` | item | Glimmerite chestplate: glowing teal crystal, violet accent. | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD`, accent `#7A3FD0`, handle `#3A4652`, handleDark `#1F2830` |
 | `voidglass_chestplate` | item | Voidglass chestplate: black glass with white star edges. | outline `#000000`, dark `#14101F`, mid `#2A2442`, light `#4E4775`, hot `#FFFFFF`, accent `#C9C4FF`, handle `#22202C`, handleDark `#0E0D14` |
 | `starforged_chestplate` | item | Starforged chestplate: white-gold metal, violet outline, gold star accent. | outline `#2A1450`, dark `#6B4FB8`, mid `#E8D9A0`, light `#FFF4CC`, hot `#FFFFFF`, accent `#FFC93C`, handle `#4A3A6E`, handleDark `#2A1F44` |
+| `cloudberry` | item | Cloudberry: golden-orange berries with a small green leaf. | outline `#6E3A10`, hot `#FFF2B0`, fruit `#F2A43A`, dark `#C0701E`, gold `#7DBE6A` |
+| `drift_scale` | item | Drift Scale: a cream whale scale with a sky-blue sheen. | outline `#8A7A5A`, hot `#FFFDF2`, light `#F2E8D0`, mid `#D8C9A8`, dark `#B0A07E`, accent `#8FC8F0` |
+| `eye_of_the_tempest` | item | Eye of the Tempest: a slate eye with a storm-blue iris that never blinks. | outline `#1A1F2C`, light `#5E6678`, accent `#4F8CFF`, white `#E8F4FF`, black `#05070C` |
+| `featherfall_charm` | item | Featherfall Charm: a gold pendant holding a pale Sunmoth-silk feather. | outline `#5E4416`, gold `#E3C25A`, light `#FFF4CC`, mid `#F5E6A8` |
 | `aurium_helmet` | item | Aurium helmet: pale gold-white metal, sky-blue accent. | outline `#5E4416`, dark `#B08A34`, mid `#E3C25A`, light `#F6E7A8`, hot `#FFFDF2`, accent `#8FC8F0`, handle `#8A6A3A`, handleDark `#5E4422` |
 | `glimmerite_helmet` | item | Glimmerite helmet: glowing teal crystal, violet accent. | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD`, accent `#7A3FD0`, handle `#3A4652`, handleDark `#1F2830` |
 | `voidglass_helmet` | item | Voidglass helmet: black glass with white star edges. | outline `#000000`, dark `#14101F`, mid `#2A2442`, light `#4E4775`, hot `#FFFFFF`, accent `#C9C4FF`, handle `#22202C`, handleDark `#0E0D14` |
@@ -82,6 +105,7 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `glimmerite_leggings` | item | Glimmerite leggings: glowing teal crystal, violet accent. | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD`, accent `#7A3FD0`, handle `#3A4652`, handleDark `#1F2830` |
 | `voidglass_leggings` | item | Voidglass leggings: black glass with white star edges. | outline `#000000`, dark `#14101F`, mid `#2A2442`, light `#4E4775`, hot `#FFFFFF`, accent `#C9C4FF`, handle `#22202C`, handleDark `#0E0D14` |
 | `starforged_leggings` | item | Starforged leggings: white-gold metal, violet outline, gold star accent. | outline `#2A1450`, dark `#6B4FB8`, mid `#E8D9A0`, light `#FFF4CC`, hot `#FFFFFF`, accent `#FFC93C`, handle `#4A3A6E`, handleDark `#2A1F44` |
+| `lumenari_journal` | item | Lumenari Journal: a violet leather book with a gold star on the cover. | outline `#1F1440`, cover `#4A3A8E`, gold `#FFD45A`, white `#F2E8D0` |
 | `aurium_pickaxe` | item | Aurium pickaxe: pale gold-white metal, sky-blue accent. | outline `#5E4416`, dark `#B08A34`, mid `#E3C25A`, light `#F6E7A8`, hot `#FFFDF2`, accent `#8FC8F0`, handle `#8A6A3A`, handleDark `#5E4422` |
 | `glimmerite_pickaxe` | item | Glimmerite pickaxe: glowing teal crystal, violet accent. | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD`, accent `#7A3FD0`, handle `#3A4652`, handleDark `#1F2830` |
 | `rotsteel_pickaxe` | item | Rotsteel pickaxe: corrupted olive metal, violet rot accent. | outline `#211A28`, dark `#4E5A3A`, mid `#6F7F4E`, light `#9AA872`, hot `#C9D19A`, accent `#9B45B8`, handle `#4A3A33`, handleDark `#2E231F` |
@@ -89,6 +113,8 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `starforged_pickaxe` | item | Starforged pickaxe: white-gold metal, violet outline, gold star accent. | outline `#2A1450`, dark `#6B4FB8`, mid `#E8D9A0`, light `#FFF4CC`, hot `#FFFFFF`, accent `#FFC93C`, handle `#4A3A6E`, handleDark `#2A1F44` |
 | `raw_aurium` | item | Raw Aurium: gold-white nugget lump. | outline `#5E4416`, dark `#B08A34`, mid `#E3C25A`, light `#F6E7A8`, hot `#FFFDF2`, accent `#8FC8F0` |
 | `raw_rotsteel` | item | Raw Rotsteel: olive lump with violet rot. | outline `#211A28`, dark `#4E5A3A`, mid `#6F7F4E`, light `#9AA872`, hot `#C9D19A`, accent `#9B45B8` |
+| `realm_compass` | item | Realm Compass: a gold compass whose blue needle points to Lumenari ruins. | outline `#5E4416`, gold `#E3C25A`, white `#F2E8D0`, accent `#7FB8FF`, needle `#B08A34` |
+| `sentinel_core` | item | Sentinel Core: a glowing blue crystal heart in a gold Lumenari setting. | outline `#5E4416`, gold `#E3C25A`, accent `#8FC8F0`, hot `#F2FAFF` |
 | `stormglass_shard` | item | Stormglass Shard: electric blue with a violet core. | outline `#141A36`, dark `#2E4DA8`, mid `#4F8CFF`, light `#A9C8FF`, hot `#F2F7FF`, accent `#C77DFF` |
 | `glimmerite_shard` | item | Glimmerite Shard: glowing teal with a violet core. | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD`, accent `#7A3FD0` |
 | `voidglass_shard` | item | Voidglass Shard: black glass with a white star edge. | outline `#000000`, dark `#14101F`, mid `#2A2442`, light `#4E4775`, hot `#FFFFFF`, accent `#C9C4FF` |
@@ -98,7 +124,15 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `voidglass_shovel` | item | Voidglass shovel: black glass with white star edges. | outline `#000000`, dark `#14101F`, mid `#2A2442`, light `#4E4775`, hot `#FFFFFF`, accent `#C9C4FF`, handle `#22202C`, handleDark `#0E0D14` |
 | `starforged_shovel` | item | Starforged shovel: white-gold metal, violet outline, gold star accent. | outline `#2A1450`, dark `#6B4FB8`, mid `#E8D9A0`, light `#FFF4CC`, hot `#FFFFFF`, accent `#FFC93C`, handle `#4A3A6E`, handleDark `#2A1F44` |
 | `sky_fragment` | item | Sky Fragment: a shard of pale sky glass rimmed in Lumenari gold, one star caught inside. | outline `#B88A2E`, hot `#FFFFFF`, light `#BFE6FF`, mid `#8FC8F0`, dark `#5B8FC4`, accent `#FFE9A8` |
+| `sky_pie` | item | Sky Pie: a golden-crusted pie dotted with cloudberries. | outline `#6E4A20`, crust `#E8C27A`, fruit `#F2A43A`, dark `#B88A44` |
+| `skywhale_harness` | item | Skywhale Harness: a leather saddle with gold buckles and long straps. | outline `#3E2A16`, hot `#C99A62`, light `#A87A44`, mid `#8A6234`, dark `#6A4826`, gold `#E3C25A` |
 | `starheart` | item | Starheart: a white-gold star core inside a cracked violet shell. | outline `#2A1450`, shell `#6B4FB8`, gold `#FFC93C`, white `#FFFFFF` |
+| `storm_core` | item | Storm Core: a crackling blue-white sphere of bottled storm. | outline `#141A36`, hot `#E8F4FF`, accent `#4F8CFF`, white `#FFFFFF`, mid `#2E4DA8`, dark `#1B2A66` |
+| `storm_feather` | item | Storm Feather: a slate-grey falcon feather with an electric-blue tip. | outline `#2A2F3C`, light `#AEB6C6`, mid `#7E8698`, dark `#5E6678`, accent `#7FB8FF`, handle `#E8E2D0` |
+| `storm_sigil` | item | Storm Sigil: a gold disc cut with an electric-blue lightning bolt. | outline `#5E4416`, gold `#E3C25A`, dark `#B08A34`, accent `#7FB8FF` |
+| `stormcaller_spear` | item | Stormcaller Spear: an Aurium shaft tipped with a Stormglass blade. | outline `#141A36`, hot `#F2F7FF`, accent `#4F8CFF`, gold `#E3C25A` |
+| `sunhoney_bottle` | item | Sunhoney Bottle: a glass bottle of glowing golden honey. | outline `#5E4416`, white `#E8F4FF`, honey `#FFC93C`, hot `#FFF2B0`, dark `#D9921E`, handle `#8A6A3A` |
+| `sunmoth_silk` | item | Sunmoth Silk: a pale-gold skein of glimmering thread. | outline `#8A6A3A`, hot `#FFFDF2`, light `#F5E6A8`, mid `#E3C25A`, dark `#B08A34` |
 | `aurium_sword` | item | Aurium sword: pale gold-white metal, sky-blue accent. | outline `#5E4416`, dark `#B08A34`, mid `#E3C25A`, light `#F6E7A8`, hot `#FFFDF2`, accent `#8FC8F0`, handle `#8A6A3A`, handleDark `#5E4422` |
 | `glimmerite_sword` | item | Glimmerite sword: glowing teal crystal, violet accent. | outline `#0B3B3A`, dark `#1F8C86`, mid `#3FE0D0`, light `#9FF5EC`, hot `#EFFFFD`, accent `#7A3FD0`, handle `#3A4652`, handleDark `#1F2830` |
 | `rotsteel_sword` | item | Rotsteel sword: corrupted olive metal, violet rot accent. | outline `#211A28`, dark `#4E5A3A`, mid `#6F7F4E`, light `#9AA872`, hot `#C9D19A`, accent `#9B45B8`, handle `#4A3A33`, handleDark `#2E231F` |
@@ -106,6 +140,9 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `starforged_sword` | item | Starforged sword: white-gold metal, violet outline, gold star accent. | outline `#2A1450`, dark `#6B4FB8`, mid `#E8D9A0`, light `#FFF4CC`, hot `#FFFFFF`, accent `#FFC93C`, handle `#4A3A6E`, handleDark `#2A1F44` |
 | `void_upgrade_template` | item | Void Upgrade Template: a dark smithing tablet carved with a white star. | outline `#0B0716`, light `#4E4775`, mid `#2A2442`, dark `#14101F`, hot `#E8E6FF`, accent `#FFFFFF` |
 | `voidglass_plate` | item | Voidglass Plate: a black glass tablet framed white, scattered star specks. | outline `#000000`, dark `#14101F`, mid `#2A2442`, light `#4E4775`, hot `#FFFFFF`, accent `#C9C4FF` |
+| `wind_crystal` | item | Wind Crystal: a tall cyan crystal with a hollow swirl of wind inside. | outline `#2E6F80`, hot `#FFFFFF`, light `#BDEBF7`, mid `#6FD0E8`, dark `#3A9AB8`, accent `#E8FBFF` |
+| `wind_essence` | item | Wind Essence: a small white-cyan cloud puff trailing wind strokes. | outline `#6FA7C0`, hot `#FFFFFF`, light `#E8FBFF`, mid `#BDEBF7`, dark `#8FCBE0`, accent `#9FE6F5` |
+| `zephyr_fan` | item | Zephyr Fan: an open folding fan of Sunmoth silk with cyan wind ribs on a Goldwood handle. | outline `#5E4416`, light `#F5E6A8`, mid `#6FD0E8`, handle `#8A6A3A` |
 
 ## Worn armor (64×32, Bedrock humanoid armor layout)
 

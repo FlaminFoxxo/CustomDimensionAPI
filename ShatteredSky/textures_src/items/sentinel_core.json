@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sentinel_core",
+  "layout": "item",
+  "description": "Sentinel Core: a glowing blue crystal heart in a gold Lumenari setting.",
+  "palette": {
+    "outline": "#5E4416",
+    "gold": "#E3C25A",
+    "accent": "#8FC8F0",
+    "hot": "#F2FAFF"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        ".......##.......",
+        "......#gg#......",
+        ".....#gaag#.....",
+        "....#gahhag#....",
+        "...#gahhhhag#...",
+        "...#gaahhaag#...",
+        "....#gaaaag#....",
+        ".....#gaag#.....",
+        "......#gg#......",
+        ".......##.......",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

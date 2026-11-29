@@ -1,0 +1,41 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:shardling",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/shardling",
+        "storm": "textures/entity/shsky/shardling_storm"
+      },
+      "geometry": {
+        "default": "geometry.shsky.shardling"
+      },
+      "animations": {
+        "walk": "animation.shsky.shardling.walk",
+        "idle": "animation.shsky.shardling.idle",
+        "curl": "animation.shsky.shardling.curl",
+        "roll": "animation.shsky.shardling.roll",
+        "look_at_target": "animation.common.look_at_target"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "q.modified_move_speed"
+          },
+          "idle",
+          "look_at_target"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.shardling"
+      ],
+      "spawn_egg": {
+        "base_color": "#CFC8B8",
+        "overlay_color": "#F6E7A8"
+      }
+    }
+  }
+}

@@ -23,7 +23,6 @@
           "face_dimming": false
         }
       },
-      "minecraft:map_color": "#3FE0D0",
       "minecraft:sound": {
         "sound": "amethyst_cluster"
       },
@@ -45,6 +44,7 @@
         ]
       },
       "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#3FE0D0",
       "minecraft:light_emission": 8,
       "shsky:ore": {
         "drop": "shsky:glimmerite_shard",

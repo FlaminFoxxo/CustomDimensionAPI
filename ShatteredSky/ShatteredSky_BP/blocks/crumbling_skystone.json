@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:crumbling_skystone",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:crumbling_skystone.name",
+      "minecraft:destructible_by_mining": false,
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:crumbling_skystone",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:sound": {
+        "sound": "stone"
+      },
+      "minecraft:tags": [
+        "stone"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#B9B2A2"
+    }
+  }
+}

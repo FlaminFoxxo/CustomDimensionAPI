@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:gale_wisp",
+      "materials": {
+        "default": "entity_alphablend"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/gale_wisp"
+      },
+      "geometry": {
+        "default": "geometry.shsky.gale_wisp"
+      },
+      "animations": {
+        "float": "animation.shsky.gale_wisp.float",
+        "attack": "animation.shsky.gale_wisp.attack"
+      },
+      "scripts": {
+        "animate": [
+          "float"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#E8FBFF",
+        "overlay_color": "#FFD45A"
+      }
+    }
+  }
+}

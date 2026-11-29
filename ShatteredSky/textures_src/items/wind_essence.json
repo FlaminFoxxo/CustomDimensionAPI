@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "wind_essence",
+  "layout": "item",
+  "description": "Wind Essence: a small white-cyan cloud puff trailing wind strokes.",
+  "palette": {
+    "outline": "#6FA7C0",
+    "hot": "#FFFFFF",
+    "light": "#E8FBFF",
+    "mid": "#BDEBF7",
+    "dark": "#8FCBE0",
+    "accent": "#9FE6F5"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        ".....###........",
+        "....#hhl#.###...",
+        "...#hllll#hll#..",
+        "..#hlllllllllm#.",
+        ".#hlllllllllmmm#",
+        ".#lllllllllmmmd#",
+        "..#mmmmmmmmmdd#.",
+        "...##########...",
+        "................",
+        "..aaaa..aaa.....",
+        "......aaa..aaaa.",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "shsky:shardling",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "shsky:storm": {
+        "minecraft:variant": {
+          "value": 1
+        },
+        "minecraft:loot": {
+          "table": "loot_tables/shsky/entities/shardling_storm.json"
+        }
+      },
+      "shsky:angry": {
+        "minecraft:behavior.nearest_attackable_target": {
+          "priority": 2,
+          "must_see": false,
+          "reselect_targets": true,
+          "within_radius": 16,
+          "entity_types": [
+            {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "player"
+              },
+              "max_dist": 16
+            }
+          ]
+        },
+        "minecraft:timer": {
+          "looping": false,
+          "time": 20,
+          "time_down_event": {
+            "event": "shsky:calm",
+            "target": "self"
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "shsky_shardling",
+          "monster",
+          "mob"
+        ]
+      },
+      "minecraft:health": {
+        "value": 30,
+        "max": 30
+      },
+      "minecraft:physics": {},
+      "minecraft:movement": {
+        "value": 0.2
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_damage_blocks": true,
+        "avoid_water": true
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:collision_box": {
+        "width": 1.0,
+        "height": 1.2
+      },
+      "minecraft:attack": {
+        "damage": 6
+      },
+      "minecraft:variant": {
+        "value": 0
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.5
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": "no"
+          },
+          {
+            "cause": "projectile",
+            "damage_multiplier": 0.5
+          }
+        ]
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1,
+        "alert_same_type": true
+      },
+      "minecraft:behavior.ram_attack": {
+        "priority": 2,
+        "run_speed": 0.6,
+        "ram_speed": 1.6,
+        "min_ram_distance": 4,
+        "ram_distance": 8,
+        "knockback_force": 2.0,
+        "knockback_height": 0.1,
+        "cooldown_range": [
+          8,
+          16
+        ],
+        "on_start": [
+          {
+            "event": "shsky:roll_start",
+            "target": "self"
+          }
+        ]
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 3,
+        "speed_multiplier": 1.1,
+        "track_target": true
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 6,
+        "speed_multiplier": 0.8
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 7,
+        "look_distance": 8
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 8
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {
+          "min_distance": 48,
+          "max_distance": 96
+        }
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/shsky/entities/shardling.json"
+      }
+    },
+    "events": {
+      "shsky:become_storm": {
+        "add": {
+          "component_groups": [
+            "shsky:storm"
+          ]
+        }
+      },
+      "shsky:anger": {
+        "add": {
+          "component_groups": [
+            "shsky:angry"
+          ]
+        }
+      },
+      "shsky:calm": {
+        "remove": {
+          "component_groups": [
+            "shsky:angry"
+          ]
+        }
+      },
+      "shsky:roll_start": {},
+      "minecraft:entity_spawned": {}
+    }
+  }
+}

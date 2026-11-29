@@ -1,0 +1,45 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:stormhawk",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/stormhawk"
+      },
+      "geometry": {
+        "default": "geometry.shsky.stormhawk"
+      },
+      "animations": {
+        "fly": "animation.shsky.stormhawk.fly",
+        "glide": "animation.shsky.stormhawk.glide",
+        "dive": "animation.shsky.stormhawk.dive",
+        "perch": "animation.shsky.stormhawk.perch",
+        "look_at_target": "animation.common.look_at_target"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "fly": "!q.is_on_ground && q.modified_move_speed > 0.1"
+          },
+          {
+            "glide": "!q.is_on_ground && q.modified_move_speed <= 0.1"
+          },
+          {
+            "perch": "q.is_on_ground"
+          },
+          "look_at_target"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#5E6678",
+        "overlay_color": "#7FB8FF"
+      }
+    }
+  }
+}

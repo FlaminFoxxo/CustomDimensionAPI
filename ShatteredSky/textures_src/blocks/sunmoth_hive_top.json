@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sunmoth_hive_top",
+  "layout": "block",
+  "description": "Sunmoth Hive top: concentric golden wood rings.",
+  "palette": {
+    "wood": "#C9A15A",
+    "ring": "#9C7A3E"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "wood",
+      "kind": "wood",
+      "seed": 5
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "r": "ring"
+      },
+      "rows": [
+        "................",
+        ".rrrrrrrrrrrrrr.",
+        ".r............r.",
+        ".r.rrrrrrrrrr.r.",
+        ".r.r........r.r.",
+        ".r.r.rrrrrr.r.r.",
+        ".r.r.r....r.r.r.",
+        ".r.r.r....r.r.r.",
+        ".r.r.r....r.r.r.",
+        ".r.r.r....r.r.r.",
+        ".r.r.rrrrrr.r.r.",
+        ".r.r........r.r.",
+        ".r.rrrrrrrrrr.r.",
+        ".r............r.",
+        ".rrrrrrrrrrrrrr.",
+        "................"
+      ]
+    }
+  ]
+}

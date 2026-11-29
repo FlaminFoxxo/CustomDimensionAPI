@@ -1,0 +1,44 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:cloudberry",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:cloudberry",
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation_modifier": 0.6,
+        "can_always_eat": false
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:use_modifiers": {
+        "use_duration": 1.0,
+        "movement_modifier": 0.35
+      },
+      "shsky:food": {
+        "effects": [
+          [
+            "slow_falling",
+            40,
+            0
+          ]
+        ],
+        "cure": []
+      },
+      "minecraft:block_placer": {
+        "block": "shsky:cloudberry_bush",
+        "use_on": [
+          "shsky:skygrass",
+          "shsky:sky_soil",
+          "minecraft:grass_block",
+          "minecraft:dirt"
+        ]
+      }
+    }
+  }
+}

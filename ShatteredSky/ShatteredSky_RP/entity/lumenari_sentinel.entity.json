@@ -1,0 +1,45 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:lumenari_sentinel",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/lumenari_sentinel"
+      },
+      "geometry": {
+        "default": "geometry.shsky.lumenari_sentinel"
+      },
+      "animations": {
+        "dormant": "animation.shsky.lumenari_sentinel.dormant",
+        "awaken": "animation.shsky.lumenari_sentinel.awaken",
+        "float": "animation.shsky.lumenari_sentinel.float",
+        "thrust": "animation.shsky.lumenari_sentinel.thrust",
+        "pulse": "animation.shsky.lumenari_sentinel.pulse",
+        "look_at_target": "animation.common.look_at_target"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "dormant": "!q.property('shsky:awake')"
+          },
+          {
+            "float": "q.property('shsky:awake')"
+          },
+          {
+            "look_at_target": "q.property('shsky:awake')"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#EDE8DC",
+        "overlay_color": "#8FC8F0"
+      }
+    }
+  }
+}

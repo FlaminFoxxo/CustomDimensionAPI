@@ -1,0 +1,47 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "updraft_vent_side",
+  "layout": "block",
+  "description": "Updraft Vent side: Skystone bricks banded with bronze.",
+  "palette": {
+    "base": "#CFC8B8",
+    "mortar": "#8C8576",
+    "bronze": "#B08A34"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "stone",
+      "seed": 8
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "m": "mortar",
+        "b": "bronze"
+      },
+      "rows": [
+        "bbbbbbbbbbbbbbbb",
+        "bbbbbbbbbbbbbbbb",
+        "mmmmmmmmmmmmmmmm",
+        "m.......m.......",
+        "m.......m.......",
+        "mmmmmmmmmmmmmmmm",
+        "....m.......m...",
+        "....m.......m...",
+        "mmmmmmmmmmmmmmmm",
+        "m.......m.......",
+        "m.......m.......",
+        "mmmmmmmmmmmmmmmm",
+        "....m.......m...",
+        "....m.......m...",
+        "bbbbbbbbbbbbbbbb",
+        "bbbbbbbbbbbbbbbb"
+      ]
+    }
+  ]
+}

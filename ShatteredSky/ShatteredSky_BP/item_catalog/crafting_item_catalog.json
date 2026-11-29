@@ -49,7 +49,8 @@
               "shsky:stripped_goldwood_log",
               "shsky:goldwood_planks",
               "shsky:goldwood_stairs",
-              "shsky:goldwood_slab"
+              "shsky:goldwood_slab",
+              "shsky:goldwood_sapling"
             ]
           },
           {
@@ -114,6 +115,21 @@
               "shsky:rotsteel_grate",
               "shsky:voidglass_block"
             ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:sky_lantern",
+              "name": "shsky:itemGroup.name.skyshards_decor"
+            },
+            "items": [
+              "shsky:updraft_vent",
+              "shsky:cloudfluff",
+              "shsky:wind_chime",
+              "shsky:sky_lantern",
+              "shsky:skybloom",
+              "shsky:sunmoth_hive",
+              "shsky:storm_infuser"
+            ]
           }
         ]
       },
@@ -173,7 +189,23 @@
               "shsky:voidglass_plate",
               "shsky:starheart",
               "shsky:starheart_shard",
-              "shsky:void_upgrade_template"
+              "shsky:void_upgrade_template",
+              "shsky:wind_essence",
+              "shsky:storm_feather",
+              "shsky:sunmoth_silk",
+              "shsky:drift_scale",
+              "shsky:sentinel_core"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:cloudberry",
+              "name": "shsky:itemGroup.name.food"
+            },
+            "items": [
+              "shsky:cloudberry",
+              "shsky:sunhoney_bottle",
+              "shsky:sky_pie"
             ]
           }
         ]
@@ -258,6 +290,24 @@
               "shsky:starforged_chestplate",
               "shsky:starforged_leggings",
               "shsky:starforged_boots"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:wind_crystal",
+              "name": "shsky:itemGroup.name.skyshards_relics"
+            },
+            "items": [
+              "shsky:storm_sigil",
+              "shsky:storm_core",
+              "shsky:wind_crystal",
+              "shsky:realm_compass",
+              "shsky:lumenari_journal",
+              "shsky:skywhale_harness",
+              "shsky:featherfall_charm",
+              "shsky:eye_of_the_tempest",
+              "shsky:stormcaller_spear",
+              "shsky:zephyr_fan"
             ]
           }
         ]

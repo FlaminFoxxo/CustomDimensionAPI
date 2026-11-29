@@ -28,7 +28,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#2FA79D",
       "minecraft:sound": {
         "sound": "amethyst_block"
       },
@@ -58,6 +57,7 @@
           16
         ]
       },
+      "minecraft:map_color": "#2FA79D",
       "minecraft:light_emission": 10,
       "minecraft:loot": "loot_tables/shsky/blocks/glimmerite_brick_wall.json"
     },

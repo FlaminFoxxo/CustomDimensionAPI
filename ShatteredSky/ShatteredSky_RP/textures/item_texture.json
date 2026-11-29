@@ -35,6 +35,18 @@
     "shsky:aurium_sword": {
       "textures": "textures/items/shsky/aurium_sword"
     },
+    "shsky:cloudberry": {
+      "textures": "textures/items/shsky/cloudberry"
+    },
+    "shsky:drift_scale": {
+      "textures": "textures/items/shsky/drift_scale"
+    },
+    "shsky:eye_of_the_tempest": {
+      "textures": "textures/items/shsky/eye_of_the_tempest"
+    },
+    "shsky:featherfall_charm": {
+      "textures": "textures/items/shsky/featherfall_charm"
+    },
     "shsky:glimmerite_axe": {
       "textures": "textures/items/shsky/glimmerite_axe"
     },
@@ -65,11 +77,17 @@
     "shsky:glimmerite_sword": {
       "textures": "textures/items/shsky/glimmerite_sword"
     },
+    "shsky:lumenari_journal": {
+      "textures": "textures/items/shsky/lumenari_journal"
+    },
     "shsky:raw_aurium": {
       "textures": "textures/items/shsky/raw_aurium"
     },
     "shsky:raw_rotsteel": {
       "textures": "textures/items/shsky/raw_rotsteel"
+    },
+    "shsky:realm_compass": {
+      "textures": "textures/items/shsky/realm_compass"
     },
     "shsky:refined_glimmerite": {
       "textures": "textures/items/shsky/refined_glimmerite"
@@ -86,8 +104,17 @@
     "shsky:rotsteel_sword": {
       "textures": "textures/items/shsky/rotsteel_sword"
     },
+    "shsky:sentinel_core": {
+      "textures": "textures/items/shsky/sentinel_core"
+    },
     "shsky:sky_fragment": {
       "textures": "textures/items/shsky/sky_fragment"
+    },
+    "shsky:sky_pie": {
+      "textures": "textures/items/shsky/sky_pie"
+    },
+    "shsky:skywhale_harness": {
+      "textures": "textures/items/shsky/skywhale_harness"
     },
     "shsky:starforged_axe": {
       "textures": "textures/items/shsky/starforged_axe"
@@ -122,8 +149,26 @@
     "shsky:starheart_shard": {
       "textures": "textures/items/shsky/starheart_shard"
     },
+    "shsky:storm_core": {
+      "textures": "textures/items/shsky/storm_core"
+    },
+    "shsky:storm_feather": {
+      "textures": "textures/items/shsky/storm_feather"
+    },
+    "shsky:storm_sigil": {
+      "textures": "textures/items/shsky/storm_sigil"
+    },
+    "shsky:stormcaller_spear": {
+      "textures": "textures/items/shsky/stormcaller_spear"
+    },
     "shsky:stormglass_shard": {
       "textures": "textures/items/shsky/stormglass_shard"
+    },
+    "shsky:sunhoney_bottle": {
+      "textures": "textures/items/shsky/sunhoney_bottle"
+    },
+    "shsky:sunmoth_silk": {
+      "textures": "textures/items/shsky/sunmoth_silk"
     },
     "shsky:void_upgrade_template": {
       "textures": "textures/items/shsky/void_upgrade_template"
@@ -160,6 +205,15 @@
     },
     "shsky:voidglass_sword": {
       "textures": "textures/items/shsky/voidglass_sword"
+    },
+    "shsky:wind_crystal": {
+      "textures": "textures/items/shsky/wind_crystal"
+    },
+    "shsky:wind_essence": {
+      "textures": "textures/items/shsky/wind_essence"
+    },
+    "shsky:zephyr_fan": {
+      "textures": "textures/items/shsky/zephyr_fan"
     }
   }
 }

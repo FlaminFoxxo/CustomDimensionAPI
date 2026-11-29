@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#C9C4FF",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -30,6 +29,7 @@
         "stone"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#C9C4FF",
       "minecraft:light_emission": 12,
       "minecraft:loot": "loot_tables/shsky/blocks/starstone.json"
     }

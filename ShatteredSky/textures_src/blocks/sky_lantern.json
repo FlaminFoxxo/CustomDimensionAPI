@@ -1,0 +1,40 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sky_lantern",
+  "layout": "block",
+  "description": "Sky Lantern: a gold frame around warm glowing glass.",
+  "palette": {
+    "gold": "#E3C25A",
+    "glow": "#FFF4CC",
+    "core": "#FFFFFF"
+  },
+  "layers": [
+    {
+      "op": "fill",
+      "target": "block",
+      "color": "glow"
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "colors": [
+        "core"
+      ],
+      "density": 0.15,
+      "seed": 3
+    },
+    {
+      "op": "bevel",
+      "target": "block",
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "color": "glow",
+      "light": "gold~1",
+      "dark": "gold~-1",
+      "depth": 2
+    }
+  ]
+}

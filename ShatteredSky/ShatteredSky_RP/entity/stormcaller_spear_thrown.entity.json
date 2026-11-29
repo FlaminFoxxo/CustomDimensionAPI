@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:stormcaller_spear_thrown",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/stormcaller_spear_thrown"
+      },
+      "geometry": {
+        "default": "geometry.shsky.stormcaller_spear_thrown"
+      },
+      "animations": {},
+      "scripts": {
+        "animate": []
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ]
+    }
+  }
+}

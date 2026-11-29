@@ -4,8 +4,8 @@
 export const ADDON = Object.freeze({
   name: "Shattered Sky",
   namespace: "shsky",
-  version: "0.2.0",
-  phase: 2,
+  version: "0.3.0",
+  phase: 3,
 });
 
 /** Script module versions declared in the BP manifest. Keep in sync with manifest.json. */

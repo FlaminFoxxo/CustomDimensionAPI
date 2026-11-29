@@ -1,0 +1,46 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sunmoth_hive_side",
+  "layout": "block",
+  "description": "Sunmoth Hive side: golden wood with round moth holes.",
+  "palette": {
+    "wood": "#C9A15A",
+    "hole": "#5E4416",
+    "honey": "#FFC93C"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "wood",
+      "kind": "wood",
+      "seed": 4
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "h": "hole"
+      },
+      "rows": [
+        "................",
+        "..hh......hh....",
+        "..hh......hh....",
+        "................",
+        "......hh......hh",
+        "......hh......hh",
+        "................",
+        "..hh......hh....",
+        "..hh......hh....",
+        "................",
+        "......hh......hh",
+        "......hh......hh",
+        "................",
+        "..hh......hh....",
+        "..hh......hh....",
+        "................"
+      ]
+    }
+  ]
+}

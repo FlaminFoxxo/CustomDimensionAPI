@@ -1,0 +1,39 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:storm_infuser"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "GRG",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "G": {
+        "item": "shsky:stormglass_shard"
+      },
+      "R": {
+        "item": "minecraft:lightning_rod"
+      },
+      "A": {
+        "item": "shsky:aurium_ingot"
+      },
+      "B": {
+        "item": "shsky:stormglass_block"
+      }
+    },
+    "result": {
+      "item": "shsky:storm_infuser",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:stormglass_shard"
+      }
+    ]
+  }
+}

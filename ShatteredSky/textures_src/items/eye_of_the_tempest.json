@@ -1,0 +1,56 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "eye_of_the_tempest",
+  "layout": "item",
+  "description": "Eye of the Tempest: a slate eye with a storm-blue iris that never blinks.",
+  "palette": {
+    "outline": "#1A1F2C",
+    "light": "#5E6678",
+    "accent": "#4F8CFF",
+    "white": "#E8F4FF",
+    "black": "#05070C"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        ".....######.....",
+        "...##llllll##...",
+        "..#lllaaaalll#..",
+        ".#lllawwwwalll#.",
+        ".#llawwkkwwall#.",
+        ".#lllawwwwalll#.",
+        "..#lllaaaalll#..",
+        "...##llllll##...",
+        ".....######.....",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

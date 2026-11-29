@@ -1,0 +1,17 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:realm_compass",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:realm_compass",
+      "minecraft:max_stack_size": 1,
+      "minecraft:rarity": "uncommon",
+      "shsky:realm_compass": {}
+    }
+  }
+}

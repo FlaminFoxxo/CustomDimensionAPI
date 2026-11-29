@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#E2C98A",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -30,6 +29,7 @@
         "stone"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#E2C98A",
       "minecraft:loot": "loot_tables/shsky/blocks/sunstone_bricks.json"
     }
   }

@@ -1,0 +1,164 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "shsky:storm_conduit",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "shsky:scale_1": {
+        "minecraft:health": {
+          "value": 40,
+          "max": 40
+        }
+      },
+      "shsky:scale_2": {
+        "minecraft:health": {
+          "value": 64,
+          "max": 64
+        }
+      },
+      "shsky:scale_3": {
+        "minecraft:health": {
+          "value": 84,
+          "max": 84
+        }
+      },
+      "shsky:scale_4": {
+        "minecraft:health": {
+          "value": 100,
+          "max": 100
+        }
+      },
+      "shsky:scale_5": {
+        "minecraft:health": {
+          "value": 112,
+          "max": 112
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "shsky_boss_part",
+          "inanimate"
+        ]
+      },
+      "minecraft:health": {
+        "value": 40,
+        "max": 40
+      },
+      "minecraft:physics": {},
+      "minecraft:movement": {
+        "value": 0.0
+      },
+      "minecraft:collision_box": {
+        "width": 1.0,
+        "height": 1.5
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:persistent": {},
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": "no"
+          },
+          {
+            "cause": "lightning",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/shsky/entities/storm_conduit.json"
+      }
+    },
+    "events": {
+      "shsky:scale_1": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_2",
+            "shsky:scale_3",
+            "shsky:scale_4",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_2": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_3",
+            "shsky:scale_4",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_3": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_2",
+            "shsky:scale_4",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_4": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_2",
+            "shsky:scale_3",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_5": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_2",
+            "shsky:scale_3",
+            "shsky:scale_4"
+          ]
+        }
+      },
+      "minecraft:entity_spawned": {}
+    }
+  }
+}

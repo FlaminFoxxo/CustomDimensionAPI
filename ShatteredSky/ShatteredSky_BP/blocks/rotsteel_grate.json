@@ -21,7 +21,6 @@
           "render_method": "alpha_test"
         }
       },
-      "minecraft:map_color": "#6F7F4E",
       "minecraft:sound": {
         "sound": "copper"
       },
@@ -29,6 +28,7 @@
         "minecraft:is_pickaxe_item_destructible"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#6F7F4E",
       "minecraft:light_dampening": 0,
       "minecraft:loot": "loot_tables/shsky/blocks/rotsteel_grate.json"
     }

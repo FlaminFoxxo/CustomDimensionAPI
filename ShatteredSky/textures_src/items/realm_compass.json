@@ -1,0 +1,56 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "realm_compass",
+  "layout": "item",
+  "description": "Realm Compass: a gold compass whose blue needle points to Lumenari ruins.",
+  "palette": {
+    "outline": "#5E4416",
+    "gold": "#E3C25A",
+    "white": "#F2E8D0",
+    "accent": "#7FB8FF",
+    "needle": "#B08A34"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        ".....######.....",
+        "...##gggggg##...",
+        "..#ggwwwwwwgg#..",
+        ".#ggwwwwwwaagg#.",
+        ".#gwwwwwwaawwg#.",
+        ".#gwwwwwaawwwg#.",
+        ".#gwwwwrrwwwwg#.",
+        ".#gwwwrrwwwwwg#.",
+        ".#ggwrrwwwwwgg#.",
+        "..#ggwwwwwwgg#..",
+        "...##gggggg##...",
+        ".....######.....",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

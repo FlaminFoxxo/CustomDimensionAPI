@@ -4,7 +4,7 @@
     "name": "pack.name",
     "description": "pack.description",
     "uuid": "1ca51db2-bb13-4eda-942f-895a15fd2935",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "min_engine_version": "1.26.60",
     "pack_scope": "world"
   },
@@ -12,13 +12,13 @@
     {
       "type": "resources",
       "uuid": "f55ef382-5395-432b-98ca-d78128260f34",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ],
   "dependencies": [
     {
       "uuid": "a2b59fb8-939a-412a-bc62-d05f9ba9a5d3",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ],
   "metadata": {

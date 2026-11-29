@@ -10,6 +10,7 @@ import { ButtonState, EquipmentSlot, InputButton, system, world } from "@minecra
 import { ARMOR_SETS } from "../data/content.js";
 import { stateOf } from "../core/player_state.js";
 import { equippable } from "../core/util.js";
+import { grantMilestone } from "../lore/milestones.js";
 
 /** @typedef {import("@minecraft/server").Player} Player */
 /** @typedef {import("../core/player_state.js").PlayerState} PlayerState */
@@ -78,6 +79,7 @@ export function initSetBonuses() {
       if (tier !== state.setTier) {
         state.setTier = tier;
         if (tier) player.onScreenDisplay.setActionBar({ translate: `shsky.set.${tier}` });
+        if (tier === "aurium") grantMilestone(player, "gilded");
       }
       state.pieces = pieces;
       applyPersistentEffects(player, state);

@@ -19,6 +19,33 @@ import { isCustomRealm } from "./realms.js";
 let prepCounter = 0;
 
 /**
+ * Realm-specific arrival preparation (e.g. generate terrain and build the arrival structure), keyed by
+ * dimension id. Called while the arrival area is loaded; replaces the Phase 1 test platform.
+ * @type {Map<string, (dimension: Dimension) => void>}
+ */
+export const realmPreparers = new Map();
+
+/**
+ * @param {Dimension} dimension
+ * @param {RealmDef} realm
+ * @param {Vector3} landing
+ * @param {PlatformStyle} platform
+ */
+function prepareLanding(dimension, realm, landing, platform) {
+  const preparer = realmPreparers.get(realm.dimensionId);
+  if (!preparer) {
+    buildTestPlatform(dimension, landing, platform);
+    return;
+  }
+  try {
+    preparer(dimension);
+  } catch (error) {
+    console.warn(`[Shattered Sky] Arrival preparation for ${realm.key} failed: ${error}`);
+    buildTestPlatform(dimension, landing, platform);
+  }
+}
+
+/**
  * Keeps an area loaded while `work` runs, then releases it.
  * @template T
  * @param {Dimension} dimension
@@ -158,14 +185,14 @@ export async function sendToRealm(player, realm) {
   // Remember where the player came from, unless they are hopping between realms.
   if (!isCustomRealm(player.dimension.id)) saveReturnPoint(player);
 
-  const r = LANDING.platformRadius + 1;
+  const r = realmPreparers.has(realm.dimensionId) ? 24 : LANDING.platformRadius + 1;
   const prepared = await withLoadedArea(
     dimension,
     { x: landing.x - r, y: landing.y - 2, z: landing.z - r },
     { x: landing.x + r, y: landing.y + 2, z: landing.z + r },
     (loaded) => {
       if (!loaded || !dimension.isChunkLoaded(landing)) return false;
-      buildTestPlatform(dimension, landing, platform);
+      prepareLanding(dimension, realm, landing, platform);
       return true;
     }
   );
@@ -176,7 +203,7 @@ export async function sendToRealm(player, realm) {
   if (!prepared) {
     player.addEffect("slow_falling", LANDING.safetySlowFallTicks, { showParticles: false });
     if (await waitForChunk(dimension, landing, LANDING.chunkWaitTicks)) {
-      buildTestPlatform(dimension, landing, platform);
+      prepareLanding(dimension, realm, landing, platform);
     }
   }
   return { ok: true, prepared };

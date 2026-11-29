@@ -19,14 +19,35 @@
     "shsky:chiseled_sunstone": {
       "textures": "textures/blocks/shsky/chiseled_sunstone"
     },
+    "shsky:cloudberry_bush_0": {
+      "textures": "textures/blocks/shsky/cloudberry_bush_0"
+    },
+    "shsky:cloudberry_bush_1": {
+      "textures": "textures/blocks/shsky/cloudberry_bush_1"
+    },
+    "shsky:cloudberry_bush_2": {
+      "textures": "textures/blocks/shsky/cloudberry_bush_2"
+    },
+    "shsky:cloudberry_bush_3": {
+      "textures": "textures/blocks/shsky/cloudberry_bush_3"
+    },
+    "shsky:cloudfluff": {
+      "textures": "textures/blocks/shsky/cloudfluff"
+    },
     "shsky:cobbled_skystone": {
       "textures": "textures/blocks/shsky/cobbled_skystone"
     },
     "shsky:cobbled_umbral_stone": {
       "textures": "textures/blocks/shsky/cobbled_umbral_stone"
     },
+    "shsky:crumbling_skystone": {
+      "textures": "textures/blocks/shsky/crumbling_skystone"
+    },
     "shsky:end_stone_sky_fragment_ore": {
       "textures": "textures/blocks/shsky/end_stone_sky_fragment_ore"
+    },
+    "shsky:gen_marker": {
+      "textures": "textures/blocks/shsky/gen_marker"
     },
     "shsky:glimmerite_block": {
       "textures": "textures/blocks/shsky/glimmerite_block"
@@ -51,6 +72,9 @@
     },
     "shsky:goldwood_planks": {
       "textures": "textures/blocks/shsky/goldwood_planks"
+    },
+    "shsky:goldwood_sapling": {
+      "textures": "textures/blocks/shsky/goldwood_sapling"
     },
     "shsky:polished_skystone": {
       "textures": "textures/blocks/shsky/polished_skystone"
@@ -79,8 +103,14 @@
     "shsky:sky_fragment_ore": {
       "textures": "textures/blocks/shsky/sky_fragment_ore"
     },
+    "shsky:sky_lantern": {
+      "textures": "textures/blocks/shsky/sky_lantern"
+    },
     "shsky:sky_soil": {
       "textures": "textures/blocks/shsky/sky_soil"
+    },
+    "shsky:skybloom": {
+      "textures": "textures/blocks/shsky/skybloom"
     },
     "shsky:skygrass_bottom": {
       "textures": "textures/blocks/shsky/skygrass_bottom"
@@ -91,6 +121,9 @@
     "shsky:skygrass_top": {
       "textures": "textures/blocks/shsky/skygrass_top"
     },
+    "shsky:skyshards_portal": {
+      "textures": "textures/blocks/shsky/skyshards_portal"
+    },
     "shsky:skystone": {
       "textures": "textures/blocks/shsky/skystone"
     },
@@ -99,6 +132,9 @@
     },
     "shsky:starstone": {
       "textures": "textures/blocks/shsky/starstone"
+    },
+    "shsky:storm_infuser": {
+      "textures": "textures/blocks/shsky/storm_infuser"
     },
     "shsky:stormglass_block": {
       "textures": "textures/blocks/shsky/stormglass_block"
@@ -115,14 +151,35 @@
     "shsky:stripped_goldwood_log_top": {
       "textures": "textures/blocks/shsky/stripped_goldwood_log_top"
     },
+    "shsky:sunmoth_hive_full": {
+      "textures": "textures/blocks/shsky/sunmoth_hive_full"
+    },
+    "shsky:sunmoth_hive_side": {
+      "textures": "textures/blocks/shsky/sunmoth_hive_side"
+    },
+    "shsky:sunmoth_hive_top": {
+      "textures": "textures/blocks/shsky/sunmoth_hive_top"
+    },
     "shsky:sunstone_bricks": {
       "textures": "textures/blocks/shsky/sunstone_bricks"
+    },
+    "shsky:tempest_altar": {
+      "textures": "textures/blocks/shsky/tempest_altar"
     },
     "shsky:umbral_bricks": {
       "textures": "textures/blocks/shsky/umbral_bricks"
     },
     "shsky:umbral_stone": {
       "textures": "textures/blocks/shsky/umbral_stone"
+    },
+    "shsky:updraft_vent_side": {
+      "textures": "textures/blocks/shsky/updraft_vent_side"
+    },
+    "shsky:updraft_vent_top": {
+      "textures": "textures/blocks/shsky/updraft_vent_top"
+    },
+    "shsky:vault_core": {
+      "textures": "textures/blocks/shsky/vault_core"
     },
     "shsky:voidglass_block": {
       "textures": "textures/blocks/shsky/voidglass_block"
@@ -135,6 +192,9 @@
     },
     "shsky:voidstone_bricks": {
       "textures": "textures/blocks/shsky/voidstone_bricks"
+    },
+    "shsky:wind_chime": {
+      "textures": "textures/blocks/shsky/wind_chime"
     }
   }
 }

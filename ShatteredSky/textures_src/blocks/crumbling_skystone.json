@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "crumbling_skystone",
+  "layout": "block",
+  "description": "Crumbling Skystone: pale Skystone webbed with deep cracks; the arena floor.",
+  "palette": {
+    "base": "#B9B2A2",
+    "crack": "#5E574A"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "stone",
+      "seed": 21
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "c": "crack"
+      },
+      "rows": [
+        "c.....c.......c.",
+        ".c...c.......c..",
+        "..c.c.......c...",
+        "...c.......c....",
+        "...c......c.....",
+        "..c.c....c......",
+        ".c...c..c.......",
+        "c.....cc........",
+        ".......c........",
+        "......c.c.....cc",
+        ".....c...c..cc..",
+        "....c.....cc....",
+        "...c......c.....",
+        "..c........c....",
+        ".c..........c...",
+        "c............c.."
+      ]
+    }
+  ]
+}

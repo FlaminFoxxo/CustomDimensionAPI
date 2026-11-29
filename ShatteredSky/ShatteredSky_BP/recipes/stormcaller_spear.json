@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:stormcaller_spear"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "F G",
+      " A ",
+      "G F"
+    ],
+    "key": {
+      "F": {
+        "item": "shsky:storm_feather"
+      },
+      "G": {
+        "item": "shsky:stormglass_shard"
+      },
+      "A": {
+        "item": "shsky:aurium_ingot"
+      }
+    },
+    "result": {
+      "item": "shsky:stormcaller_spear",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:stormglass_shard"
+      }
+    ]
+  }
+}

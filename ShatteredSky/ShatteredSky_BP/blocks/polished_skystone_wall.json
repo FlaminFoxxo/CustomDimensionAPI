@@ -28,7 +28,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#CFC8B8",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -59,6 +58,7 @@
           16
         ]
       },
+      "minecraft:map_color": "#CFC8B8",
       "minecraft:loot": "loot_tables/shsky/blocks/polished_skystone_wall.json"
     },
     "permutations": [

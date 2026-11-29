@@ -11,6 +11,19 @@ import { initPlayerState } from "./core/player_state.js";
 import { initRealms, verifyDimensions } from "./core/realms.js";
 import { initDamage } from "./gear/damage.js";
 import { initSetBonuses } from "./gear/set_bonuses.js";
+import { initStormCharges } from "./gear/storm_charges.js";
+import { initTrinkets } from "./gear/trinkets.js";
+import { initBossBase } from "./bosses/boss_base.js";
+import { initTempestColossus } from "./bosses/tempest_colossus.js";
+import { initStormcallerSpear } from "./items/stormcaller_spear.js";
+import { initWindCrystal } from "./items/wind_crystal.js";
+import { initSkyshardsMobs } from "./mobs/skyshards_mobs.js";
+import { initPortals } from "./realms/portals.js";
+import { initSkyshardsRealm } from "./realms/skyshards.js";
+import { initRealmCompass } from "./ui/compass.js";
+import { initJournal } from "./ui/journal.js";
+import { initChunkQueue } from "./worldgen/chunk_queue.js";
+import { initSkyshardsGenerator } from "./worldgen/skyshards_gen.js";
 
 system.beforeEvents.startup.subscribe((event) => {
   registerComponents(event);
@@ -31,9 +44,23 @@ world.afterEvents.worldLoad.subscribe(() => {
         `Realms: ${report.map((r) => r.dimensionId).join(", ")}`
     );
   }
-  initPlayerState();
-  initRealms();
-  initBuildingInteractions();
-  initSetBonuses();
-  initDamage();
+  // Each system is isolated so one failure is reported without taking the others down.
+  /** @type {[string, () => void][]} */
+  const systems = [
+    ["player state", initPlayerState], ["realms", initRealms], ["building", initBuildingInteractions],
+    ["set bonuses", initSetBonuses], ["damage", initDamage],
+    // Phase 3: the Skyshards. The generator must register before the realm uses it for arrivals.
+    ["chunk queue", initChunkQueue], ["skyshards generator", initSkyshardsGenerator], ["skyshards realm", initSkyshardsRealm],
+    ["portals", initPortals], ["wind crystal", initWindCrystal], ["stormcaller spear", initStormcallerSpear],
+    ["storm charges", initStormCharges], ["trinkets", initTrinkets], ["skyshards mobs", initSkyshardsMobs],
+    ["boss base", initBossBase], ["tempest colossus", initTempestColossus], ["realm compass", initRealmCompass],
+    ["journal", initJournal],
+  ];
+  for (const [name, init] of systems) {
+    try {
+      init();
+    } catch (error) {
+      console.error(`[Shattered Sky] Failed to start ${name}: ${error}`);
+    }
+  }
 });

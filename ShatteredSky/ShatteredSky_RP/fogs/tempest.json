@@ -1,0 +1,28 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "shsky:fog_tempest"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.0,
+        "fog_end": 0.45,
+        "fog_color": "#3A4258",
+        "render_distance_type": "render"
+      },
+      "weather": {
+        "fog_start": 0.0,
+        "fog_end": 0.315,
+        "fog_color": "#3A4258",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 40.0,
+        "fog_color": "#7FD0FF",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

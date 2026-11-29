@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#CFC8B8",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -30,6 +29,7 @@
         "stone"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#CFC8B8",
       "minecraft:loot": "loot_tables/shsky/blocks/skystone_bricks.json"
     }
   }

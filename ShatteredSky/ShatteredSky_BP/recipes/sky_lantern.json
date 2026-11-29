@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:sky_lantern"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "NNN",
+      "NTN",
+      "NNN"
+    ],
+    "key": {
+      "N": {
+        "item": "shsky:aurium_nugget"
+      },
+      "T": {
+        "item": "minecraft:torch"
+      }
+    },
+    "result": {
+      "item": "shsky:sky_lantern",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:aurium_nugget"
+      }
+    ]
+  }
+}

@@ -10,6 +10,8 @@ import { EntityDamageCause, system, world } from "@minecraft/server";
 import { SET_DAMAGE_REDUCTION, TOOLS } from "../data/content.js";
 import { stateOf } from "../core/player_state.js";
 import { getMainhand, isPlayer } from "../core/util.js";
+import { wearsGrounded } from "./storm_charges.js";
+import { hasTrinket } from "./trinkets.js";
 
 /** @typedef {import("@minecraft/server").Entity} Entity */
 
@@ -19,7 +21,22 @@ const CONFIG = Object.freeze({
   voidEdge: 1.15,
   secondDawnCooldownTicks: 12000,
   secondDawnRegenTicks: 80,
+  /** Fall damage of 9 or less is about a 12-block fall. */
+  featherfallFreeDamage: 9,
 });
+
+/**
+ * @param {Entity} entity
+ * @returns {boolean}
+ */
+function onCloudfluff(entity) {
+  try {
+    const { x, y, z } = entity.location;
+    return entity.dimension.getBlock({ x, y: y - 0.5, z })?.typeId === "shsky:cloudfluff";
+  } catch {
+    return false;
+  }
+}
 const PROP_SECOND_DAWN = "shsky:second_dawn_ready_at";
 
 /** @type {Readonly<Record<string, { tier: string, kind: string }>>} */
@@ -81,6 +98,24 @@ export function initDamage() {
     if (isPlayer(hurtEntity)) {
       const state = stateOf(hurtEntity);
       if (system.currentTick < state.dashImmuneUntil) {
+        event.cancel = true;
+        return;
+      }
+      const cause = damageSource.cause;
+      if (cause === EntityDamageCause.fall) {
+        if (onCloudfluff(hurtEntity)) {
+          event.cancel = true;
+          return;
+        }
+        if (hasTrinket(hurtEntity, "shsky:featherfall_charm")) {
+          if (event.damage <= CONFIG.featherfallFreeDamage) {
+            event.cancel = true;
+            return;
+          }
+          event.damage *= 0.5;
+        }
+      }
+      if (cause === EntityDamageCause.lightning && (hasTrinket(hurtEntity, "shsky:eye_of_the_tempest") || wearsGrounded(hurtEntity))) {
         event.cancel = true;
         return;
       }

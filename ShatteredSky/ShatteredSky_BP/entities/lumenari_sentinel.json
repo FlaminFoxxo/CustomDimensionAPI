@@ -1,0 +1,195 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "shsky:lumenari_sentinel",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "properties": {
+        "shsky:awake": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "shsky:dormant": {
+        "minecraft:entity_sensor": {
+          "subsensors": [
+            {
+              "event": "shsky:awaken",
+              "cooldown": 0.5,
+              "range": [
+                9.0,
+                6.0
+              ],
+              "minimum_count": 1,
+              "event_filters": {
+                "all_of": [
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "value": "player"
+                  },
+                  {
+                    "test": "has_ability",
+                    "subject": "other",
+                    "value": "instabuild",
+                    "operator": "!="
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "all",
+              "deals_damage": "yes",
+              "on_damage": {
+                "event": "shsky:awaken",
+                "target": "self"
+              }
+            }
+          ]
+        }
+      },
+      "shsky:awake": {
+        "minecraft:physics": {
+          "has_gravity": false
+        },
+        "minecraft:can_fly": {},
+        "minecraft:movement": {
+          "value": 0.18
+        },
+        "minecraft:flying_speed": {
+          "value": 0.12
+        },
+        "minecraft:navigation.hover": {
+          "can_path_over_water": true,
+          "can_sink": false,
+          "can_pass_doors": false,
+          "can_path_from_air": true,
+          "avoid_water": true,
+          "avoid_damage_blocks": true
+        },
+        "minecraft:movement.hover": {},
+        "minecraft:follow_range": {
+          "value": 32
+        },
+        "minecraft:behavior.nearest_attackable_target": {
+          "priority": 2,
+          "must_see": false,
+          "reselect_targets": true,
+          "within_radius": 24,
+          "entity_types": [
+            {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "player"
+              },
+              "max_dist": 24
+            }
+          ]
+        },
+        "minecraft:behavior.hurt_by_target": {
+          "priority": 1
+        },
+        "minecraft:behavior.melee_attack": {
+          "priority": 3,
+          "speed_multiplier": 1.2,
+          "track_target": true,
+          "cooldown_time": 1.5
+        },
+        "minecraft:behavior.random_hover": {
+          "priority": 8,
+          "xz_dist": 6,
+          "y_dist": 2,
+          "y_offset": 0,
+          "interval": 2,
+          "hover_height": [
+            0,
+            2
+          ]
+        },
+        "minecraft:behavior.look_at_player": {
+          "priority": 9,
+          "look_distance": 12
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "shsky_sentinel",
+          "monster",
+          "mob"
+        ]
+      },
+      "minecraft:health": {
+        "value": 60,
+        "max": 60
+      },
+      "minecraft:physics": {
+        "has_gravity": false
+      },
+      "minecraft:collision_box": {
+        "width": 1.2,
+        "height": 2.6
+      },
+      "minecraft:attack": {
+        "damage": 9
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.8
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:persistent": {},
+      "minecraft:movement": {
+        "value": 0.0
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/shsky/entities/lumenari_sentinel.json"
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "shsky:dormant"
+          ]
+        }
+      },
+      "shsky:awaken": {
+        "add": {
+          "component_groups": [
+            "shsky:awake"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:dormant"
+          ]
+        },
+        "set_property": {
+          "shsky:awake": true
+        }
+      }
+    }
+  }
+}

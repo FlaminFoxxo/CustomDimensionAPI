@@ -8,6 +8,7 @@
 
 import { system, world } from "@minecraft/server";
 import { blockCenter, enchantLevel, getMainhand, isCreative, randInt } from "../../core/util.js";
+import { grantMilestone } from "../../lore/milestones.js";
 
 /** @typedef {{ drop: string, xp: [number, number], fortune: boolean, hint?: string }} OreParams */
 
@@ -30,6 +31,7 @@ export const OreComponent = {
         if (p.hint && player.isValid) player.onScreenDisplay.setActionBar({ translate: p.hint });
         return;
       }
+      if (p.drop === "shsky:stormglass_shard") grantMilestone(player, "storm_chaser");
       const [xpMin, xpMax] = p.xp ?? [0, 0];
       if (xpMax > 0) dimension.spawnXp(center, randInt(xpMin, xpMax));
       if (p.fortune) {

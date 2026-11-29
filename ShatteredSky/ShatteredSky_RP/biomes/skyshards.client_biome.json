@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:client_biome": {
+    "description": {
+      "identifier": "shsky:skyshards"
+    },
+    "components": {
+      "minecraft:sky_color": {
+        "sky_color": "#9FD3FF"
+      },
+      "minecraft:fog_appearance": {
+        "fog_identifier": "shsky:fog_skyshards"
+      },
+      "minecraft:water_appearance": {
+        "surface_color": "#7FD0FF",
+        "surface_opacity": 0.65
+      },
+      "minecraft:grass_appearance": {
+        "color": "#C3D27A"
+      },
+      "minecraft:foliage_appearance": {
+        "color": "#E2B93B"
+      },
+      "minecraft:biome_music": {
+        "music_definition": "shsky.skyshards",
+        "volume_multiplier": 0.8
+      }
+    }
+  }
+}

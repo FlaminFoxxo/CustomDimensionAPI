@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "storm_core",
+  "layout": "item",
+  "description": "Storm Core: a crackling blue-white sphere of bottled storm.",
+  "palette": {
+    "outline": "#141A36",
+    "hot": "#E8F4FF",
+    "accent": "#4F8CFF",
+    "white": "#FFFFFF",
+    "mid": "#2E4DA8",
+    "dark": "#1B2A66"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        ".....######.....",
+        "...##hhaaaa##...",
+        "..#hhaaaaaaaa#..",
+        "..#haaawwaaaa#..",
+        ".#haaawwwwaaam#.",
+        ".#aaaawwwwaamm#.",
+        ".#aaaaawwaammm#.",
+        "..#aaaaaammmm#..",
+        "..#maaaammmmd#..",
+        "...##mmmmdd##...",
+        ".....######.....",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

@@ -7,6 +7,9 @@
     "components": {
       "minecraft:generation": {
         "generator_type": "void"
+      },
+      "minecraft:default_biome": {
+        "biome": "shsky:skyshards"
       }
     }
   }

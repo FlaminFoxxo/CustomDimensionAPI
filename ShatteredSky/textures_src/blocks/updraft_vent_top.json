@@ -1,0 +1,47 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "updraft_vent_top",
+  "layout": "block",
+  "description": "Updraft Vent top: a bronze grille over a glowing cyan shaft.",
+  "palette": {
+    "bronze": "#B08A34",
+    "dark": "#5E4416",
+    "wind": "#9FE6F5"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "bronze",
+      "kind": "metal",
+      "seed": 2
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "d": "dark",
+        "w": "wind"
+      },
+      "rows": [
+        "................",
+        ".dddddddddddddd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dddddddddddddd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dddddddddddddd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dddddddddddddd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dwwdwwdwwdwwdd.",
+        ".dddddddddddddd.",
+        ".dddddddddddddd.",
+        "................"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "skybloom",
+  "layout": "plant",
+  "description": "Skybloom: a pale-gold star-shaped flower on a slim stem.",
+  "palette": {
+    "petal": "#F6E7A8",
+    "core": "#FFFFFF",
+    "stem": "#7DBE6A",
+    "dark": "#5E9E50"
+  },
+  "legend": {
+    "p": "petal",
+    "c": "core",
+    "s": "stem",
+    "d": "dark"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "target": "plant",
+      "rows": [
+        "................",
+        "................",
+        ".......p........",
+        "......ppp.......",
+        "....ppcccpp.....",
+        ".....pcccp......",
+        "......ppp.......",
+        ".....p.s.p......",
+        ".......s........",
+        ".......s........",
+        "......ss........",
+        ".......sd.......",
+        "......ds........",
+        ".......s........",
+        ".......s........",
+        ".......s........"
+      ]
+    }
+  ]
+}

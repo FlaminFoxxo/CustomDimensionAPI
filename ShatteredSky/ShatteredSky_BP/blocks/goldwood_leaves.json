@@ -21,7 +21,6 @@
           "render_method": "alpha_test"
         }
       },
-      "minecraft:map_color": "#E2B93B",
       "minecraft:sound": {
         "sound": "grass"
       },
@@ -32,6 +31,7 @@
         "identifier": "minecraft:geometry.full_block",
         "culling_layer": "minecraft:culling_layer.leaves"
       },
+      "minecraft:map_color": "#E2B93B",
       "minecraft:flammable": {
         "catch_chance_modifier": 30,
         "destroy_chance_modifier": 60

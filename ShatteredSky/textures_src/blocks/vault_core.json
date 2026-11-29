@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "vault_core",
+  "layout": "block",
+  "description": "Vault Core: a gold block with a carved sun that glows when the vault wakes.",
+  "palette": {
+    "base": "#E3C25A",
+    "carve": "#9C7A2E",
+    "glow": "#FFF4CC"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "metal",
+      "seed": 4
+    },
+    {
+      "op": "bevel",
+      "target": "block",
+      "color": "base",
+      "light": "base~2",
+      "dark": "carve",
+      "depth": 1
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "c": "carve",
+        "g": "glow"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "......cccc......",
+        ".....cggggc.....",
+        "....cggggggc....",
+        "....cgg..ggc....",
+        "....cgg..ggc....",
+        "....cggggggc....",
+        ".....cggggc.....",
+        "......cccc......",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

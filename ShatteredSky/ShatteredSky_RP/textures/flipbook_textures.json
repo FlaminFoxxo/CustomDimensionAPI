@@ -5,6 +5,11 @@
     "ticks_per_frame": 5
   },
   {
+    "flipbook_texture": "textures/blocks/shsky/skyshards_portal",
+    "atlas_tile": "shsky:skyshards_portal",
+    "ticks_per_frame": 4
+  },
+  {
     "flipbook_texture": "textures/blocks/shsky/stormglass_ore",
     "atlas_tile": "shsky:stormglass_ore",
     "ticks_per_frame": 6

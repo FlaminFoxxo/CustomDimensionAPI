@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "storm_feather",
+  "layout": "item",
+  "description": "Storm Feather: a slate-grey falcon feather with an electric-blue tip.",
+  "palette": {
+    "outline": "#2A2F3C",
+    "light": "#AEB6C6",
+    "mid": "#7E8698",
+    "dark": "#5E6678",
+    "accent": "#7FB8FF",
+    "handle": "#E8E2D0"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "...........##...",
+        "..........#aa#..",
+        ".........#ala#..",
+        "........#llla#..",
+        ".......#lllm#...",
+        "......#lllm#....",
+        ".....#lmmm#.....",
+        "....#lmmd#......",
+        "...#mmdd#.......",
+        "...#mdd#........",
+        "..#dd#..........",
+        ".#K#............",
+        "#K#.............",
+        "##..............",
+        "................"
+      ]
+    }
+  ]
+}

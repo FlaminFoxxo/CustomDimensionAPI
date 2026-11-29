@@ -1,0 +1,31 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "cloudfluff",
+  "layout": "block",
+  "description": "Cloudfluff: soft white cloud stuff with a faint blue shade.",
+  "palette": {
+    "base": "#F8FBFF",
+    "shade": "#DCE8F4",
+    "light": "#FFFFFF"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "plain",
+      "seed": 1
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "colors": [
+        "shade",
+        "light"
+      ],
+      "density": 0.3,
+      "seed": 5
+    }
+  ]
+}

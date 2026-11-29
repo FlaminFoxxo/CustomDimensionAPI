@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:featherfall_charm"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " S ",
+      "SAS",
+      " S "
+    ],
+    "key": {
+      "S": {
+        "item": "shsky:sunmoth_silk"
+      },
+      "A": {
+        "item": "shsky:aurium_ingot"
+      }
+    },
+    "result": {
+      "item": "shsky:featherfall_charm",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:sunmoth_silk"
+      }
+    ]
+  }
+}

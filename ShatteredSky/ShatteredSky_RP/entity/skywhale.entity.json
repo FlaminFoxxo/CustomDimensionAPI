@@ -1,0 +1,39 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:skywhale",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/skywhale"
+      },
+      "geometry": {
+        "default": "geometry.shsky.skywhale"
+      },
+      "animations": {
+        "swim": "animation.shsky.skywhale.swim",
+        "idle": "animation.shsky.skywhale.idle",
+        "bump": "animation.shsky.skywhale.bump"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "swim": "q.modified_move_speed > 0.05"
+          },
+          {
+            "idle": "q.modified_move_speed <= 0.05"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.skywhale"
+      ],
+      "spawn_egg": {
+        "base_color": "#F2E8D0",
+        "overlay_color": "#8FC8F0"
+      }
+    }
+  }
+}

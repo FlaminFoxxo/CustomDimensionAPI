@@ -1,0 +1,28 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "shsky:fog_skyshards_spires"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.55,
+        "fog_end": 1.0,
+        "fog_color": "#DDE9F7",
+        "render_distance_type": "render"
+      },
+      "weather": {
+        "fog_start": 0.275,
+        "fog_end": 0.7,
+        "fog_color": "#DDE9F7",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 40.0,
+        "fog_color": "#7FD0FF",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

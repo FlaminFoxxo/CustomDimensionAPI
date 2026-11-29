@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:realm_compass"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "A A",
+      " F ",
+      "ACA"
+    ],
+    "key": {
+      "A": {
+        "item": "shsky:aurium_ingot"
+      },
+      "F": {
+        "item": "shsky:sky_fragment"
+      },
+      "C": {
+        "item": "shsky:sentinel_core"
+      }
+    },
+    "result": {
+      "item": "shsky:realm_compass",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:sentinel_core"
+      }
+    ]
+  }
+}

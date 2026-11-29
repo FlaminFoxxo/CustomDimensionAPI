@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "zephyr_fan",
+  "layout": "item",
+  "description": "Zephyr Fan: an open folding fan of Sunmoth silk with cyan wind ribs on a Goldwood handle.",
+  "palette": {
+    "outline": "#5E4416",
+    "light": "#F5E6A8",
+    "mid": "#6FD0E8",
+    "handle": "#8A6A3A"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "...##########...",
+        "..#llmllmllml#..",
+        "..#llmllmllml#..",
+        "...#lmllmllm#...",
+        "....#lmlmlm#....",
+        ".....#lmlm#.....",
+        "......#mm#......",
+        ".......KK.......",
+        ".......KK.......",
+        "......#KK#......",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

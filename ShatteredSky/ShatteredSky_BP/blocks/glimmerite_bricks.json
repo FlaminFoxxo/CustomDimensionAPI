@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#2FA79D",
       "minecraft:sound": {
         "sound": "amethyst_block"
       },
@@ -29,6 +28,7 @@
         "minecraft:is_pickaxe_item_destructible"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#2FA79D",
       "minecraft:light_emission": 10,
       "minecraft:loot": "loot_tables/shsky/blocks/glimmerite_bricks.json"
     }

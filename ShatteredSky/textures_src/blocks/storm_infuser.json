@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "storm_infuser",
+  "layout": "block",
+  "description": "Storm Infuser: an Aurium workbench etched with electric-blue circuits.",
+  "palette": {
+    "base": "#E3C25A",
+    "line": "#4F8CFF"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "metal",
+      "seed": 6
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "l": "line"
+      },
+      "rows": [
+        "................",
+        ".llllll....llll.",
+        ".l....l....l....",
+        ".l....llllll....",
+        ".l..........l...",
+        ".llll.......l...",
+        "....l...llllll..",
+        "....l...l.......",
+        "....lllll.......",
+        "........l...lll.",
+        "..lll...l...l...",
+        "..l.l...lllll...",
+        "..l.l...........",
+        "..l.llllll......",
+        "..l......l......",
+        "................"
+      ]
+    }
+  ]
+}

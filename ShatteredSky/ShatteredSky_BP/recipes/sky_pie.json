@@ -1,0 +1,38 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:sky_pie"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:cloudberry",
+        "count": 3
+      },
+      {
+        "item": "shsky:sunhoney_bottle",
+        "count": 1
+      },
+      {
+        "item": "minecraft:egg",
+        "count": 1
+      },
+      {
+        "item": "minecraft:sugar",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:sky_pie",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:cloudberry"
+      }
+    ]
+  }
+}

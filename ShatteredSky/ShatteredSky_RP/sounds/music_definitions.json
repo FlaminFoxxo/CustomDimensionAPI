@@ -1,0 +1,7 @@
+{
+  "shsky.skyshards": {
+    "event_name": "music.game.creative",
+    "min_delay": 60,
+    "max_delay": 180
+  }
+}

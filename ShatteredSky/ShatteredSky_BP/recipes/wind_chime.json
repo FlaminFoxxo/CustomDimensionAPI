@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:wind_chime"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " S ",
+      "NNN",
+      "N N"
+    ],
+    "key": {
+      "S": {
+        "item": "minecraft:string"
+      },
+      "N": {
+        "item": "shsky:aurium_nugget"
+      }
+    },
+    "result": {
+      "item": "shsky:wind_chime",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:string"
+      }
+    ]
+  }
+}

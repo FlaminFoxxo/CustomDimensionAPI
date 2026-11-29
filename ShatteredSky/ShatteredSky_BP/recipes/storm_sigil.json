@@ -1,0 +1,35 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:storm_sigil"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "GWG",
+      "GBG"
+    ],
+    "key": {
+      "G": {
+        "item": "shsky:stormglass_shard"
+      },
+      "W": {
+        "item": "shsky:wind_crystal"
+      },
+      "B": {
+        "item": "shsky:aurium_block"
+      }
+    },
+    "result": {
+      "item": "shsky:storm_sigil",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:stormglass_shard"
+      }
+    ]
+  }
+}

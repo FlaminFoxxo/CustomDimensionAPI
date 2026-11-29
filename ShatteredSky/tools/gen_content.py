@@ -20,6 +20,10 @@ import shutil
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import content_skyshards  # noqa: E402  (Phase 3 tables: Skyshards blocks, items, atmosphere)
+import entities  # noqa: E402  (entity definitions and writers)
+
 ROOT = Path(__file__).resolve().parent.parent
 BP = ROOT / "ShatteredSky_BP"
 RP = ROOT / "ShatteredSky_RP"
@@ -28,6 +32,8 @@ NS = "shsky"
 
 errors: list[str] = []
 LANG: dict[str, str] = {}
+RECIPE_HOOKS: list = []          # callables run inside build_recipes() (content modules add recipes here)
+SCRIPT_DATA_EXTRA: dict = {}     # extra exports for scripts/data/content.js
 
 
 def sid(name: str) -> str:
@@ -115,15 +121,19 @@ G_MAT = group("materials", "items", "Shattered Sky Materials", "sky_fragment")
 GEAR_GROUPS = {t: group(f"{t}_gear", "equipment", f"{d['name']} Gear", f"{t}_pickaxe") for t, d in TIERS.items()}
 
 
-def block(id_: str, name: str, *, tex, hardness: float, resistance: float, sound: str, cat_group: str,
+def block(id_: str, name: str, *, tex, hardness: float, resistance: float, sound: str, cat_group: str | None,
           tool: str | None = "pickaxe", loot=None, light: int = 0, map_color: str = "#888888",
           shape: str = "full", render: str = "opaque", components: dict | None = None,
-          flammable: dict | None = None, ore: dict | None = None) -> dict:
+          flammable: dict | None = None, ore: dict | None = None, custom: dict | None = None) -> dict:
+    """`cat_group=None` hides the block from the creative menu (technical blocks).
+    `shape="custom"` takes `custom={"desc": {...}, "components": {...}, "perms": [...]}` verbatim
+    (geometry included); `hardness < 0` makes the block unbreakable."""
     d = dict(id=id_, name=name, tex=tex, hardness=hardness, resistance=resistance, sound=sound, group=cat_group,
              tool=tool, loot=loot, light=light, map=map_color, shape=shape, render=render,
-             components=components or {}, flammable=flammable, ore=ore)
+             components=components or {}, flammable=flammable, ore=ore, custom=custom or {})
     BLOCKS.append(d)
-    CATALOG[cat_group]["items"].append(sid(id_))
+    if cat_group:
+        CATALOG[cat_group]["items"].append(sid(id_))
     return d
 
 
@@ -426,7 +436,8 @@ def material_instances(b: dict) -> dict:
     tex = b["tex"]
     render = b["render"]
     extra = {}
-    if b["shape"] == "cross":
+    custom_geo = b.get("custom", {}).get("components", {}).get("minecraft:geometry")
+    if b["shape"] == "cross" or custom_geo == "minecraft:geometry.cross":
         extra = {"ambient_occlusion": 0.0, "face_dimming": False}
     if isinstance(tex, str):
         return {"*": {"texture": sid(tex), "render_method": render, **extra}}
@@ -466,6 +477,9 @@ def shape_parts(b: dict) -> tuple[dict, dict, list]:
     desc: dict = {}
     comps: dict = {}
     perms: list = []
+    if shape == "custom":
+        c = b["custom"]
+        return dict(c.get("desc", {})), dict(c.get("components", {})), list(c.get("perms", []))
     if shape in ("full", "log"):
         comps["minecraft:geometry"] = "minecraft:geometry.full_block"
     if shape == "leaves":
@@ -571,16 +585,18 @@ def write_blocks() -> None:
             tags.append("metal")
         if b["tool"] == "axe":
             tags.append("wood")
+        unbreakable = b["hardness"] < 0
         comps = {
             "minecraft:display_name": f"tile.{sid(b['id'])}.name",
-            "minecraft:destructible_by_mining": {"seconds_to_destroy": b["hardness"]},
-            "minecraft:destructible_by_explosion": {"explosion_resistance": b["resistance"]},
+            "minecraft:destructible_by_mining": False if unbreakable else {"seconds_to_destroy": b["hardness"]},
+            "minecraft:destructible_by_explosion": False if unbreakable else {"explosion_resistance": b["resistance"]},
             "minecraft:material_instances": material_instances(b),
-            "minecraft:map_color": b["map"],
             "minecraft:sound": {"sound": b["sound"]},
             "minecraft:tags": tags,
             **shape_comps,
         }
+        if b["map"]:
+            comps["minecraft:map_color"] = b["map"]
         if b["light"]:
             comps["minecraft:light_emission"] = b["light"]
         if b["flammable"]:
@@ -595,7 +611,8 @@ def write_blocks() -> None:
         if table:
             comps["minecraft:loot"] = loot_path(b["id"])
             write_json(BP / loot_path(b["id"]), table)
-        description = {"identifier": sid(b["id"]), "menu_category": {"category": CATALOG[b["group"]]["category"]}}
+        category = CATALOG[b["group"]]["category"] if b["group"] else "none"
+        description = {"identifier": sid(b["id"]), "menu_category": {"category": category}}
         description.update(desc_extra)
         doc = {"format_version": FV, "minecraft:block": {"description": description, "components": comps}}
         if perms:
@@ -739,6 +756,8 @@ def build_recipes() -> None:
         if t["armor"]:
             for piece, *_ in ARMOR_PIECES:
                 shaped(f"{tier}_{piece}", armor_patterns[piece], {"X": t["repair"]}, f"{tier}_{piece}")
+    for hook in RECIPE_HOOKS:
+        hook()
     out = BP / "recipes"
     if out.exists():
         shutil.rmtree(out)
@@ -904,7 +923,8 @@ def write_lang() -> None:
         lines.append(f"## ---------- {title} ----------")
         lines += [f"{k}={v}" for k, v in entries]
         lines.append("")
-    sections = [("Blocks", "tile."), ("Items", "item."), ("Creative groups", f"{NS}:itemGroup")]
+    sections = [("Blocks", "tile."), ("Items", "item."), ("Entities", "entity."), ("Creative groups", f"{NS}:itemGroup"),
+                ("Gameplay text", f"{NS}.")]
     for title, prefix in sections:
         lines.append(f"## ---------- {title} ----------")
         lines += [f"{k}={v}" for k, v in sorted(LANG.items()) if k.startswith(prefix)]
@@ -920,6 +940,7 @@ def write_script_data() -> None:
         "SET_DAMAGE_REDUCTION": {t: d["armor"]["dr"] for t, d in TIERS.items() if d["armor"]},
         "SLABS": SLABS,
         "STRIPPABLE": STRIPPABLE,
+        **SCRIPT_DATA_EXTRA,
     }
     body = ["// Generated by tools/gen_content.py from its content tables. Do not edit by hand.", ""]
     for name, value in data.items():
@@ -931,6 +952,9 @@ def write_script_data() -> None:
 
 
 def main() -> int:
+    this = sys.modules[__name__]
+    content_skyshards.register(this)
+    entities.register_skyshards(this)
     write_blocks()
     write_items()
     build_recipes()
@@ -938,6 +962,8 @@ def main() -> int:
     write_catalog()
     write_geometries()
     write_attachables()
+    content_skyshards.write_files(this)
+    entities.write_all(this)
     write_atlases()
     write_lang()
     write_script_data()

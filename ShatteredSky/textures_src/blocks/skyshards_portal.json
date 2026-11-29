@@ -1,0 +1,71 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "skyshards_portal",
+  "layout": "block",
+  "description": "Skyshards Portal: a swirl of sky blue and Lumenari gold (4 frames).",
+  "palette": {
+    "sky": "#8FC8F0",
+    "light": "#DDF2FF",
+    "gold": "#F3DFA2"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "sky",
+      "kind": "glow",
+      "seed": 3
+    },
+    {
+      "op": "noise",
+      "id": "sparkle",
+      "target": "block",
+      "colors": [
+        "light",
+        "gold"
+      ],
+      "density": 0.25,
+      "seed": 1
+    }
+  ],
+  "animation": {
+    "frametime": 4,
+    "frames": [
+      {},
+      {
+        "patch": [
+          {
+            "do": "update",
+            "id": "sparkle",
+            "set": {
+              "seed": 2
+            }
+          }
+        ]
+      },
+      {
+        "patch": [
+          {
+            "do": "update",
+            "id": "sparkle",
+            "set": {
+              "seed": 3
+            }
+          }
+        ]
+      },
+      {
+        "patch": [
+          {
+            "do": "update",
+            "id": "sparkle",
+            "set": {
+              "seed": 4
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

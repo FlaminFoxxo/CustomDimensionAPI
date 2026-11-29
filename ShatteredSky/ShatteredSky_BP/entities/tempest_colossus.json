@@ -1,0 +1,265 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "shsky:tempest_colossus",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "properties": {
+        "shsky:phase": {
+          "type": "int",
+          "range": [
+            1,
+            3
+          ],
+          "default": 1,
+          "client_sync": true
+        },
+        "shsky:shielded": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "shsky:scale_1": {
+        "minecraft:health": {
+          "value": 600,
+          "max": 600
+        }
+      },
+      "shsky:scale_2": {
+        "minecraft:health": {
+          "value": 960,
+          "max": 960
+        }
+      },
+      "shsky:scale_3": {
+        "minecraft:health": {
+          "value": 1260,
+          "max": 1260
+        }
+      },
+      "shsky:scale_4": {
+        "minecraft:health": {
+          "value": 1500,
+          "max": 1500
+        }
+      },
+      "shsky:scale_5": {
+        "minecraft:health": {
+          "value": 1680,
+          "max": 1680
+        }
+      },
+      "shsky:hover": {
+        "minecraft:physics": {
+          "has_gravity": false
+        },
+        "minecraft:movement": {
+          "value": 0.0
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "shsky_boss",
+          "shsky_tempest",
+          "monster",
+          "mob"
+        ]
+      },
+      "minecraft:health": {
+        "value": 600,
+        "max": 600
+      },
+      "minecraft:physics": {},
+      "minecraft:movement": {
+        "value": 0.16
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_damage_blocks": true,
+        "avoid_water": true
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:collision_box": {
+        "width": 3.0,
+        "height": 8.0
+      },
+      "minecraft:boss": {
+        "should_darken_sky": true,
+        "hud_range": 64
+      },
+      "minecraft:attack": {
+        "damage": 10
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:persistent": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:follow_range": {
+        "value": 48
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": "no"
+          },
+          {
+            "cause": "lightning",
+            "deals_damage": "no"
+          },
+          {
+            "cause": "all",
+            "damage_multiplier": 0.8
+          }
+        ]
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 2,
+        "must_see": false,
+        "reselect_targets": true,
+        "within_radius": 40,
+        "entity_types": [
+          {
+            "filters": {
+              "test": "is_family",
+              "subject": "other",
+              "value": "player"
+            },
+            "max_dist": 40
+          }
+        ]
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 3,
+        "speed_multiplier": 1.0,
+        "track_target": true,
+        "cooldown_time": 2.5
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 8,
+        "look_distance": 24
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/shsky/entities/tempest_colossus.json"
+      }
+    },
+    "events": {
+      "shsky:scale_1": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_2",
+            "shsky:scale_3",
+            "shsky:scale_4",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_2": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_3",
+            "shsky:scale_4",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_3": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_2",
+            "shsky:scale_4",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_4": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_2",
+            "shsky:scale_3",
+            "shsky:scale_5"
+          ]
+        }
+      },
+      "shsky:scale_5": {
+        "add": {
+          "component_groups": [
+            "shsky:scale_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "shsky:scale_1",
+            "shsky:scale_2",
+            "shsky:scale_3",
+            "shsky:scale_4"
+          ]
+        }
+      },
+      "shsky:hover": {
+        "add": {
+          "component_groups": [
+            "shsky:hover"
+          ]
+        },
+        "set_property": {
+          "shsky:phase": 2
+        }
+      },
+      "shsky:enrage": {
+        "set_property": {
+          "shsky:phase": 3
+        }
+      },
+      "shsky:shield_on": {
+        "set_property": {
+          "shsky:shielded": true
+        }
+      },
+      "shsky:shield_off": {
+        "set_property": {
+          "shsky:shielded": false
+        }
+      },
+      "minecraft:entity_spawned": {}
+    }
+  }
+}

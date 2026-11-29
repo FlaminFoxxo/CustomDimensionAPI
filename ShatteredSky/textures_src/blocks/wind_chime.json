@@ -1,0 +1,19 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "wind_chime",
+  "layout": "block",
+  "description": "Wind Chime: polished Lumenari gold, used on the chime model.",
+  "palette": {
+    "base": "#E3C25A"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "metal",
+      "seed": 9
+    }
+  ]
+}

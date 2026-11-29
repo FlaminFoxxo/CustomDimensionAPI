@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#2A2442",
       "minecraft:sound": {
         "sound": "ancient_debris"
       },
@@ -29,6 +28,7 @@
         "minecraft:is_pickaxe_item_destructible"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#2A2442",
       "shsky:ore": {
         "drop": "shsky:voidglass_shard",
         "xp": [

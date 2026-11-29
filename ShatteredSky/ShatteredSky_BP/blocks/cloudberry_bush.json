@@ -1,0 +1,136 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:cloudberry_bush",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "shsky:age": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:cloudberry_bush.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:cloudberry_bush_0",
+          "render_method": "alpha_test_single_sided",
+          "ambient_occlusion": 0.0,
+          "face_dimming": false
+        }
+      },
+      "minecraft:sound": {
+        "sound": "grass"
+      },
+      "minecraft:tags": [],
+      "minecraft:geometry": "minecraft:geometry.cross",
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          12,
+          12
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up"
+            ],
+            "block_filter": [
+              "shsky:skygrass",
+              "shsky:sky_soil",
+              "minecraft:grass_block",
+              "minecraft:dirt"
+            ]
+          }
+        ]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": false,
+            "on_liquid_touches": "popped"
+          }
+        ]
+      },
+      "shsky:cloudberry_bush": {},
+      "minecraft:map_color": "#C3D27A",
+      "minecraft:loot": "loot_tables/shsky/blocks/cloudberry_bush.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('shsky:age') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "shsky:cloudberry_bush_0",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": 0.0,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('shsky:age') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "shsky:cloudberry_bush_1",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": 0.0,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('shsky:age') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "shsky:cloudberry_bush_2",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": 0.0,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('shsky:age') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "shsky:cloudberry_bush_3",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": 0.0,
+              "face_dimming": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

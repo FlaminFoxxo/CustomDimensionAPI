@@ -1,0 +1,48 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:tempest_colossus",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/tempest_colossus"
+      },
+      "geometry": {
+        "default": "geometry.shsky.tempest_colossus"
+      },
+      "animations": {
+        "idle": "animation.shsky.tempest_colossus.idle",
+        "walk": "animation.shsky.tempest_colossus.walk",
+        "stomp": "animation.shsky.tempest_colossus.stomp",
+        "gust": "animation.shsky.tempest_colossus.gust",
+        "lanes": "animation.shsky.tempest_colossus.lanes",
+        "hover": "animation.shsky.tempest_colossus.hover",
+        "stagger": "animation.shsky.tempest_colossus.stagger",
+        "assemble": "animation.shsky.tempest_colossus.assemble",
+        "death": "animation.shsky.tempest_colossus.death",
+        "look_at_target": "animation.common.look_at_target"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "q.property('shsky:phase') == 1 ? q.modified_move_speed : 0"
+          },
+          {
+            "hover": "q.property('shsky:phase') >= 2"
+          },
+          "look_at_target"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#3A4258",
+        "overlay_color": "#7FB8FF"
+      }
+    }
+  }
+}

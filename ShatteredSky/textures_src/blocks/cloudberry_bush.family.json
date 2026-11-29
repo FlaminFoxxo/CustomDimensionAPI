@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky cloudberry bush",
+  "description": "Cloudberry bush growth stages: bare, budding, fruiting, ripe.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "plant",
+    "description": "Cloudberry bush.",
+    "palette": {
+      "leaf": "#7DBE6A",
+      "dark": "#4E8A44",
+      "fruit": "#F2A43A",
+      "ripe": "#C0701E"
+    },
+    "legend": {
+      "g": "leaf",
+      "d": "dark",
+      "o": "fruit",
+      "r": "ripe"
+    },
+    "layers": [
+      {
+        "op": "pixels",
+        "id": "bush",
+        "target": "plant",
+        "rows": [
+          "................",
+          "................",
+          "................",
+          "................",
+          "......gg........",
+          "....ggdggg......",
+          "...gggggdgg.....",
+          "..ggdgggggggg...",
+          "..gggggdggdgg...",
+          ".ggdggggggggggg.",
+          ".gggggdgggdgggg.",
+          "..ggggggggggdg..",
+          "...gggdggggg....",
+          ".....d...d......",
+          ".....d...d......",
+          "....d.....d....."
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "cloudberry-bush-0": {
+      "patch": [
+        {
+          "do": "update",
+          "id": "bush",
+          "set": {
+            "rows": [
+              "................",
+              "................",
+              "................",
+              "................",
+              "......gg........",
+              "....ggdggg......",
+              "...gggggdgg.....",
+              "..ggdgggggggg...",
+              "..gggggdggdgg...",
+              ".ggdggggggggggg.",
+              ".gggggdgggdgggg.",
+              "..ggggggggggdg..",
+              "...gggdggggg....",
+              ".....d...d......",
+              ".....d...d......",
+              "....d.....d....."
+            ]
+          }
+        }
+      ]
+    },
+    "cloudberry-bush-1": {
+      "patch": [
+        {
+          "do": "update",
+          "id": "bush",
+          "set": {
+            "rows": [
+              "................",
+              "................",
+              "................",
+              "................",
+              "......gg........",
+              "....ggdggg......",
+              "...gggggdgg.....",
+              "..ggdoogggggg...",
+              "..gggordggdgg...",
+              ".ggdggggggggggg.",
+              ".gggggdgggdgggg.",
+              "..ggggggggggdg..",
+              "...gggdggggg....",
+              ".....d...d......",
+              ".....d...d......",
+              "....d.....d....."
+            ]
+          }
+        }
+      ]
+    },
+    "cloudberry-bush-2": {
+      "patch": [
+        {
+          "do": "update",
+          "id": "bush",
+          "set": {
+            "rows": [
+              "................",
+              "................",
+              "................",
+              "................",
+              "......gg........",
+              "....ggdggg......",
+              "...gggggdgg.....",
+              "..ggdoogggggg...",
+              "..gggordggdgg...",
+              ".ggdgggggoogggg.",
+              ".ggoogdggorgggg.",
+              "..gorgggggggdg..",
+              "...gggdggggg....",
+              ".....d...d......",
+              ".....d...d......",
+              "....d.....d....."
+            ]
+          }
+        }
+      ]
+    },
+    "cloudberry-bush-3": {
+      "patch": [
+        {
+          "do": "update",
+          "id": "bush",
+          "set": {
+            "rows": [
+              "................",
+              "................",
+              "................",
+              "................",
+              "......gg........",
+              "....ggdggg......",
+              "...gggggdggoo...",
+              "..ggdooggggor...",
+              "..gggordggdgg...",
+              ".ggdgggggoogggg.",
+              ".ggoogdggorgoog.",
+              "..gorggoogggor..",
+              "...gggdorggg....",
+              ".....d...d......",
+              ".....d...d......",
+              "....d.....d....."
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

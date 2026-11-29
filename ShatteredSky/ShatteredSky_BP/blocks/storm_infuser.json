@@ -1,0 +1,41 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:storm_infuser",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:storm_infuser.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:storm_infuser",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:sound": {
+        "sound": "metal"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "metal"
+      ],
+      "minecraft:geometry": "geometry.shsky.storm_infuser",
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:light_dampening": 0,
+      "shsky:storm_infuser": {},
+      "minecraft:map_color": "#4F8CFF",
+      "minecraft:light_emission": 6,
+      "minecraft:loot": "loot_tables/shsky/blocks/storm_infuser.json"
+    }
+  }
+}

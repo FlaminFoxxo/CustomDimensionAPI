@@ -34,7 +34,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#3B4A53",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -51,6 +50,7 @@
       },
       "minecraft:light_dampening": 0,
       "shsky:slab": {},
+      "minecraft:map_color": "#3B4A53",
       "minecraft:loot": "loot_tables/shsky/blocks/cobbled_umbral_stone_slab.json"
     },
     "permutations": [

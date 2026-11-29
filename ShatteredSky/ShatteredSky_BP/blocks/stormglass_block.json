@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#4F8CFF",
       "minecraft:sound": {
         "sound": "amethyst_block"
       },
@@ -29,6 +28,7 @@
         "minecraft:is_pickaxe_item_destructible"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#4F8CFF",
       "minecraft:light_emission": 6,
       "minecraft:loot": "loot_tables/shsky/blocks/stormglass_block.json"
     }

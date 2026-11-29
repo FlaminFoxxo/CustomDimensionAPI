@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "drift_scale",
+  "layout": "item",
+  "description": "Drift Scale: a cream whale scale with a sky-blue sheen.",
+  "palette": {
+    "outline": "#8A7A5A",
+    "hot": "#FFFDF2",
+    "light": "#F2E8D0",
+    "mid": "#D8C9A8",
+    "dark": "#B0A07E",
+    "accent": "#8FC8F0"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "......####......",
+        "....##hhll##....",
+        "...#hhllllla#...",
+        "..#hllllllaam#..",
+        "..#lllllaammm#..",
+        "..#lllaammmmm#..",
+        "...#aammmmmd#...",
+        "....#mmmmdd#....",
+        ".....#mddd#.....",
+        "......####......",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

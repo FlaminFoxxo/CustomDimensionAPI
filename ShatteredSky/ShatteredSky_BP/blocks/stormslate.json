@@ -21,7 +21,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#4A5268",
       "minecraft:sound": {
         "sound": "deepslate"
       },
@@ -30,6 +29,7 @@
         "stone"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#4A5268",
       "minecraft:loot": "loot_tables/shsky/blocks/stormslate.json"
     }
   }

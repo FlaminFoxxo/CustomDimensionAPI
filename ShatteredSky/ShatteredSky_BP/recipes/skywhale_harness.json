@@ -1,0 +1,39 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:skywhale_harness"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "LSL",
+      "SAS",
+      "LPA"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "S": {
+        "item": "shsky:sunmoth_silk"
+      },
+      "A": {
+        "item": "shsky:aurium_ingot"
+      },
+      "P": {
+        "item": "shsky:goldwood_planks"
+      }
+    },
+    "result": {
+      "item": "shsky:skywhale_harness",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:sunmoth_silk"
+      }
+    ]
+  }
+}

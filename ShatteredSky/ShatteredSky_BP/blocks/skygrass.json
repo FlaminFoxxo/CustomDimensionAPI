@@ -29,7 +29,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#C3D27A",
       "minecraft:sound": {
         "sound": "grass"
       },
@@ -37,6 +36,7 @@
         "minecraft:is_shovel_item_destructible"
       ],
       "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#C3D27A",
       "minecraft:loot": "loot_tables/shsky/blocks/skygrass.json"
     }
   }

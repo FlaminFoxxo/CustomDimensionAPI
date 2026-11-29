@@ -1,0 +1,77 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:sunmoth_hive",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "shsky:honey": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:sunmoth_hive.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.6
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:sunmoth_hive_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "shsky:sunmoth_hive_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "shsky:sunmoth_hive_top",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:sound": {
+        "sound": "wood"
+      },
+      "minecraft:tags": [
+        "minecraft:is_axe_item_destructible",
+        "wood"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "shsky:sunmoth_hive": {},
+      "minecraft:map_color": "#E3C25A",
+      "minecraft:flammable": {
+        "catch_chance_modifier": 5,
+        "destroy_chance_modifier": 20
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('shsky:honey') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "shsky:sunmoth_hive_full",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "shsky:sunmoth_hive_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "shsky:sunmoth_hive_top",
+              "render_method": "opaque"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

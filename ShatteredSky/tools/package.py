@@ -29,6 +29,22 @@ def pack_files(pack: Path):
             yield path
 
 
+PLACEHOLDERS = ROOT / "placeholders"
+
+
+def placeholder_files(pack_name: str):
+    """Stand-in models for files the real pack doesn't have yet (see tools/placeholders.py)."""
+    side = {"ShatteredSky_RP": "RP", "ShatteredSky_BP": "BP"}[pack_name]
+    base = PLACEHOLDERS / side
+    if not base.is_dir():
+        return
+    for path in sorted(base.rglob("*")):
+        if path.is_file():
+            rel = path.relative_to(base)
+            if not (ROOT / pack_name / rel).exists():
+                yield path, rel
+
+
 def write_zip(target: Path, packs: tuple[str, ...], nest: bool) -> int:
     count = 0
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
@@ -36,6 +52,10 @@ def write_zip(target: Path, packs: tuple[str, ...], nest: bool) -> int:
             pack = ROOT / name
             for path in pack_files(pack):
                 arc = path.relative_to(ROOT if nest else pack)
+                zf.write(path, arc.as_posix())
+                count += 1
+            for path, rel in placeholder_files(name):
+                arc = (Path(name) / rel) if nest else rel
                 zf.write(path, arc.as_posix())
                 count += 1
     return count

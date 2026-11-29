@@ -1,0 +1,53 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:updraft_vent",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:updraft_vent.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:updraft_vent_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "shsky:updraft_vent_top",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:sound": {
+        "sound": "metal"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "metal"
+      ],
+      "minecraft:geometry": "geometry.shsky.updraft_vent",
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:light_dampening": 0,
+      "minecraft:tick": {
+        "interval_range": [
+          10,
+          10
+        ],
+        "looping": true
+      },
+      "shsky:updraft": {
+        "height": 20
+      },
+      "minecraft:map_color": "#B08A34",
+      "minecraft:loot": "loot_tables/shsky/blocks/updraft_vent.json"
+    }
+  }
+}

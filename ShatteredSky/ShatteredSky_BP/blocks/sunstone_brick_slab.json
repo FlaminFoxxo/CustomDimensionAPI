@@ -34,7 +34,6 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#E2C98A",
       "minecraft:sound": {
         "sound": "stone"
       },
@@ -51,6 +50,7 @@
       },
       "minecraft:light_dampening": 0,
       "shsky:slab": {},
+      "minecraft:map_color": "#E2C98A",
       "minecraft:loot": "loot_tables/shsky/blocks/sunstone_brick_slab.json"
     },
     "permutations": [

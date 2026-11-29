@@ -21,14 +21,14 @@
           "render_method": "opaque"
         }
       },
-      "minecraft:map_color": "#B39A72",
       "minecraft:sound": {
         "sound": "gravel"
       },
       "minecraft:tags": [
         "minecraft:is_shovel_item_destructible"
       ],
-      "minecraft:geometry": "minecraft:geometry.full_block"
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:map_color": "#B39A72"
     }
   }
 }

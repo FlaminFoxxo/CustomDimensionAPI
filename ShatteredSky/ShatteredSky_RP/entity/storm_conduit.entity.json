@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "shsky:storm_conduit",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/shsky/storm_conduit"
+      },
+      "geometry": {
+        "default": "geometry.shsky.storm_conduit"
+      },
+      "animations": {
+        "spin": "animation.shsky.storm_conduit.spin",
+        "shatter": "animation.shsky.storm_conduit.shatter"
+      },
+      "scripts": {
+        "animate": [
+          "spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.shsky.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#4A5268",
+        "overlay_color": "#7FB8FF"
+      }
+    }
+  }
+}

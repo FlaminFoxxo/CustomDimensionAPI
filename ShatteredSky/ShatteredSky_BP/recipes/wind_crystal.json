@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:wind_crystal"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " E ",
+      "EAE",
+      " E "
+    ],
+    "key": {
+      "E": {
+        "item": "shsky:wind_essence"
+      },
+      "A": {
+        "item": "shsky:aurium_ingot"
+      }
+    },
+    "result": {
+      "item": "shsky:wind_crystal",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:wind_essence"
+      }
+    ]
+  }
+}

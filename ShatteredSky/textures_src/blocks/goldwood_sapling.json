@@ -1,0 +1,41 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "goldwood_sapling",
+  "layout": "plant",
+  "description": "Goldwood Sapling: a little golden tree.",
+  "palette": {
+    "leaf": "#E2B93B",
+    "light": "#F5DC6E",
+    "trunk": "#8A6A3A"
+  },
+  "legend": {
+    "l": "leaf",
+    "h": "light",
+    "t": "trunk"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "target": "plant",
+      "rows": [
+        "................",
+        "................",
+        "......hhl.......",
+        ".....hllll......",
+        "....hlllllll....",
+        "...hllllllll....",
+        "....llllllll....",
+        ".....llltll.....",
+        "......lltl......",
+        ".......t........",
+        ".......t........",
+        "......tt........",
+        ".......t........",
+        ".......t........",
+        ".......t........",
+        "......ttt......."
+      ]
+    }
+  ]
+}

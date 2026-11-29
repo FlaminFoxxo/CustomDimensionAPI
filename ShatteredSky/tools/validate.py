@@ -26,7 +26,13 @@ BP = ROOT / "ShatteredSky_BP"
 RP = ROOT / "ShatteredSky_RP"
 NAMESPACE = "shsky:"
 
+PLACEHOLDERS = ROOT / "placeholders"
+SPAWNABLE: set[str] = set()
 errors: list[str] = []
+
+
+def texture_exists(tex: str) -> bool:
+    return (RP / f"{tex}.png").is_file() or (PLACEHOLDERS / "RP" / f"{tex}.png").is_file()
 warnings: list[str] = []
 
 
@@ -106,6 +112,8 @@ def definition_ids(docs: dict[Path, object]) -> dict[str, list[str]]:
                 continue
             kind = key.split(":", 1)[1]
             found.setdefault(kind, []).append(ident)
+            if kind == "entity" and body["description"].get("is_spawnable"):
+                SPAWNABLE.add(ident)
             if not ident.startswith(NAMESPACE):
                 # Client files may legitimately describe vanilla content (e.g. minecraft:client_biome overrides).
                 err(f"{rel(path)}: identifier '{ident}' must use the {NAMESPACE} namespace")
@@ -150,7 +158,9 @@ def check_lang(ids: dict[str, list[str]]) -> None:
     expected += [f"tile.{i}.name" for i in ids.get("block", [])]
     expected += [f"item.{i}" for i in ids.get("item", [])]
     for ent in ids.get("entity", []):
-        expected += [f"entity.{ent}.name", f"item.spawn_egg.entity.{ent}.name"]
+        expected.append(f"entity.{ent}.name")
+        if ent in SPAWNABLE:
+            expected.append(f"item.spawn_egg.entity.{ent}.name")
     for key in expected:
         if key not in rp_lang:
             err(f"RP en_US.lang has no display name for '{key}'")
@@ -175,10 +185,14 @@ def check_references(docs: dict[Path, object], ids: dict[str, list[str]]) -> Non
     terrain_keys = set(terrain.get("texture_data", {})) if isinstance(terrain, dict) else set()
     item_keys = set(item_atlas.get("texture_data", {})) if isinstance(item_atlas, dict) else set()
     geometries: set[str] = set()
+    animations: set[str] = set()
     features: set[str] = set(ids.get("ore_feature", [])) | set(ids.get("scatter_feature", []))
-    for path, doc in docs.items():
+    sources = list(docs.items()) + [(p, json.loads(p.read_text())) for p in sorted(PLACEHOLDERS.rglob("*.json"))]
+    for path, doc in sources:
         if isinstance(doc, dict) and isinstance(doc.get("minecraft:geometry"), list):
             geometries |= {g["description"]["identifier"] for g in doc["minecraft:geometry"]}
+        if isinstance(doc, dict) and isinstance(doc.get("animations"), dict):
+            animations |= set(doc["animations"])
 
     def item_ref(value: str, where: str) -> None:
         if value.startswith("minecraft:"):
@@ -198,8 +212,15 @@ def check_references(docs: dict[Path, object], ids: dict[str, list[str]]) -> Non
         if flip["atlas_tile"] not in terrain_keys:
             err(f"flipbook atlas_tile '{flip['atlas_tile']}' is not in terrain_texture.json")
 
-    registered = set(re.findall(r'registerCustomComponent\(\s*"([^"]+)"', "\n".join(
-        p.read_text(encoding="utf-8") for p in (BP / "scripts").rglob("*.js"))))
+    sounds = docs.get(RP / "sounds.json") or {}
+    for eid in (sounds.get("entity_sounds", {}).get("entities", {}) if isinstance(sounds, dict) else {}):
+        if eid not in set(ids.get("entity", [])):
+            err(f"sounds.json: entity sounds for unknown entity '{eid}'")
+
+    scripts_text = "\n".join(p.read_text(encoding="utf-8") for p in (BP / "scripts").rglob("*.js"))
+    registered = set(re.findall(r'registerCustomComponent\(\s*"([^"]+)"', scripts_text))
+    # components/index.js registers from id -> component maps.
+    registered |= set(re.findall(r'"(shsky:[a-z0-9_]+)":\s*[A-Z]\w*Component\b', scripts_text))
 
     for path, doc in docs.items():
         if not isinstance(doc, dict):
@@ -256,6 +277,24 @@ def check_references(docs: dict[Path, object], ids: dict[str, list[str]]) -> Non
                 if key == "items":
                     for entry in value:
                         item_ref(entry, where)
+        client = doc.get("minecraft:client_entity")
+        if isinstance(client, dict):
+            d = client["description"]
+            item_ref_entity = d["identifier"]
+            if item_ref_entity not in set(ids.get("entity", [])):
+                err(f"{where}: client entity for unknown entity '{item_ref_entity}'")
+            for gid in d.get("geometry", {}).values():
+                if gid not in geometries:
+                    err(f"{where}: geometry '{gid}' has no model (real or placeholder)")
+            for aid in d.get("animations", {}).values():
+                if not aid.startswith(("animation.common.", "controller.animation.common.")) and aid not in animations:
+                    err(f"{where}: animation '{aid}' is not defined (real or placeholder)")
+            for tex in d.get("textures", {}).values():
+                if not texture_exists(tex):
+                    err(f"{where}: texture {tex}.png is missing (real or placeholder)")
+        rules = doc.get("minecraft:spawn_rules")
+        if isinstance(rules, dict) and rules["description"]["identifier"] not in set(ids.get("entity", [])):
+            err(f"{where}: spawn rules for unknown entity '{rules['description']['identifier']}'")
         attachable = doc.get("minecraft:attachable")
         if isinstance(attachable, dict):
             item_ref(attachable["description"]["identifier"], where)

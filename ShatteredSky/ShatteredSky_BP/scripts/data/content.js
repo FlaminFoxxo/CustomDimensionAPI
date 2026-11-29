@@ -214,3 +214,8 @@ export const SLABS = Object.freeze([
 export const STRIPPABLE = Object.freeze({
   "shsky:goldwood_log": "shsky:stripped_goldwood_log"
 });
+
+export const TRINKETS = Object.freeze([
+  "shsky:featherfall_charm",
+  "shsky:eye_of_the_tempest"
+]);

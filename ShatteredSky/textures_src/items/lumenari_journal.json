@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "lumenari_journal",
+  "layout": "item",
+  "description": "Lumenari Journal: a violet leather book with a gold star on the cover.",
+  "palette": {
+    "outline": "#1F1440",
+    "cover": "#4A3A8E",
+    "gold": "#FFD45A",
+    "white": "#F2E8D0"
+  },
+  "legend": {
+    "#": "outline",
+    "h": "hot",
+    "l": "light",
+    "m": "mid",
+    "d": "dark",
+    "a": "accent",
+    "w": "white",
+    "g": "gold",
+    "K": "handle",
+    "k": "black",
+    "o": "fruit",
+    "y": "honey",
+    "r": "needle",
+    "b": "cover",
+    "c": "crust"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "..############..",
+        "..#bbbbbbbbbbw#.",
+        "..#bbbbbbbbbbw#.",
+        "..#bbbbggbbbbw#.",
+        "..#bbbggggbbbw#.",
+        "..#bbbbggbbbbw#.",
+        "..#bbbbbbbbbbw#.",
+        "..#bbbbbbbbbbw#.",
+        "..#bbbbbbbbbbw#.",
+        "..#bbbbbbbbbbw#.",
+        "..############..",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}
