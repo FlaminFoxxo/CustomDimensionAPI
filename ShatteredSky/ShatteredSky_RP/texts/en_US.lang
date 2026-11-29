@@ -1,0 +1,16 @@
+## Shattered Sky - English (US)
+## Every display name in the add-on lives in this file. Sections are added phase by phase.
+
+## ---------- Pack ----------
+pack.name=Shattered Sky
+pack.description=The sky cracked. Climb three lost realms toward the thing that broke it. (Resource Pack)
+
+## ---------- Realms ----------
+shsky.realm.overworld=The Overworld
+shsky.realm.overworld.subtitle=Home, under a cracked sky
+shsky.realm.skyshards=The Skyshards
+shsky.realm.skyshards.subtitle=Where the Lumenari lived
+shsky.realm.underglow=The Underglow
+shsky.realm.underglow.subtitle=Where the starlight rotted
+shsky.realm.hollow_throne=The Hollow Throne
+shsky.realm.hollow_throne.subtitle=Where it still waits

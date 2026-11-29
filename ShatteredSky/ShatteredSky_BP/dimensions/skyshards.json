@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:dimension": {
+    "description": {
+      "identifier": "shsky:skyshards"
+    },
+    "components": {
+      "minecraft:generation": {
+        "generator_type": "void"
+      }
+    }
+  }
+}
