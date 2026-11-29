@@ -1,0 +1,44 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "starheart",
+  "layout": "item",
+  "description": "Starheart: a white-gold star core inside a cracked violet shell.",
+  "palette": {
+    "outline": "#2A1450",
+    "shell": "#6B4FB8",
+    "gold": "#FFC93C",
+    "white": "#FFFFFF"
+  },
+  "legend": {
+    "#": "outline",
+    "s": "shell",
+    "g": "gold",
+    "w": "white"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "......####......",
+        "....##ssss##....",
+        "...#sggggss#....",
+        "..#ssgwwgg#s#...",
+        "..#sgwwwwgss#...",
+        "..#sgwwwwggs#...",
+        "..#s#gwwggss#...",
+        "...#ssggggs#....",
+        "....##ssss##....",
+        "......####......",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

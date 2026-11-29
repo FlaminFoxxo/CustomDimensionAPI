@@ -1,0 +1,59 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:rotsteel_pickaxe",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:rotsteel_pickaxe",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 1400
+      },
+      "minecraft:damage": 6,
+      "minecraft:enchantable": {
+        "slot": "pickaxe",
+        "value": 10
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "shsky:rotsteel_ingot"
+            ],
+            "repair_amount": "q.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_pickaxe",
+          "minecraft:diamond_tier",
+          "shsky:attuned_aurium",
+          "shsky:tier_rotsteel"
+        ]
+      },
+      "shsky:tool": {
+        "tier": "rotsteel",
+        "kind": "pickaxe"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "q.any_tag('minecraft:is_pickaxe_item_destructible')"
+            },
+            "speed": 9
+          }
+        ]
+      }
+    }
+  }
+}

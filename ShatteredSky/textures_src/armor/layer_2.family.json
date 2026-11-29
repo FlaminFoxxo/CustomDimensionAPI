@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky armor layer_2",
+  "description": "Armor layer 2 (leggings): metal plates over hips and legs with a trim belt and an accent buckle.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "humanoid",
+    "description": "Armor layer 2 (leggings): metal plates over hips and legs with a trim belt and an accent buckle.",
+    "palette": {
+      "metal": "#E3C25A",
+      "trim": "#F6E7A8",
+      "accent": "#8FC8F0"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "id": "hips",
+        "target": "body",
+        "y": 7,
+        "h": 5,
+        "color": "metal",
+        "kind": "metal",
+        "seed": 6
+      },
+      {
+        "op": "rect",
+        "target": "body.front+right+back+left",
+        "y": 7,
+        "h": 1,
+        "color": "trim"
+      },
+      {
+        "op": "points",
+        "target": "body.front",
+        "points": [
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "color": "accent"
+      },
+      {
+        "op": "material",
+        "id": "legs",
+        "target": "rightLeg",
+        "color": "metal",
+        "kind": "metal",
+        "seed": 7
+      },
+      {
+        "op": "clear",
+        "target": "rightLeg.bottom"
+      },
+      {
+        "op": "rect",
+        "target": "rightLeg.front",
+        "y": 5,
+        "h": 1,
+        "color": "trim"
+      },
+      {
+        "op": "lighting"
+      }
+    ]
+  },
+  "variants": {
+    "shsky-aurium-2": {
+      "palette": {
+        "metal": "#E3C25A",
+        "trim": "#F6E7A8",
+        "accent": "#8FC8F0"
+      }
+    },
+    "shsky-glimmerite-2": {
+      "palette": {
+        "metal": "#2FB8AC",
+        "trim": "#9FF5EC",
+        "accent": "#7A3FD0"
+      }
+    },
+    "shsky-voidglass-2": {
+      "palette": {
+        "metal": "#2A2442",
+        "trim": "#E8E6FF",
+        "accent": "#C9C4FF"
+      }
+    },
+    "shsky-starforged-2": {
+      "palette": {
+        "metal": "#E8D9A0",
+        "trim": "#FFF4CC",
+        "accent": "#7A4FD0"
+      }
+    }
+  }
+}

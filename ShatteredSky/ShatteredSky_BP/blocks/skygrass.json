@@ -1,0 +1,43 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:skygrass",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:skygrass.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.6
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:skygrass_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "shsky:skygrass_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "shsky:skygrass_bottom",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#C3D27A",
+      "minecraft:sound": {
+        "sound": "grass"
+      },
+      "minecraft:tags": [
+        "minecraft:is_shovel_item_destructible"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:loot": "loot_tables/shsky/blocks/skygrass.json"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:rotsteel_grate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:rotsteel_block"
+      }
+    },
+    "result": {
+      "item": "shsky:rotsteel_grate",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "shsky:rotsteel_block"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "shsky:smelt_cobbled_skystone"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "shsky:cobbled_skystone",
+    "output": "shsky:skystone"
+  }
+}

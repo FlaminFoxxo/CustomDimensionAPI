@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:raw_rotsteel_block",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:raw_rotsteel_block.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:raw_rotsteel_block",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#6F7F4E",
+      "minecraft:sound": {
+        "sound": "stone"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "stone"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:loot": "loot_tables/shsky/blocks/raw_rotsteel_block.json"
+    }
+  }
+}

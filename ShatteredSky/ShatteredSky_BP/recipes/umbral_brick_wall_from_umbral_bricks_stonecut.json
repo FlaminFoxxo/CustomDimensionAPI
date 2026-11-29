@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:umbral_brick_wall_from_umbral_bricks_stonecut"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:umbral_bricks",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:umbral_brick_wall",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:umbral_bricks"
+      }
+    ]
+  }
+}

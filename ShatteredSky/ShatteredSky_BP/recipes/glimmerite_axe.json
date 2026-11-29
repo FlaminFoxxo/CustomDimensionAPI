@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_axe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XX",
+      "XS",
+      " S"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:refined_glimmerite"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_axe",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:refined_glimmerite"
+      }
+    ]
+  }
+}

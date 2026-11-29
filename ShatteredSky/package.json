@@ -4,14 +4,17 @@
   "private": true,
   "description": "Shattered Sky - Minecraft Bedrock add-on (dev tooling only; nothing here ships in the packs).",
   "scripts": {
+    "textures": "python3 tools/build_textures.py",
+    "content": "python3 tools/gen_content.py",
     "typecheck": "tsc -p jsconfig.json",
     "validate": "python3 tools/validate.py",
-    "build": "python3 tools/package.py",
-    "check": "npm run typecheck && npm run validate"
+    "check": "npm run typecheck && npm run validate",
+    "build": "npm run textures && npm run content && npm run check && python3 tools/package.py --no-validate"
   },
   "devDependencies": {
     "@minecraft/server": "2.11.0",
     "@minecraft/server-ui": "2.3.0",
+    "texel-mcp": "0.9.2",
     "typescript": "^5.9.3"
   }
 }

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky stone_polished",
+  "description": "Polished realm stone: smooth face inside a raised one-pixel frame.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "base": "#CFC8B8"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "target": "block",
+        "color": "base~1",
+        "kind": "plain",
+        "seed": 2
+      },
+      {
+        "op": "noise",
+        "target": "block",
+        "jitter": 2,
+        "seed": 4
+      },
+      {
+        "op": "bevel",
+        "target": "block",
+        "color": "base~1",
+        "light": "base~2",
+        "dark": "base~-1",
+        "depth": 1
+      }
+    ]
+  },
+  "variants": {
+    "polished-skystone": {
+      "palette": {
+        "base": "#CFC8B8"
+      }
+    },
+    "polished-umbral-stone": {
+      "palette": {
+        "base": "#3B4A53"
+      }
+    },
+    "polished-voidstone": {
+      "palette": {
+        "base": "#1D1828"
+      }
+    }
+  }
+}

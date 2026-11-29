@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "shsky:smelt_sky_fragment_ore"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "shsky:sky_fragment_ore",
+    "output": "shsky:sky_fragment"
+  }
+}

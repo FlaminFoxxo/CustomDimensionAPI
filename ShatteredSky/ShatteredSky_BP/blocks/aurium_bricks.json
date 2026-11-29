@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:aurium_bricks",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:aurium_bricks.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:aurium_bricks",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#EAD38C",
+      "minecraft:sound": {
+        "sound": "metal"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "metal"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:loot": "loot_tables/shsky/blocks/aurium_bricks.json"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:voidglass_shovel",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:voidglass_shovel",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 2600
+      },
+      "minecraft:damage": 6,
+      "minecraft:enchantable": {
+        "slot": "shovel",
+        "value": 15
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "shsky:voidglass_plate"
+            ],
+            "repair_amount": "q.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_shovel",
+          "minecraft:netherite_tier",
+          "shsky:attuned_aurium",
+          "shsky:attuned_glimmerite",
+          "shsky:attuned_void",
+          "shsky:tier_voidglass",
+          "minecraft:transformable_items"
+        ]
+      },
+      "shsky:tool": {
+        "tier": "voidglass",
+        "kind": "shovel"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "q.any_tag('minecraft:is_shovel_item_destructible')"
+            },
+            "speed": 10
+          }
+        ]
+      }
+    }
+  }
+}

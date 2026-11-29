@@ -106,6 +106,7 @@ Every script API this design relies on is present in the **stable** 2.11.0 typin
 | Parrot-style shoulder perch for Stormhawk | Hardcoded to parrots | Stormhawk hover-follows its owner |
 | Original music | Can't be authored in code | Sound definitions point to vanilla tracks as placeholders, with named OGG slots for a composer |
 | Hand-made `.mcstructure` files | Binary NBT | A Python tool compiles text blueprints into `.mcstructure`, so structures stay source-controlled |
+| Tool-gated block drops | Custom blocks can't declare a required tool. Silk Touch always drops the block, and explosions drop nothing | `match_tool` loot conditions on our tier tags. Script adds Fortune, ore XP and wrong-tool hints. Attuned ores have no smelting recipe, so Silk Touch can't skip the gate |
 | Armor above netherite | Armor points cap at 20 | Higher tiers add **script damage reduction** (`beforeEvents.entityHurt`), more durability and set bonuses |
 | End credits | No credits API | Camera sequence, title cards and the journal epilogue |
 | Healing the Overworld sky | Vanilla sky can't be repainted per world by script | Before victory: a faint "cracked sky" fog tint and aurora-crack particles at night for Overworld players who have found a Sky Fragment. After victory these stop for everyone and a starfall celebration plays. Vanilla client biomes are not overridden, for compatibility with other packs |
@@ -225,7 +226,7 @@ Three **Echoes of a Lumenari** (one per realm) give quests and voice the lore. T
 |---|---|
 | Sunstone | Sunstone Bricks, Stairs, Slab, Wall, Chiseled Sunstone |
 | Skystone | Skystone, Cobbled / Polished Skystone, Skystone Bricks, each with Stairs / Slab / Wall |
-| Goldwood | Log, Stripped Log, Planks, Stairs, Slab, Leaves, Sapling |
+| Goldwood | Log, Stripped Log, Planks, Stairs, Slab, Leaves (Sapling arrives in Phase 3 with tree generation) |
 | Aurium | Raw Aurium Block, Block of Aurium, Aurium Bricks + Stairs / Slab / Wall |
 | Stormslate | Stormslate, Charged Stormslate, Block of Stormglass |
 | Umbral | Umbral Stone, Cobbled / Polished Umbral Stone, Umbral Bricks, each with Stairs / Slab / Wall |
@@ -251,7 +252,7 @@ Damage is the tooltip "Attack Damage". Vanilla rows are references.
 | **Rotsteel** (side branch) | diamond | 1400 | 9 | 9 | 8 | 10 | Rotsteel Ingot | *Rot* (§5.4) |
 | Netherite *(vanilla)* | netherite | 2031 | 9 | 9 | 8 | 15 | Netherite Ingot | — |
 | **Voidglass** | netherite + `attuned_void` | 2600 | 10 | 10 | 9 | 15 | Voidglass Plate | *Void Edge:* 15% of each hit ignores armor |
-| **Starforged** | netherite + all | 3600 | 12 | 12 | 11 | 18 | Starheart Shard | *Starfall:* critical hits release a star shard (+4 damage, 2-block radius), 3 s internal cooldown |
+| **Starforged** | netherite + all | 3600 | 12 | 12 | 11 | 18 | Starheart Shard | Void Edge, plus *Starfall:* critical hits release a star shard (+4 damage, 2-block radius), 3 s internal cooldown |
 
 Each tier has a sword, pickaxe, axe, shovel and hoe. Rotsteel has a sword, pickaxe and axe, plus the Rotfang Scythe.
 

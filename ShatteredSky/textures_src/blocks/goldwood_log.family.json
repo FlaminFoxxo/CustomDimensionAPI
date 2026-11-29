@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky goldwood logs",
+  "description": "Goldwood logs: gold-brown bark side, ringed end.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block_column",
+    "palette": {
+      "bark": "#8A6A3A",
+      "ring": "#C9A15A",
+      "ringDark": "#9C7A3E"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "id": "bark",
+        "target": "side",
+        "color": "bark",
+        "kind": "plain",
+        "seed": 4
+      },
+      {
+        "op": "pixels",
+        "id": "streaks",
+        "target": "side",
+        "legend": {
+          "d": "bark~-1",
+          "D": "bark~-2",
+          "l": "bark~1"
+        },
+        "rows": [
+          "d....d.l.d.D...l",
+          "...l.....d.D.d.l",
+          "d..l.d.l.d.D.d..",
+          "..Dl.d.l.d.D.d.l",
+          "d.Dl.d.l.....d..",
+          "d....d.l.d...d.l",
+          "d.D..d...d.D.d.l",
+          "d.Dl.d...d...d.l",
+          "d..l.d.l.d...d.l",
+          "d.Dl.d...d.D....",
+          "..Dl.d...d.D.d.l",
+          "d..l.d.l.d.D...l",
+          "d.Dl.d.l.d.D.d..",
+          "d.D..d.l.d.D...l",
+          "..Dl.d.l...D.d..",
+          "d..l.d...d.D.d.l"
+        ]
+      },
+      {
+        "op": "material",
+        "target": "end",
+        "color": "ring",
+        "kind": "wood",
+        "seed": 5
+      },
+      {
+        "op": "pixels",
+        "target": "end",
+        "legend": {
+          "b": "bark",
+          "r": "ringDark"
+        },
+        "rows": [
+          "bbbbbbbbbbbbbbbb",
+          "b..............b",
+          "b.rrrrrrrrrrrr.b",
+          "b.r..........r.b",
+          "b.r.rrrrrrrr.r.b",
+          "b.r.r......r.r.b",
+          "b.r.r.rrrr.r.r.b",
+          "b.r.r.r..r.r.r.b",
+          "b.r.r.r..r.r.r.b",
+          "b.r.r.rrrr.r.r.b",
+          "b.r.r......r.r.b",
+          "b.r.rrrrrrrr.r.b",
+          "b.r..........r.b",
+          "b.rrrrrrrrrrrr.b",
+          "b..............b",
+          "bbbbbbbbbbbbbbbb"
+        ]
+      }
+    ],
+    "description": "Goldwood log: gold-brown bark with vertical streaks on the side, growth rings on the end."
+  },
+  "variants": {
+    "goldwood-log": {},
+    "stripped-goldwood-log": {
+      "palette": {
+        "bark": "#D9B26A",
+        "ring": "#E8C985",
+        "ringDark": "#C9A15A"
+      }
+    }
+  }
+}

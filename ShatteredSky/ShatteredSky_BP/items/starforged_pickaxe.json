@@ -1,0 +1,62 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:starforged_pickaxe",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:starforged_pickaxe",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 3600
+      },
+      "minecraft:damage": 9,
+      "minecraft:enchantable": {
+        "slot": "pickaxe",
+        "value": 18
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "shsky:starheart_shard"
+            ],
+            "repair_amount": "q.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_pickaxe",
+          "minecraft:netherite_tier",
+          "shsky:attuned_aurium",
+          "shsky:attuned_glimmerite",
+          "shsky:attuned_void",
+          "shsky:starforged",
+          "shsky:tier_starforged"
+        ]
+      },
+      "shsky:tool": {
+        "tier": "starforged",
+        "kind": "pickaxe"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "q.any_tag('minecraft:is_pickaxe_item_destructible')"
+            },
+            "speed": 12
+          }
+        ]
+      }
+    }
+  }
+}

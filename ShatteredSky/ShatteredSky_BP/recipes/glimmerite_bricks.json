@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_bricks"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BBB",
+      "BIB",
+      "BBB"
+    ],
+    "key": {
+      "B": {
+        "item": "shsky:umbral_bricks"
+      },
+      "I": {
+        "item": "shsky:glimmerite_shard"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_bricks",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "shsky:glimmerite_shard"
+      }
+    ]
+  }
+}

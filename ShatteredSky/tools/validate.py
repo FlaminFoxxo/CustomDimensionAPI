@@ -156,12 +156,121 @@ def check_lang(ids: dict[str, list[str]]) -> None:
             err(f"RP en_US.lang has no display name for '{key}'")
 
 
+def walk(node, path=()):
+    """Yields (path, key, value) for every key in nested dicts/lists."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            yield path, k, v
+            yield from walk(v, path + (k,))
+    elif isinstance(node, list):
+        for i, v in enumerate(node):
+            yield from walk(v, path + (i,))
+
+
+def check_references(docs: dict[Path, object], ids: dict[str, list[str]]) -> None:
+    """Every texture, geometry, item, block, feature and custom component reference must resolve."""
+    known_items = set(ids.get("item", [])) | set(ids.get("block", []))
+    terrain = docs.get(RP / "textures" / "terrain_texture.json", {}) or {}
+    item_atlas = docs.get(RP / "textures" / "item_texture.json", {}) or {}
+    terrain_keys = set(terrain.get("texture_data", {})) if isinstance(terrain, dict) else set()
+    item_keys = set(item_atlas.get("texture_data", {})) if isinstance(item_atlas, dict) else set()
+    geometries: set[str] = set()
+    features: set[str] = set(ids.get("ore_feature", [])) | set(ids.get("scatter_feature", []))
+    for path, doc in docs.items():
+        if isinstance(doc, dict) and isinstance(doc.get("minecraft:geometry"), list):
+            geometries |= {g["description"]["identifier"] for g in doc["minecraft:geometry"]}
+
+    def item_ref(value: str, where: str) -> None:
+        if value.startswith("minecraft:"):
+            return
+        if value not in known_items:
+            err(f"{where}: unknown item or block '{value}'")
+
+    for atlas, keys, folder in ((terrain, terrain_keys, "textures"), (item_atlas, item_keys, "textures")):
+        if isinstance(atlas, dict):
+            for key, entry in atlas.get("texture_data", {}).items():
+                tex = entry.get("textures")
+                if isinstance(tex, str) and not (RP / f"{tex}.png").is_file():
+                    err(f"atlas entry '{key}' points at missing {tex}.png")
+    for flip in docs.get(RP / "textures" / "flipbook_textures.json", []) or []:
+        if not (RP / f"{flip['flipbook_texture']}.png").is_file():
+            err(f"flipbook '{flip['atlas_tile']}' points at a missing texture")
+        if flip["atlas_tile"] not in terrain_keys:
+            err(f"flipbook atlas_tile '{flip['atlas_tile']}' is not in terrain_texture.json")
+
+    registered = set(re.findall(r'registerCustomComponent\(\s*"([^"]+)"', "\n".join(
+        p.read_text(encoding="utf-8") for p in (BP / "scripts").rglob("*.js"))))
+
+    for path, doc in docs.items():
+        if not isinstance(doc, dict):
+            continue
+        where = rel(path)
+        block = doc.get("minecraft:block")
+        if isinstance(block, dict):
+            for _, key, value in walk(block):
+                if key == "texture" and isinstance(value, str) and value.startswith(NAMESPACE) and value not in terrain_keys:
+                    err(f"{where}: texture '{value}' is not in terrain_texture.json")
+                if key == "minecraft:geometry":
+                    gid = value if isinstance(value, str) else value.get("identifier", "")
+                    if not gid.startswith("minecraft:") and gid not in geometries:
+                        err(f"{where}: geometry '{gid}' is not defined in the RP")
+                if key.startswith(NAMESPACE) and isinstance(value, dict) and key not in registered and key != "shsky:double":
+                    err(f"{where}: custom component '{key}' is never registered in scripts")
+                if key == "minecraft:loot" and not (BP / value).is_file():
+                    err(f"{where}: loot table {value} is missing")
+        item = doc.get("minecraft:item")
+        if isinstance(item, dict):
+            comps = item.get("components", {})
+            icon = comps.get("minecraft:icon")
+            icon_key = icon if isinstance(icon, str) else (icon or {}).get("textures", {}).get("default")
+            if icon_key and icon_key not in item_keys:
+                err(f"{where}: icon '{icon_key}' is not in item_texture.json")
+            for key, value in comps.items():
+                if key.startswith(NAMESPACE) and key not in registered:
+                    err(f"{where}: custom component '{key}' is never registered in scripts")
+        for rtype in ("minecraft:recipe_shaped", "minecraft:recipe_shapeless", "minecraft:recipe_furnace",
+                      "minecraft:recipe_smithing_transform"):
+            recipe = doc.get(rtype)
+            if not isinstance(recipe, dict):
+                continue
+            for _, key, value in walk(recipe):
+                if key == "item" and isinstance(value, str):
+                    item_ref(value, where)
+                if key in ("input", "output", "template", "base", "addition", "result") and isinstance(value, str):
+                    item_ref(value, where)
+        if "pools" in doc and "loot_tables" in path.parts:
+            for _, key, value in walk(doc):
+                if key == "name" and isinstance(value, str):
+                    item_ref(value, where)
+        for ftype in ("minecraft:ore_feature",):
+            feature = doc.get(ftype)
+            if isinstance(feature, dict):
+                for rule in feature.get("replace_rules", []):
+                    item_ref(rule["places_block"], where)
+        rule = doc.get("minecraft:feature_rules")
+        if isinstance(rule, dict) and rule["description"]["places_feature"] not in features:
+            err(f"{where}: places_feature '{rule['description']['places_feature']}' is not defined")
+        catalog = doc.get("minecraft:crafting_items_catalog")
+        if isinstance(catalog, dict):
+            for _, key, value in walk(catalog):
+                if key == "items":
+                    for entry in value:
+                        item_ref(entry, where)
+        attachable = doc.get("minecraft:attachable")
+        if isinstance(attachable, dict):
+            item_ref(attachable["description"]["identifier"], where)
+            for tex in attachable["description"].get("textures", {}).values():
+                if "/shsky_" in tex and not (RP / f"{tex}.png").is_file():
+                    err(f"{where}: texture {tex}.png is missing")
+
+
 def main() -> int:
     docs = load_all_json()
     check_manifests(docs)
     ids = definition_ids(docs)
     check_script_imports()
     check_lang(ids)
+    check_references(docs, ids)
     total = sum(len(v) for v in ids.values())
     print(f"Checked {len(docs)} JSON files, {total} namespaced definitions.")
     for w in warnings:

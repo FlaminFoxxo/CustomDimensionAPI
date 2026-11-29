@@ -1,0 +1,65 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:starforged_sword",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:starforged_sword",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 3600
+      },
+      "minecraft:damage": 12,
+      "minecraft:enchantable": {
+        "slot": "sword",
+        "value": 18
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "shsky:starheart_shard"
+            ],
+            "repair_amount": "q.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_sword",
+          "minecraft:netherite_tier",
+          "shsky:attuned_aurium",
+          "shsky:attuned_glimmerite",
+          "shsky:attuned_void",
+          "shsky:starforged",
+          "shsky:tier_starforged"
+        ]
+      },
+      "shsky:tool": {
+        "tier": "starforged",
+        "kind": "sword"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:can_destroy_in_creative": false,
+      "minecraft:digger": {
+        "use_efficiency": false,
+        "destroy_speeds": [
+          {
+            "block": "minecraft:web",
+            "speed": 15
+          },
+          {
+            "block": "minecraft:bamboo",
+            "speed": 15
+          }
+        ]
+      }
+    }
+  }
+}

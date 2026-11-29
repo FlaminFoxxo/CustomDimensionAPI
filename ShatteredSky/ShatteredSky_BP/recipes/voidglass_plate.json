@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:voidglass_plate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:voidglass_shard",
+        "count": 3
+      },
+      {
+        "item": "shsky:refined_glimmerite",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:voidglass_plate",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:voidglass_shard"
+      }
+    ]
+  }
+}

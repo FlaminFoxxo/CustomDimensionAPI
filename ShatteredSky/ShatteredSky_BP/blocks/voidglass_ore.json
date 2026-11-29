@@ -1,0 +1,45 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:voidglass_ore",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:voidglass_ore.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 30.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1200
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:voidglass_ore",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#2A2442",
+      "minecraft:sound": {
+        "sound": "ancient_debris"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "shsky:ore": {
+        "drop": "shsky:voidglass_shard",
+        "xp": [
+          5,
+          10
+        ],
+        "fortune": false,
+        "loot_table": "shsky/blocks/voidglass_ore",
+        "hint": "shsky.hint.attuned_glimmerite"
+      },
+      "minecraft:loot": "loot_tables/shsky/blocks/voidglass_ore.json"
+    }
+  }
+}

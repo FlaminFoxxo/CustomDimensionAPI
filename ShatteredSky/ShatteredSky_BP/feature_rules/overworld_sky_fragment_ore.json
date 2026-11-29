@@ -1,0 +1,54 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "shsky:overworld_sky_fragment_ore_rule",
+      "places_feature": "shsky:overworld_sky_fragment_ore"
+    },
+    "conditions": {
+      "placement_pass": "underground_pass",
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "mountains"
+            },
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "extreme_hills"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 3,
+      "scatter_chance": 40,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          16
+        ]
+      },
+      "y": {
+        "distribution": "uniform",
+        "extent": [
+          110,
+          256
+        ]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          16
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:rotsteel_grate",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:rotsteel_grate.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:rotsteel_grate",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:map_color": "#6F7F4E",
+      "minecraft:sound": {
+        "sound": "copper"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:light_dampening": 0,
+      "minecraft:loot": "loot_tables/shsky/blocks/rotsteel_grate.json"
+    }
+  }
+}

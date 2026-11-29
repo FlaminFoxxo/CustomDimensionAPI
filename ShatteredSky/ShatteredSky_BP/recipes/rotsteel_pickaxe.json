@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:rotsteel_pickaxe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:rotsteel_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "shsky:rotsteel_pickaxe",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:rotsteel_ingot"
+      }
+    ]
+  }
+}

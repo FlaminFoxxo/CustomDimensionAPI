@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "rotsteel_grate",
+  "layout": "block",
+  "description": "Rotsteel Grate: a corroded olive lattice with see-through gaps.",
+  "palette": {
+    "metal": "#6F7F4E",
+    "rot": "#9B45B8"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "metal",
+      "kind": "metal",
+      "seed": 3
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "r": "rot"
+      },
+      "rows": [
+        "................",
+        ".__.__.__.__.__.",
+        ".__.__.__.__.__.",
+        "........r.......",
+        ".__.__.__.__.__.",
+        ".__.__.__.__.__.",
+        "................",
+        ".__.__.__.__.__.",
+        ".__.__.__.__.__.",
+        "...r............",
+        ".__.__.__.__.__.",
+        ".__.__.__.__.__.",
+        "................",
+        ".__.__.__.__.__.",
+        ".__.__.__.__.__.",
+        "..........r....."
+      ]
+    }
+  ]
+}

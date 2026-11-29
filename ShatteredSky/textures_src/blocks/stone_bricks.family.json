@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky stone_bricks",
+  "description": "Running-bond bricks: lit top rows, shadowed bottoms, mortar a few steps darker.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "base": "#CFC8B8",
+      "mortar": "base~-3"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "target": "block",
+        "color": "base",
+        "kind": "stone",
+        "seed": 8
+      },
+      {
+        "op": "pixels",
+        "id": "bricks",
+        "target": "block",
+        "legend": {
+          "m": "mortar",
+          "h": "base~1",
+          "s": "base~-1"
+        },
+        "rows": [
+          "mmmmmmmmmmmmmmmm",
+          "mhhhhhhhmhhhhhhh",
+          "m.......m.......",
+          "msssssssmsssssss",
+          "mmmmmmmmmmmmmmmm",
+          "hhhhmhhhhhhhmhhh",
+          "....m.......m...",
+          "ssssmsssssssmsss",
+          "mmmmmmmmmmmmmmmm",
+          "mhhhhhhhmhhhhhhh",
+          "m.......m.......",
+          "msssssssmsssssss",
+          "mmmmmmmmmmmmmmmm",
+          "hhhhmhhhhhhhmhhh",
+          "....m.......m...",
+          "ssssmsssssssmsss"
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "skystone-bricks": {
+      "palette": {
+        "base": "#CFC8B8"
+      }
+    },
+    "umbral-bricks": {
+      "palette": {
+        "base": "#3B4A53"
+      }
+    },
+    "voidstone-bricks": {
+      "palette": {
+        "base": "#1D1828",
+        "mortar": "#0B0912"
+      }
+    },
+    "sunstone-bricks": {
+      "palette": {
+        "base": "#E2C98A",
+        "mortar": "#B8924A"
+      },
+      "description": "Sunstone Bricks: sandstone gold, warm mortar."
+    },
+    "aurium-bricks": {
+      "palette": {
+        "base": "#EAD38C",
+        "mortar": "#9C7A2E"
+      },
+      "description": "Aurium Bricks: gold-white bricks in bronze mortar."
+    },
+    "glimmerite-bricks": {
+      "palette": {
+        "base": "#2FA79D",
+        "mortar": "#0F3B44"
+      },
+      "description": "Glimmerite Bricks: glowing teal bricks in deep-teal mortar."
+    }
+  }
+}

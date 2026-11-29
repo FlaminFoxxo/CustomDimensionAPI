@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:sunstone_brick_slab"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:sunstone_bricks"
+      }
+    },
+    "result": {
+      "item": "shsky:sunstone_brick_slab",
+      "count": 6
+    },
+    "unlock": [
+      {
+        "item": "shsky:sunstone_bricks"
+      }
+    ]
+  }
+}

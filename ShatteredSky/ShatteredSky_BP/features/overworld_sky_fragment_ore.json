@@ -1,0 +1,20 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "shsky:overworld_sky_fragment_ore"
+    },
+    "count": 2,
+    "replace_rules": [
+      {
+        "places_block": "shsky:sky_fragment_ore",
+        "may_replace": [
+          "minecraft:stone",
+          "minecraft:andesite",
+          "minecraft:diorite",
+          "minecraft:granite"
+        ]
+      }
+    ]
+  }
+}

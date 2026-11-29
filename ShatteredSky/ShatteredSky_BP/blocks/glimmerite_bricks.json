@@ -1,0 +1,36 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:glimmerite_bricks",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:glimmerite_bricks.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:glimmerite_bricks",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#2FA79D",
+      "minecraft:sound": {
+        "sound": "amethyst_block"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:light_emission": 10,
+      "minecraft:loot": "loot_tables/shsky/blocks/glimmerite_bricks.json"
+    }
+  }
+}

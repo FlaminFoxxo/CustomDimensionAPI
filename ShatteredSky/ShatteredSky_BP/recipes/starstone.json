@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:starstone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "VVV",
+      "VGV",
+      "VVV"
+    ],
+    "key": {
+      "V": {
+        "item": "shsky:voidstone"
+      },
+      "G": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "result": {
+      "item": "shsky:starstone",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "shsky:voidstone"
+      }
+    ]
+  }
+}

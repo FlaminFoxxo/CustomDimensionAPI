@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_boots"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "X X",
+      "X X"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:refined_glimmerite"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_boots",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:refined_glimmerite"
+      }
+    ]
+  }
+}

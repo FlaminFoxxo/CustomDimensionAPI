@@ -1,0 +1,35 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:voidglass_block",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:voidglass_block.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 20.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1200
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:voidglass_block",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#2A2442",
+      "minecraft:sound": {
+        "sound": "amethyst_block"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:loot": "loot_tables/shsky/blocks/voidglass_block.json"
+    }
+  }
+}

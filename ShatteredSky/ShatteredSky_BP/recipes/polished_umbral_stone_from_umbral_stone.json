@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:polished_umbral_stone_from_umbral_stone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:umbral_stone"
+      }
+    },
+    "result": {
+      "item": "shsky:polished_umbral_stone",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "shsky:umbral_stone"
+      }
+    ]
+  }
+}

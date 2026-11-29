@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky chestplates",
+  "description": "One chestplate silhouette recoloured per tier. Chestplate with shoulder plates, a central accent gem and a darker lower edge.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "name": "chestplate",
+    "layout": "item",
+    "description": "Chestplate with shoulder plates, a central accent gem and a darker lower edge.",
+    "palette": {
+      "outline": "#5E4416",
+      "dark": "#B08A34",
+      "mid": "#E3C25A",
+      "light": "#F6E7A8",
+      "hot": "#FFFDF2",
+      "accent": "#8FC8F0",
+      "handle": "#8A6A3A",
+      "handleDark": "#5E4422"
+    },
+    "legend": {
+      "#": "outline",
+      "d": "dark",
+      "m": "mid",
+      "l": "light",
+      "h": "hot",
+      "a": "accent",
+      "H": "handle",
+      "K": "handleDark"
+    },
+    "layers": [
+      {
+        "op": "pixels",
+        "id": "shape",
+        "target": "item",
+        "rows": [
+          "................",
+          "..####....####..",
+          ".#lhl#....#lmd#.",
+          ".#llm######mmd#.",
+          ".#lmmmmhhmmmmd#.",
+          "..##mmlmmmmd##..",
+          "...#mmmaammd#...",
+          "...#lmmaammd#...",
+          "...#mmmmmmmd#...",
+          "...#mmmmmmdd#...",
+          "...#ddmmmmdd#...",
+          "...##########...",
+          "................",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "aurium-chestplate": {
+      "palette": {
+        "outline": "#5E4416",
+        "dark": "#B08A34",
+        "mid": "#E3C25A",
+        "light": "#F6E7A8",
+        "hot": "#FFFDF2",
+        "accent": "#8FC8F0",
+        "handle": "#8A6A3A",
+        "handleDark": "#5E4422"
+      },
+      "description": "Aurium chestplate: pale gold-white metal, sky-blue accent."
+    },
+    "glimmerite-chestplate": {
+      "palette": {
+        "outline": "#0B3B3A",
+        "dark": "#1F8C86",
+        "mid": "#3FE0D0",
+        "light": "#9FF5EC",
+        "hot": "#EFFFFD",
+        "accent": "#7A3FD0",
+        "handle": "#3A4652",
+        "handleDark": "#1F2830"
+      },
+      "description": "Glimmerite chestplate: glowing teal crystal, violet accent."
+    },
+    "voidglass-chestplate": {
+      "palette": {
+        "outline": "#000000",
+        "dark": "#14101F",
+        "mid": "#2A2442",
+        "light": "#4E4775",
+        "hot": "#FFFFFF",
+        "accent": "#C9C4FF",
+        "handle": "#22202C",
+        "handleDark": "#0E0D14"
+      },
+      "description": "Voidglass chestplate: black glass with white star edges."
+    },
+    "starforged-chestplate": {
+      "palette": {
+        "outline": "#2A1450",
+        "dark": "#6B4FB8",
+        "mid": "#E8D9A0",
+        "light": "#FFF4CC",
+        "hot": "#FFFFFF",
+        "accent": "#FFC93C",
+        "handle": "#4A3A6E",
+        "handleDark": "#2A1F44"
+      },
+      "description": "Starforged chestplate: white-gold metal, violet outline, gold star accent."
+    }
+  }
+}

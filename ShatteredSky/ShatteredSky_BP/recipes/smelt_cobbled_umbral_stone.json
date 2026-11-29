@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "shsky:smelt_cobbled_umbral_stone"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "shsky:cobbled_umbral_stone",
+    "output": "shsky:umbral_stone"
+  }
+}

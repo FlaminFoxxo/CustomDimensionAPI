@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:voidstone_brick_stairs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "X  ",
+      "XX ",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:voidstone_bricks"
+      }
+    },
+    "result": {
+      "item": "shsky:voidstone_brick_stairs",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "shsky:voidstone_bricks"
+      }
+    ]
+  }
+}

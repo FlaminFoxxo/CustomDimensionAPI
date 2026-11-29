@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_helmet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "X X"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:refined_glimmerite"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_helmet",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:refined_glimmerite"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:goldwood_slab"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:goldwood_planks"
+      }
+    },
+    "result": {
+      "item": "shsky:goldwood_slab",
+      "count": 6
+    },
+    "unlock": [
+      {
+        "item": "shsky:goldwood_planks"
+      }
+    ]
+  }
+}

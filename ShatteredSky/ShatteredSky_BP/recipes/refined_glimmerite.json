@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:refined_glimmerite"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:glimmerite_shard",
+        "count": 4
+      },
+      {
+        "item": "shsky:aurium_ingot",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:refined_glimmerite",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:glimmerite_shard"
+      }
+    ]
+  }
+}

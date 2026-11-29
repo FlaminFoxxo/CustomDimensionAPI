@@ -1,13 +1,19 @@
 // Shattered Sky - script entry point.
-// Phase 1: realm dimension smoke test (dimension check, realm titles, test teleport commands).
-// Every later system registers itself from here, in startup (components, commands) or worldLoad.
+// Startup: custom components and commands (must be registered before the world loads).
+// worldLoad: every runtime system subscribes its events and intervals.
 
 import { system, world } from "@minecraft/server";
 import { ADDON, SCRIPT_MODULES } from "./config.js";
+import { registerComponents } from "./components/index.js";
+import { initBuildingInteractions } from "./components/blocks/building.js";
 import { registerCommands } from "./core/commands.js";
+import { initPlayerState } from "./core/player_state.js";
 import { initRealms, verifyDimensions } from "./core/realms.js";
+import { initDamage } from "./gear/damage.js";
+import { initSetBonuses } from "./gear/set_bonuses.js";
 
 system.beforeEvents.startup.subscribe((event) => {
+  registerComponents(event);
   registerCommands(event.customCommandRegistry);
 });
 
@@ -25,5 +31,9 @@ world.afterEvents.worldLoad.subscribe(() => {
         `Realms: ${report.map((r) => r.dimensionId).join(", ")}`
     );
   }
+  initPlayerState();
   initRealms();
+  initBuildingInteractions();
+  initSetBonuses();
+  initDamage();
 });

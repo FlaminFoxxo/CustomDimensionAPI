@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:polished_voidstone_from_voidstone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:voidstone"
+      }
+    },
+    "result": {
+      "item": "shsky:polished_voidstone",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "shsky:voidstone"
+      }
+    ]
+  }
+}

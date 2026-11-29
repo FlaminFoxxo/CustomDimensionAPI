@@ -1,0 +1,129 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:cobbled_umbral_stone_slab",
+      "menu_category": {
+        "category": "construction"
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:vertical_half"
+          ]
+        }
+      },
+      "states": {
+        "shsky:double": [
+          false,
+          true
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:cobbled_umbral_stone_slab.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:cobbled_umbral_stone",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#3B4A53",
+      "minecraft:sound": {
+        "sound": "stone"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "stone"
+      ],
+      "minecraft:geometry": {
+        "identifier": "geometry.shsky.slab",
+        "bone_visibility": {
+          "bottom": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('shsky:double')",
+          "top": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('shsky:double')"
+        }
+      },
+      "minecraft:light_dampening": 0,
+      "shsky:slab": {},
+      "minecraft:loot": "loot_tables/shsky/blocks/cobbled_umbral_stone_slab.json"
+    },
+    "permutations": [
+      {
+        "condition": "!q.block_state('shsky:double') && q.block_state('minecraft:vertical_half') == 'bottom'",
+        "components": {
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -8
+              ],
+              "size": [
+                16,
+                8,
+                16
+              ]
+            }
+          ],
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('shsky:double') && q.block_state('minecraft:vertical_half') == 'top'",
+        "components": {
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                8,
+                -8
+              ],
+              "size": [
+                16,
+                8,
+                16
+              ]
+            }
+          ],
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('shsky:double')",
+        "components": {
+          "minecraft:collision_box": true,
+          "minecraft:selection_box": true,
+          "minecraft:light_dampening": 15
+        }
+      }
+    ]
+  }
+}

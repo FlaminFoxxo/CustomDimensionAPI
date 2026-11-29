@@ -1,0 +1,32 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "match_tool",
+          "minecraft:match_tool_filter_all": [
+            "minecraft:is_tool",
+            "minecraft:is_pickaxe",
+            "shsky:attuned_aurium"
+          ]
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "shsky:stormglass_shard",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

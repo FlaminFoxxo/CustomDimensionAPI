@@ -1,0 +1,62 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:glimmerite_cluster",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:glimmerite_cluster.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:glimmerite_cluster",
+          "render_method": "alpha_test_single_sided",
+          "ambient_occlusion": 0.0,
+          "face_dimming": false
+        }
+      },
+      "minecraft:map_color": "#3FE0D0",
+      "minecraft:sound": {
+        "sound": "amethyst_cluster"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ],
+      "minecraft:geometry": "minecraft:geometry.cross",
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          12,
+          12
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:light_emission": 8,
+      "shsky:ore": {
+        "drop": "shsky:glimmerite_shard",
+        "xp": [
+          1,
+          3
+        ],
+        "fortune": true,
+        "loot_table": "shsky/blocks/glimmerite_cluster",
+        "hint": "shsky.hint.attuned_aurium"
+      },
+      "minecraft:loot": "loot_tables/shsky/blocks/glimmerite_cluster.json"
+    }
+  }
+}

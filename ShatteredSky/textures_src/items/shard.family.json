@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky shard",
+  "description": "Long diagonal crystal shard with a hot edge and an accent core.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "name": "shard",
+    "layout": "item",
+    "description": "Long diagonal crystal shard with a hot edge and an accent core.",
+    "palette": {
+      "outline": "#5E4416",
+      "dark": "#B08A34",
+      "mid": "#E3C25A",
+      "light": "#F6E7A8",
+      "hot": "#FFFDF2",
+      "accent": "#8FC8F0"
+    },
+    "legend": {
+      "#": "outline",
+      "d": "dark",
+      "m": "mid",
+      "l": "light",
+      "h": "hot",
+      "a": "accent",
+      "H": "handle",
+      "K": "handleDark"
+    },
+    "layers": [
+      {
+        "op": "pixels",
+        "id": "shape",
+        "target": "item",
+        "rows": [
+          "................",
+          "................",
+          "..........##....",
+          ".........#hh#...",
+          "........#hla#...",
+          ".......#hlma#...",
+          "......#hlmma#...",
+          ".....#hlmmd#....",
+          "....#hlmmd#.....",
+          "...#lmmdd#......",
+          "...#mmdd#.......",
+          "...#mdd#........",
+          "....##..........",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "stormglass-shard": {
+      "palette": {
+        "outline": "#141A36",
+        "dark": "#2E4DA8",
+        "mid": "#4F8CFF",
+        "light": "#A9C8FF",
+        "hot": "#F2F7FF",
+        "accent": "#C77DFF"
+      },
+      "description": "Stormglass Shard: electric blue with a violet core."
+    },
+    "glimmerite-shard": {
+      "palette": {
+        "outline": "#0B3B3A",
+        "dark": "#1F8C86",
+        "mid": "#3FE0D0",
+        "light": "#9FF5EC",
+        "hot": "#EFFFFD",
+        "accent": "#7A3FD0"
+      },
+      "description": "Glimmerite Shard: glowing teal with a violet core."
+    },
+    "voidglass-shard": {
+      "palette": {
+        "outline": "#000000",
+        "dark": "#14101F",
+        "mid": "#2A2442",
+        "light": "#4E4775",
+        "hot": "#FFFFFF",
+        "accent": "#C9C4FF"
+      },
+      "description": "Voidglass Shard: black glass with a white star edge."
+    },
+    "starheart-shard": {
+      "palette": {
+        "outline": "#2A1450",
+        "dark": "#6B4FB8",
+        "mid": "#E8D9A0",
+        "light": "#FFF4CC",
+        "hot": "#FFFFFF",
+        "accent": "#FFC93C"
+      },
+      "description": "Starheart Shard: white-gold with a gold star core."
+    }
+  }
+}

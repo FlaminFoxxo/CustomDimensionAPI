@@ -1,0 +1,140 @@
+{
+  "resource_pack_name": "shsky",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "shsky:aurium_block": {
+      "textures": "textures/blocks/shsky/aurium_block"
+    },
+    "shsky:aurium_bricks": {
+      "textures": "textures/blocks/shsky/aurium_bricks"
+    },
+    "shsky:aurium_ore": {
+      "textures": "textures/blocks/shsky/aurium_ore"
+    },
+    "shsky:charged_stormslate": {
+      "textures": "textures/blocks/shsky/charged_stormslate"
+    },
+    "shsky:chiseled_sunstone": {
+      "textures": "textures/blocks/shsky/chiseled_sunstone"
+    },
+    "shsky:cobbled_skystone": {
+      "textures": "textures/blocks/shsky/cobbled_skystone"
+    },
+    "shsky:cobbled_umbral_stone": {
+      "textures": "textures/blocks/shsky/cobbled_umbral_stone"
+    },
+    "shsky:end_stone_sky_fragment_ore": {
+      "textures": "textures/blocks/shsky/end_stone_sky_fragment_ore"
+    },
+    "shsky:glimmerite_block": {
+      "textures": "textures/blocks/shsky/glimmerite_block"
+    },
+    "shsky:glimmerite_bricks": {
+      "textures": "textures/blocks/shsky/glimmerite_bricks"
+    },
+    "shsky:glimmerite_cluster": {
+      "textures": "textures/blocks/shsky/glimmerite_cluster"
+    },
+    "shsky:glimmerite_ore": {
+      "textures": "textures/blocks/shsky/glimmerite_ore"
+    },
+    "shsky:goldwood_leaves": {
+      "textures": "textures/blocks/shsky/goldwood_leaves"
+    },
+    "shsky:goldwood_log": {
+      "textures": "textures/blocks/shsky/goldwood_log"
+    },
+    "shsky:goldwood_log_top": {
+      "textures": "textures/blocks/shsky/goldwood_log_top"
+    },
+    "shsky:goldwood_planks": {
+      "textures": "textures/blocks/shsky/goldwood_planks"
+    },
+    "shsky:polished_skystone": {
+      "textures": "textures/blocks/shsky/polished_skystone"
+    },
+    "shsky:polished_umbral_stone": {
+      "textures": "textures/blocks/shsky/polished_umbral_stone"
+    },
+    "shsky:polished_voidstone": {
+      "textures": "textures/blocks/shsky/polished_voidstone"
+    },
+    "shsky:raw_aurium_block": {
+      "textures": "textures/blocks/shsky/raw_aurium_block"
+    },
+    "shsky:raw_rotsteel_block": {
+      "textures": "textures/blocks/shsky/raw_rotsteel_block"
+    },
+    "shsky:rotsteel_block": {
+      "textures": "textures/blocks/shsky/rotsteel_block"
+    },
+    "shsky:rotsteel_grate": {
+      "textures": "textures/blocks/shsky/rotsteel_grate"
+    },
+    "shsky:rotsteel_ore": {
+      "textures": "textures/blocks/shsky/rotsteel_ore"
+    },
+    "shsky:sky_fragment_ore": {
+      "textures": "textures/blocks/shsky/sky_fragment_ore"
+    },
+    "shsky:sky_soil": {
+      "textures": "textures/blocks/shsky/sky_soil"
+    },
+    "shsky:skygrass_bottom": {
+      "textures": "textures/blocks/shsky/skygrass_bottom"
+    },
+    "shsky:skygrass_side": {
+      "textures": "textures/blocks/shsky/skygrass_side"
+    },
+    "shsky:skygrass_top": {
+      "textures": "textures/blocks/shsky/skygrass_top"
+    },
+    "shsky:skystone": {
+      "textures": "textures/blocks/shsky/skystone"
+    },
+    "shsky:skystone_bricks": {
+      "textures": "textures/blocks/shsky/skystone_bricks"
+    },
+    "shsky:starstone": {
+      "textures": "textures/blocks/shsky/starstone"
+    },
+    "shsky:stormglass_block": {
+      "textures": "textures/blocks/shsky/stormglass_block"
+    },
+    "shsky:stormglass_ore": {
+      "textures": "textures/blocks/shsky/stormglass_ore"
+    },
+    "shsky:stormslate": {
+      "textures": "textures/blocks/shsky/stormslate"
+    },
+    "shsky:stripped_goldwood_log": {
+      "textures": "textures/blocks/shsky/stripped_goldwood_log"
+    },
+    "shsky:stripped_goldwood_log_top": {
+      "textures": "textures/blocks/shsky/stripped_goldwood_log_top"
+    },
+    "shsky:sunstone_bricks": {
+      "textures": "textures/blocks/shsky/sunstone_bricks"
+    },
+    "shsky:umbral_bricks": {
+      "textures": "textures/blocks/shsky/umbral_bricks"
+    },
+    "shsky:umbral_stone": {
+      "textures": "textures/blocks/shsky/umbral_stone"
+    },
+    "shsky:voidglass_block": {
+      "textures": "textures/blocks/shsky/voidglass_block"
+    },
+    "shsky:voidglass_ore": {
+      "textures": "textures/blocks/shsky/voidglass_ore"
+    },
+    "shsky:voidstone": {
+      "textures": "textures/blocks/shsky/voidstone"
+    },
+    "shsky:voidstone_bricks": {
+      "textures": "textures/blocks/shsky/voidstone_bricks"
+    }
+  }
+}

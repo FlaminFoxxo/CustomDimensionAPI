@@ -1,0 +1,78 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "skygrass",
+  "layout": "block_bottom_top",
+  "description": "Skygrass: pale gold-green meadow grass over Sky Soil; the side shows a ragged grass fringe.",
+  "palette": {
+    "grass": "#C3D27A",
+    "grassLight": "#E2E89C",
+    "grassDark": "#98AC52",
+    "soil": "#B39A72",
+    "soilLight": "#CDB892",
+    "soilDark": "#8C7452"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "top",
+      "color": "grass",
+      "kind": "plain",
+      "seed": 1
+    },
+    {
+      "op": "noise",
+      "target": "top",
+      "colors": [
+        "grassLight",
+        "grassDark"
+      ],
+      "density": 0.35,
+      "seed": 3
+    },
+    {
+      "op": "material",
+      "target": "side+bottom",
+      "color": "soil",
+      "kind": "plain",
+      "seed": 2
+    },
+    {
+      "op": "noise",
+      "target": "side+bottom",
+      "colors": [
+        "soilLight",
+        "soilDark"
+      ],
+      "density": 0.3,
+      "seed": 7
+    },
+    {
+      "op": "pixels",
+      "target": "side",
+      "legend": {
+        "g": "grass",
+        "l": "grassLight",
+        "d": "grassDark"
+      },
+      "rows": [
+        "glgggdglggglgdgg",
+        "gggdglggglgggdgl",
+        "gdg.gggd.lgg.gdg",
+        "g.d..gd...g...d.",
+        "..g...g...d.....",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

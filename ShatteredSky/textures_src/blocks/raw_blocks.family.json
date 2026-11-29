@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky raw_blocks",
+  "description": "Raw ore block: packed raw ore lumps.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "base": "#E3C25A",
+      "light": "#F6E7A8",
+      "dark": "#9C7A2E"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "target": "block",
+        "color": "base",
+        "kind": "stone",
+        "seed": 13
+      },
+      {
+        "op": "noise",
+        "target": "block",
+        "colors": [
+          "light",
+          "dark"
+        ],
+        "density": 0.22,
+        "seed": 21
+      }
+    ]
+  },
+  "variants": {
+    "raw-aurium-block": {},
+    "raw-rotsteel-block": {
+      "palette": {
+        "base": "#6F7F4E",
+        "light": "#9AA872",
+        "dark": "#4E5A3A"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:starheart_shards"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:starheart",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:starheart_shard",
+      "count": 3
+    },
+    "unlock": [
+      {
+        "item": "shsky:starheart"
+      }
+    ]
+  }
+}

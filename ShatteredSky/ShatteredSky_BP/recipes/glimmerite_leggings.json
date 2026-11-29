@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_leggings"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "X X",
+      "X X"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:refined_glimmerite"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_leggings",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:refined_glimmerite"
+      }
+    ]
+  }
+}

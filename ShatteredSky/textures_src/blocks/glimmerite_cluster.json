@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "glimmerite_cluster",
+  "layout": "plant",
+  "description": "Glimmerite Cluster: teal crystal spikes growing from the floor (cross model).",
+  "palette": {
+    "outline": "#0B3B3A",
+    "dark": "#1F8C86",
+    "mid": "#3FE0D0",
+    "light": "#9FF5EC",
+    "hot": "#EFFFFD"
+  },
+  "legend": {
+    "#": "outline",
+    "d": "dark",
+    "m": "mid",
+    "l": "light",
+    "h": "hot"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "target": "plant",
+      "rows": [
+        "................",
+        "................",
+        ".......#........",
+        "......#h#.......",
+        "......#lm#......",
+        "..#...#lm#..#...",
+        ".#h#..#lmd#.#h#.",
+        ".#lm#.#lmd##lm#.",
+        ".#lmd##lmd#lmd#.",
+        "..#md#lmmd#md#..",
+        "..#lmd#lmd#md#..",
+        "...#md#lmdlmd#..",
+        "...#lmdlmmdmd#..",
+        "....#mdmmddd#...",
+        ".....#dddddd#...",
+        "......######...."
+      ]
+    }
+  ]
+}

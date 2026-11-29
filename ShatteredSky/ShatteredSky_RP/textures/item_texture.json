@@ -1,0 +1,165 @@
+{
+  "resource_pack_name": "shsky",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "shsky:aurium_axe": {
+      "textures": "textures/items/shsky/aurium_axe"
+    },
+    "shsky:aurium_boots": {
+      "textures": "textures/items/shsky/aurium_boots"
+    },
+    "shsky:aurium_chestplate": {
+      "textures": "textures/items/shsky/aurium_chestplate"
+    },
+    "shsky:aurium_helmet": {
+      "textures": "textures/items/shsky/aurium_helmet"
+    },
+    "shsky:aurium_hoe": {
+      "textures": "textures/items/shsky/aurium_hoe"
+    },
+    "shsky:aurium_ingot": {
+      "textures": "textures/items/shsky/aurium_ingot"
+    },
+    "shsky:aurium_leggings": {
+      "textures": "textures/items/shsky/aurium_leggings"
+    },
+    "shsky:aurium_nugget": {
+      "textures": "textures/items/shsky/aurium_nugget"
+    },
+    "shsky:aurium_pickaxe": {
+      "textures": "textures/items/shsky/aurium_pickaxe"
+    },
+    "shsky:aurium_shovel": {
+      "textures": "textures/items/shsky/aurium_shovel"
+    },
+    "shsky:aurium_sword": {
+      "textures": "textures/items/shsky/aurium_sword"
+    },
+    "shsky:glimmerite_axe": {
+      "textures": "textures/items/shsky/glimmerite_axe"
+    },
+    "shsky:glimmerite_boots": {
+      "textures": "textures/items/shsky/glimmerite_boots"
+    },
+    "shsky:glimmerite_chestplate": {
+      "textures": "textures/items/shsky/glimmerite_chestplate"
+    },
+    "shsky:glimmerite_helmet": {
+      "textures": "textures/items/shsky/glimmerite_helmet"
+    },
+    "shsky:glimmerite_hoe": {
+      "textures": "textures/items/shsky/glimmerite_hoe"
+    },
+    "shsky:glimmerite_leggings": {
+      "textures": "textures/items/shsky/glimmerite_leggings"
+    },
+    "shsky:glimmerite_pickaxe": {
+      "textures": "textures/items/shsky/glimmerite_pickaxe"
+    },
+    "shsky:glimmerite_shard": {
+      "textures": "textures/items/shsky/glimmerite_shard"
+    },
+    "shsky:glimmerite_shovel": {
+      "textures": "textures/items/shsky/glimmerite_shovel"
+    },
+    "shsky:glimmerite_sword": {
+      "textures": "textures/items/shsky/glimmerite_sword"
+    },
+    "shsky:raw_aurium": {
+      "textures": "textures/items/shsky/raw_aurium"
+    },
+    "shsky:raw_rotsteel": {
+      "textures": "textures/items/shsky/raw_rotsteel"
+    },
+    "shsky:refined_glimmerite": {
+      "textures": "textures/items/shsky/refined_glimmerite"
+    },
+    "shsky:rotsteel_axe": {
+      "textures": "textures/items/shsky/rotsteel_axe"
+    },
+    "shsky:rotsteel_ingot": {
+      "textures": "textures/items/shsky/rotsteel_ingot"
+    },
+    "shsky:rotsteel_pickaxe": {
+      "textures": "textures/items/shsky/rotsteel_pickaxe"
+    },
+    "shsky:rotsteel_sword": {
+      "textures": "textures/items/shsky/rotsteel_sword"
+    },
+    "shsky:sky_fragment": {
+      "textures": "textures/items/shsky/sky_fragment"
+    },
+    "shsky:starforged_axe": {
+      "textures": "textures/items/shsky/starforged_axe"
+    },
+    "shsky:starforged_boots": {
+      "textures": "textures/items/shsky/starforged_boots"
+    },
+    "shsky:starforged_chestplate": {
+      "textures": "textures/items/shsky/starforged_chestplate"
+    },
+    "shsky:starforged_helmet": {
+      "textures": "textures/items/shsky/starforged_helmet"
+    },
+    "shsky:starforged_hoe": {
+      "textures": "textures/items/shsky/starforged_hoe"
+    },
+    "shsky:starforged_leggings": {
+      "textures": "textures/items/shsky/starforged_leggings"
+    },
+    "shsky:starforged_pickaxe": {
+      "textures": "textures/items/shsky/starforged_pickaxe"
+    },
+    "shsky:starforged_shovel": {
+      "textures": "textures/items/shsky/starforged_shovel"
+    },
+    "shsky:starforged_sword": {
+      "textures": "textures/items/shsky/starforged_sword"
+    },
+    "shsky:starheart": {
+      "textures": "textures/items/shsky/starheart"
+    },
+    "shsky:starheart_shard": {
+      "textures": "textures/items/shsky/starheart_shard"
+    },
+    "shsky:stormglass_shard": {
+      "textures": "textures/items/shsky/stormglass_shard"
+    },
+    "shsky:void_upgrade_template": {
+      "textures": "textures/items/shsky/void_upgrade_template"
+    },
+    "shsky:voidglass_axe": {
+      "textures": "textures/items/shsky/voidglass_axe"
+    },
+    "shsky:voidglass_boots": {
+      "textures": "textures/items/shsky/voidglass_boots"
+    },
+    "shsky:voidglass_chestplate": {
+      "textures": "textures/items/shsky/voidglass_chestplate"
+    },
+    "shsky:voidglass_helmet": {
+      "textures": "textures/items/shsky/voidglass_helmet"
+    },
+    "shsky:voidglass_hoe": {
+      "textures": "textures/items/shsky/voidglass_hoe"
+    },
+    "shsky:voidglass_leggings": {
+      "textures": "textures/items/shsky/voidglass_leggings"
+    },
+    "shsky:voidglass_pickaxe": {
+      "textures": "textures/items/shsky/voidglass_pickaxe"
+    },
+    "shsky:voidglass_plate": {
+      "textures": "textures/items/shsky/voidglass_plate"
+    },
+    "shsky:voidglass_shard": {
+      "textures": "textures/items/shsky/voidglass_shard"
+    },
+    "shsky:voidglass_shovel": {
+      "textures": "textures/items/shsky/voidglass_shovel"
+    },
+    "shsky:voidglass_sword": {
+      "textures": "textures/items/shsky/voidglass_sword"
+    }
+  }
+}

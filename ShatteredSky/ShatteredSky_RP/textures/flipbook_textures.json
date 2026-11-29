@@ -1,0 +1,12 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/shsky/charged_stormslate",
+    "atlas_tile": "shsky:charged_stormslate",
+    "ticks_per_frame": 5
+  },
+  {
+    "flipbook_texture": "textures/blocks/shsky/stormglass_ore",
+    "atlas_tile": "shsky:stormglass_ore",
+    "ticks_per_frame": 6
+  }
+]

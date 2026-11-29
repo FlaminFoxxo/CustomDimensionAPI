@@ -1,0 +1,31 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "starstone",
+  "layout": "block",
+  "description": "Starstone: Voidstone shot through with glowing white star specks.",
+  "palette": {
+    "base": "#1D1828",
+    "star": "#FFFFFF",
+    "glow": "#C9C4FF"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "stone",
+      "seed": 3
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "colors": [
+        "star",
+        "glow"
+      ],
+      "density": 0.08,
+      "seed": 17
+    }
+  ]
+}

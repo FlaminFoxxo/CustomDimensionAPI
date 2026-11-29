@@ -1,0 +1,50 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "aurium-nugget",
+  "layout": "item",
+  "description": "Small Aurium nugget.",
+  "palette": {
+    "outline": "#5E4416",
+    "dark": "#B08A34",
+    "mid": "#E3C25A",
+    "light": "#F6E7A8",
+    "hot": "#FFFDF2",
+    "accent": "#8FC8F0"
+  },
+  "legend": {
+    "#": "outline",
+    "d": "dark",
+    "m": "mid",
+    "l": "light",
+    "h": "hot",
+    "a": "accent",
+    "H": "handle",
+    "K": "handleDark"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "......###.......",
+        ".....#hl##......",
+        "....#llmad#.....",
+        "....#lmmdd#.....",
+        ".....#ddd#......",
+        "......###.......",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

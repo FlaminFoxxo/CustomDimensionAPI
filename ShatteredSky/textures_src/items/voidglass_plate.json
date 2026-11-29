@@ -1,0 +1,50 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "voidglass-plate",
+  "layout": "item",
+  "description": "Voidglass Plate: a black glass tablet framed white, scattered star specks.",
+  "palette": {
+    "outline": "#000000",
+    "dark": "#14101F",
+    "mid": "#2A2442",
+    "light": "#4E4775",
+    "hot": "#FFFFFF",
+    "accent": "#C9C4FF"
+  },
+  "legend": {
+    "#": "outline",
+    "d": "dark",
+    "m": "mid",
+    "l": "light",
+    "h": "hot",
+    "a": "accent",
+    "H": "handle",
+    "K": "handleDark"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "..############..",
+        ".#hlllllllllmd#.",
+        ".#lmmmmammmmmd#.",
+        ".#lmammmmmmamd#.",
+        ".#lmmmmmmmmmmd#.",
+        ".#lmmmammmmmmd#.",
+        ".#mddddddddddd#.",
+        "..############..",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "goldwood_planks",
+  "layout": "block",
+  "description": "Goldwood Planks: warm golden boards with dark seams.",
+  "palette": {
+    "wood": "#C9A15A",
+    "seam": "#8A6A3A"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "wood",
+      "kind": "wood",
+      "seed": 6
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "s": "seam",
+        "h": "wood~1"
+      },
+      "rows": [
+        "hhhhhhhhhhhhhhhh",
+        "................",
+        "..........s.....",
+        "ssssssssssssssss",
+        "hhhhhhhhhhhhhhhh",
+        "....s...........",
+        "................",
+        "ssssssssssssssss",
+        "hhhhhhhhhhhhhhhh",
+        "............s...",
+        "................",
+        "ssssssssssssssss",
+        "hhhhhhhhhhhhhhhh",
+        "......s.........",
+        "................",
+        "ssssssssssssssss"
+      ]
+    }
+  ]
+}

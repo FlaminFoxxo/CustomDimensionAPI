@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:polished_voidstone_stairs_from_voidstone_stonecut"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:voidstone",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:polished_voidstone_stairs",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:voidstone"
+      }
+    ]
+  }
+}

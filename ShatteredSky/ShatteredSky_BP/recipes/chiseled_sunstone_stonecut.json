@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:chiseled_sunstone_stonecut"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:sunstone_bricks",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:chiseled_sunstone",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:sunstone_bricks"
+      }
+    ]
+  }
+}

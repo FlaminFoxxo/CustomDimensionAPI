@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:chiseled_sunstone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "X",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:sunstone_brick_slab"
+      }
+    },
+    "result": {
+      "item": "shsky:chiseled_sunstone",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:sunstone_brick_slab"
+      }
+    ]
+  }
+}

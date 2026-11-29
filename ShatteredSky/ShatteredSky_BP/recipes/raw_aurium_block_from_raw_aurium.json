@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:raw_aurium_block_from_raw_aurium"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:raw_aurium"
+      }
+    },
+    "result": {
+      "item": "shsky:raw_aurium_block",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:raw_aurium"
+      }
+    ]
+  }
+}

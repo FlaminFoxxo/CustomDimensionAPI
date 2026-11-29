@@ -1,0 +1,92 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "stormglass_ore",
+  "layout": "block",
+  "description": "Stormglass Ore: electric-blue crystals in Stormslate whose cores flicker (4 frames).",
+  "palette": {
+    "host": "#4A5268",
+    "ore": "#A9C8FF",
+    "oreMid": "#4F8CFF",
+    "oreShadow": "#2E4DA8",
+    "glint": "#C77DFF",
+    "hot": "#F2F7FF"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "host",
+      "kind": "stone",
+      "seed": 19
+    },
+    {
+      "op": "pixels",
+      "id": "veins",
+      "target": "block",
+      "legend": {
+        "A": "ore",
+        "a": "oreMid",
+        "d": "oreShadow",
+        "g": "glint",
+        "w": "hot"
+      },
+      "rows": [
+        "................",
+        "..Aw............",
+        ".aAAd......Aa...",
+        "..ad......wAAd..",
+        "...........ad...",
+        "................",
+        "......aA........",
+        ".....aAgd.......",
+        "......dd....Aa..",
+        "...........AAgd.",
+        ".Aa.........dd..",
+        "aAwd............",
+        ".dd.....aAa.....",
+        "........AAwd....",
+        "........dad.....",
+        "................"
+      ]
+    }
+  ],
+  "animation": {
+    "frametime": 6,
+    "frames": [
+      {},
+      {
+        "patch": [
+          {
+            "do": "palette",
+            "set": {
+              "hot": "#FFFFFF",
+              "glint": "#E2B5FF"
+            }
+          }
+        ]
+      },
+      {
+        "patch": [
+          {
+            "do": "palette",
+            "set": {
+              "hot": "#C9DAFF"
+            }
+          }
+        ]
+      },
+      {
+        "patch": [
+          {
+            "do": "palette",
+            "set": {
+              "hot": "#7FA6E8",
+              "glint": "#9B5FD8"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

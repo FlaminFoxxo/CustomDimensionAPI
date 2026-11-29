@@ -1,0 +1,267 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "construction",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "shsky:sunstone_bricks",
+              "name": "shsky:itemGroup.name.sunstone"
+            },
+            "items": [
+              "shsky:sunstone_bricks",
+              "shsky:sunstone_brick_stairs",
+              "shsky:sunstone_brick_slab",
+              "shsky:sunstone_brick_wall",
+              "shsky:chiseled_sunstone"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:skystone_bricks",
+              "name": "shsky:itemGroup.name.skystone"
+            },
+            "items": [
+              "shsky:skystone",
+              "shsky:cobbled_skystone",
+              "shsky:polished_skystone",
+              "shsky:skystone_bricks",
+              "shsky:cobbled_skystone_stairs",
+              "shsky:cobbled_skystone_slab",
+              "shsky:cobbled_skystone_wall",
+              "shsky:polished_skystone_stairs",
+              "shsky:polished_skystone_slab",
+              "shsky:polished_skystone_wall",
+              "shsky:skystone_brick_stairs",
+              "shsky:skystone_brick_slab",
+              "shsky:skystone_brick_wall"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:goldwood_planks",
+              "name": "shsky:itemGroup.name.goldwood"
+            },
+            "items": [
+              "shsky:goldwood_log",
+              "shsky:stripped_goldwood_log",
+              "shsky:goldwood_planks",
+              "shsky:goldwood_stairs",
+              "shsky:goldwood_slab"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:umbral_bricks",
+              "name": "shsky:itemGroup.name.umbral"
+            },
+            "items": [
+              "shsky:umbral_stone",
+              "shsky:cobbled_umbral_stone",
+              "shsky:polished_umbral_stone",
+              "shsky:umbral_bricks",
+              "shsky:cobbled_umbral_stone_stairs",
+              "shsky:cobbled_umbral_stone_slab",
+              "shsky:cobbled_umbral_stone_wall",
+              "shsky:polished_umbral_stone_stairs",
+              "shsky:polished_umbral_stone_slab",
+              "shsky:polished_umbral_stone_wall",
+              "shsky:umbral_brick_stairs",
+              "shsky:umbral_brick_slab",
+              "shsky:umbral_brick_wall"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:voidstone_bricks",
+              "name": "shsky:itemGroup.name.voidstone"
+            },
+            "items": [
+              "shsky:voidstone",
+              "shsky:polished_voidstone",
+              "shsky:voidstone_bricks",
+              "shsky:polished_voidstone_stairs",
+              "shsky:polished_voidstone_slab",
+              "shsky:polished_voidstone_wall",
+              "shsky:voidstone_brick_stairs",
+              "shsky:voidstone_brick_slab",
+              "shsky:voidstone_brick_wall",
+              "shsky:starstone"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:aurium_block",
+              "name": "shsky:itemGroup.name.mineral_blocks"
+            },
+            "items": [
+              "shsky:raw_aurium_block",
+              "shsky:aurium_block",
+              "shsky:aurium_bricks",
+              "shsky:aurium_brick_stairs",
+              "shsky:aurium_brick_slab",
+              "shsky:aurium_brick_wall",
+              "shsky:stormglass_block",
+              "shsky:glimmerite_block",
+              "shsky:glimmerite_bricks",
+              "shsky:glimmerite_brick_stairs",
+              "shsky:glimmerite_brick_slab",
+              "shsky:glimmerite_brick_wall",
+              "shsky:raw_rotsteel_block",
+              "shsky:rotsteel_block",
+              "shsky:rotsteel_grate",
+              "shsky:voidglass_block"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "nature",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "shsky:aurium_ore",
+              "name": "shsky:itemGroup.name.ores"
+            },
+            "items": [
+              "shsky:sky_fragment_ore",
+              "shsky:end_stone_sky_fragment_ore",
+              "shsky:aurium_ore",
+              "shsky:stormglass_ore",
+              "shsky:glimmerite_ore",
+              "shsky:rotsteel_ore",
+              "shsky:voidglass_ore"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:skygrass",
+              "name": "shsky:itemGroup.name.realm_ground"
+            },
+            "items": [
+              "shsky:skygrass",
+              "shsky:sky_soil",
+              "shsky:goldwood_leaves",
+              "shsky:stormslate",
+              "shsky:charged_stormslate",
+              "shsky:glimmerite_cluster"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "items",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "shsky:sky_fragment",
+              "name": "shsky:itemGroup.name.materials"
+            },
+            "items": [
+              "shsky:sky_fragment",
+              "shsky:raw_aurium",
+              "shsky:aurium_ingot",
+              "shsky:aurium_nugget",
+              "shsky:stormglass_shard",
+              "shsky:glimmerite_shard",
+              "shsky:refined_glimmerite",
+              "shsky:raw_rotsteel",
+              "shsky:rotsteel_ingot",
+              "shsky:voidglass_shard",
+              "shsky:voidglass_plate",
+              "shsky:starheart",
+              "shsky:starheart_shard",
+              "shsky:void_upgrade_template"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "equipment",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "shsky:aurium_pickaxe",
+              "name": "shsky:itemGroup.name.aurium_gear"
+            },
+            "items": [
+              "shsky:aurium_sword",
+              "shsky:aurium_pickaxe",
+              "shsky:aurium_axe",
+              "shsky:aurium_shovel",
+              "shsky:aurium_hoe",
+              "shsky:aurium_helmet",
+              "shsky:aurium_chestplate",
+              "shsky:aurium_leggings",
+              "shsky:aurium_boots"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:glimmerite_pickaxe",
+              "name": "shsky:itemGroup.name.glimmerite_gear"
+            },
+            "items": [
+              "shsky:glimmerite_sword",
+              "shsky:glimmerite_pickaxe",
+              "shsky:glimmerite_axe",
+              "shsky:glimmerite_shovel",
+              "shsky:glimmerite_hoe",
+              "shsky:glimmerite_helmet",
+              "shsky:glimmerite_chestplate",
+              "shsky:glimmerite_leggings",
+              "shsky:glimmerite_boots"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:rotsteel_pickaxe",
+              "name": "shsky:itemGroup.name.rotsteel_gear"
+            },
+            "items": [
+              "shsky:rotsteel_sword",
+              "shsky:rotsteel_pickaxe",
+              "shsky:rotsteel_axe"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:voidglass_pickaxe",
+              "name": "shsky:itemGroup.name.voidglass_gear"
+            },
+            "items": [
+              "shsky:voidglass_sword",
+              "shsky:voidglass_pickaxe",
+              "shsky:voidglass_axe",
+              "shsky:voidglass_shovel",
+              "shsky:voidglass_hoe",
+              "shsky:voidglass_helmet",
+              "shsky:voidglass_chestplate",
+              "shsky:voidglass_leggings",
+              "shsky:voidglass_boots"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "shsky:starforged_pickaxe",
+              "name": "shsky:itemGroup.name.starforged_gear"
+            },
+            "items": [
+              "shsky:starforged_sword",
+              "shsky:starforged_pickaxe",
+              "shsky:starforged_axe",
+              "shsky:starforged_shovel",
+              "shsky:starforged_hoe",
+              "shsky:starforged_helmet",
+              "shsky:starforged_chestplate",
+              "shsky:starforged_leggings",
+              "shsky:starforged_boots"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:cobbled_umbral_stone_wall"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:cobbled_umbral_stone"
+      }
+    },
+    "result": {
+      "item": "shsky:cobbled_umbral_stone_wall",
+      "count": 6
+    },
+    "unlock": [
+      {
+        "item": "shsky:cobbled_umbral_stone"
+      }
+    ]
+  }
+}

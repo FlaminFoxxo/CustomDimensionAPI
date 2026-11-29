@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky armor layer_1",
+  "description": "Armor layer 1 (helmet, chestplate, boots): metal plates with a light trim band, an accent gem on the chest and an open face on the helmet.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "humanoid",
+    "description": "Armor layer 1 (helmet, chestplate, boots): metal plates with a light trim band, an accent gem on the chest and an open face on the helmet.",
+    "palette": {
+      "metal": "#E3C25A",
+      "trim": "#F6E7A8",
+      "accent": "#8FC8F0"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "id": "helmet",
+        "target": "head",
+        "color": "metal",
+        "kind": "metal",
+        "seed": 1
+      },
+      {
+        "op": "clear",
+        "target": "head.front",
+        "x": 1,
+        "y": 3,
+        "w": 6,
+        "h": 5
+      },
+      {
+        "op": "rect",
+        "target": "head.front+right+back+left",
+        "y": 2,
+        "h": 1,
+        "color": "trim"
+      },
+      {
+        "op": "points",
+        "target": "head.front",
+        "points": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "color": "accent"
+      },
+      {
+        "op": "material",
+        "id": "chest",
+        "target": "body",
+        "color": "metal",
+        "kind": "metal",
+        "seed": 2
+      },
+      {
+        "op": "material",
+        "id": "arms",
+        "target": "rightArm",
+        "color": "metal",
+        "kind": "metal",
+        "seed": 3
+      },
+      {
+        "op": "rect",
+        "target": "rightArm.front+right+back+left",
+        "y": 3,
+        "h": 1,
+        "color": "trim"
+      },
+      {
+        "op": "clear",
+        "target": "rightArm.front+right+back+left",
+        "y": 6,
+        "h": 6
+      },
+      {
+        "op": "clear",
+        "target": "rightArm.bottom"
+      },
+      {
+        "op": "rect",
+        "target": "body.front",
+        "y": 1,
+        "h": 1,
+        "color": "trim"
+      },
+      {
+        "op": "points",
+        "target": "body.front",
+        "points": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "color": "accent"
+      },
+      {
+        "op": "material",
+        "id": "boots",
+        "target": "rightLeg",
+        "y": 7,
+        "h": 5,
+        "color": "metal",
+        "kind": "metal",
+        "seed": 4
+      },
+      {
+        "op": "material",
+        "target": "rightLeg.bottom",
+        "color": "metal~-1",
+        "kind": "metal",
+        "seed": 5
+      },
+      {
+        "op": "rect",
+        "target": "rightLeg.front+right+back+left",
+        "y": 7,
+        "h": 1,
+        "color": "trim"
+      },
+      {
+        "op": "lighting"
+      }
+    ]
+  },
+  "variants": {
+    "shsky-aurium-1": {
+      "palette": {
+        "metal": "#E3C25A",
+        "trim": "#F6E7A8",
+        "accent": "#8FC8F0"
+      }
+    },
+    "shsky-glimmerite-1": {
+      "palette": {
+        "metal": "#2FB8AC",
+        "trim": "#9FF5EC",
+        "accent": "#7A3FD0"
+      }
+    },
+    "shsky-voidglass-1": {
+      "palette": {
+        "metal": "#2A2442",
+        "trim": "#E8E6FF",
+        "accent": "#C9C4FF"
+      }
+    },
+    "shsky-starforged-1": {
+      "palette": {
+        "metal": "#E8D9A0",
+        "trim": "#FFF4CC",
+        "accent": "#7A4FD0"
+      }
+    }
+  }
+}

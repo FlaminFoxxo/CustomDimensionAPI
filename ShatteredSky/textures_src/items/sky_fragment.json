@@ -1,0 +1,50 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sky-fragment",
+  "layout": "item",
+  "description": "Sky Fragment: a shard of pale sky glass rimmed in Lumenari gold, one star caught inside.",
+  "palette": {
+    "outline": "#B88A2E",
+    "hot": "#FFFFFF",
+    "light": "#BFE6FF",
+    "mid": "#8FC8F0",
+    "dark": "#5B8FC4",
+    "accent": "#FFE9A8"
+  },
+  "legend": {
+    "#": "outline",
+    "d": "dark",
+    "m": "mid",
+    "l": "light",
+    "h": "hot",
+    "a": "accent",
+    "H": "handle",
+    "K": "handleDark"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        ".........##.....",
+        "........#hl#....",
+        ".......#hlla#...",
+        "......#hllllm#..",
+        ".....#hlllalmm#.",
+        "....#hllllllmd#.",
+        "...#lllallllmd#.",
+        "...#lllllllmdd#.",
+        "..#llllllmmdd#..",
+        "..#lmmmmmmdd#...",
+        ".#mmmmddddd#....",
+        ".##########.....",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

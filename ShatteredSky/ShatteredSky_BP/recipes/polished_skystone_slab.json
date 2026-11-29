@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:polished_skystone_slab"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:polished_skystone"
+      }
+    },
+    "result": {
+      "item": "shsky:polished_skystone_slab",
+      "count": 6
+    },
+    "unlock": [
+      {
+        "item": "shsky:polished_skystone"
+      }
+    ]
+  }
+}

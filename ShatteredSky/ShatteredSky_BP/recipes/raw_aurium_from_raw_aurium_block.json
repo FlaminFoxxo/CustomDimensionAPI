@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:raw_aurium_from_raw_aurium_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:raw_aurium_block",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:raw_aurium",
+      "count": 9
+    },
+    "unlock": [
+      {
+        "item": "shsky:raw_aurium_block"
+      }
+    ]
+  }
+}

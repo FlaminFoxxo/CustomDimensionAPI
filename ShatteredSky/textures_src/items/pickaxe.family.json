@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky pickaxes",
+  "description": "One pickaxe silhouette recoloured per tier. Pick head along the top and right edge, lit from the top-left; handle running to the bottom-left.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "name": "pickaxe",
+    "layout": "item",
+    "description": "Pick head along the top and right edge, lit from the top-left; handle running to the bottom-left.",
+    "palette": {
+      "outline": "#5E4416",
+      "dark": "#B08A34",
+      "mid": "#E3C25A",
+      "light": "#F6E7A8",
+      "hot": "#FFFDF2",
+      "accent": "#8FC8F0",
+      "handle": "#8A6A3A",
+      "handleDark": "#5E4422"
+    },
+    "legend": {
+      "#": "outline",
+      "d": "dark",
+      "m": "mid",
+      "l": "light",
+      "h": "hot",
+      "a": "accent",
+      "H": "handle",
+      "K": "handleDark"
+    },
+    "layers": [
+      {
+        "op": "pixels",
+        "id": "shape",
+        "target": "item",
+        "rows": [
+          "................",
+          "...#########....",
+          "..#hhlllllmm#...",
+          "...###mmmmmdd#..",
+          "......##Kmmdd#..",
+          ".....#HK##mdd#..",
+          "....#HK#..#dd#..",
+          "...#HK#...#dd#..",
+          "..#HK#.....#d#..",
+          ".#HK#......#d#..",
+          "#HK#........##..",
+          "#K#.............",
+          "##..............",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "aurium-pickaxe": {
+      "palette": {
+        "outline": "#5E4416",
+        "dark": "#B08A34",
+        "mid": "#E3C25A",
+        "light": "#F6E7A8",
+        "hot": "#FFFDF2",
+        "accent": "#8FC8F0",
+        "handle": "#8A6A3A",
+        "handleDark": "#5E4422"
+      },
+      "description": "Aurium pickaxe: pale gold-white metal, sky-blue accent."
+    },
+    "glimmerite-pickaxe": {
+      "palette": {
+        "outline": "#0B3B3A",
+        "dark": "#1F8C86",
+        "mid": "#3FE0D0",
+        "light": "#9FF5EC",
+        "hot": "#EFFFFD",
+        "accent": "#7A3FD0",
+        "handle": "#3A4652",
+        "handleDark": "#1F2830"
+      },
+      "description": "Glimmerite pickaxe: glowing teal crystal, violet accent."
+    },
+    "rotsteel-pickaxe": {
+      "palette": {
+        "outline": "#211A28",
+        "dark": "#4E5A3A",
+        "mid": "#6F7F4E",
+        "light": "#9AA872",
+        "hot": "#C9D19A",
+        "accent": "#9B45B8",
+        "handle": "#4A3A33",
+        "handleDark": "#2E231F"
+      },
+      "description": "Rotsteel pickaxe: corrupted olive metal, violet rot accent."
+    },
+    "voidglass-pickaxe": {
+      "palette": {
+        "outline": "#000000",
+        "dark": "#14101F",
+        "mid": "#2A2442",
+        "light": "#4E4775",
+        "hot": "#FFFFFF",
+        "accent": "#C9C4FF",
+        "handle": "#22202C",
+        "handleDark": "#0E0D14"
+      },
+      "description": "Voidglass pickaxe: black glass with white star edges."
+    },
+    "starforged-pickaxe": {
+      "palette": {
+        "outline": "#2A1450",
+        "dark": "#6B4FB8",
+        "mid": "#E8D9A0",
+        "light": "#FFF4CC",
+        "hot": "#FFFFFF",
+        "accent": "#FFC93C",
+        "handle": "#4A3A6E",
+        "handleDark": "#2A1F44"
+      },
+      "description": "Starforged pickaxe: white-gold metal, violet outline, gold star accent."
+    }
+  }
+}

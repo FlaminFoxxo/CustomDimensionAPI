@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky stone_raw",
+  "description": "Natural realm stone: one stone material per realm, light grain.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "base": "#CFC8B8"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "id": "base",
+        "target": "block",
+        "color": "base",
+        "kind": "stone",
+        "seed": 3
+      },
+      {
+        "op": "noise",
+        "target": "block",
+        "jitter": 3,
+        "seed": 9
+      }
+    ]
+  },
+  "variants": {
+    "skystone": {
+      "palette": {
+        "base": "#CFC8B8"
+      },
+      "description": "Skystone: pale warm grey with a sky tint."
+    },
+    "umbral-stone": {
+      "palette": {
+        "base": "#3B4A53"
+      },
+      "description": "Umbral Stone: dark teal-grey cavern rock."
+    },
+    "voidstone": {
+      "palette": {
+        "base": "#1D1828"
+      },
+      "description": "Voidstone: near-black violet rock."
+    },
+    "stormslate": {
+      "palette": {
+        "base": "#4A5268"
+      },
+      "description": "Stormslate: storm-blue slate."
+    }
+  }
+}

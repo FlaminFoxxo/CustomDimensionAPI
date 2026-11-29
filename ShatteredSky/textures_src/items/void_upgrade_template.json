@@ -1,0 +1,50 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "void-upgrade-template",
+  "layout": "item",
+  "description": "Void Upgrade Template: a dark smithing tablet carved with a white star.",
+  "palette": {
+    "outline": "#0B0716",
+    "light": "#4E4775",
+    "mid": "#2A2442",
+    "dark": "#14101F",
+    "hot": "#E8E6FF",
+    "accent": "#FFFFFF"
+  },
+  "legend": {
+    "#": "outline",
+    "d": "dark",
+    "m": "mid",
+    "l": "light",
+    "h": "hot",
+    "a": "accent",
+    "H": "handle",
+    "K": "handleDark"
+  },
+  "layers": [
+    {
+      "op": "pixels",
+      "id": "shape",
+      "target": "item",
+      "rows": [
+        "................",
+        "................",
+        "..############..",
+        ".#llllllllllll#.",
+        ".#lmmmmmmmmmmd#.",
+        ".#lmmmmhmmmmmd#.",
+        ".#lmmmhhhmmmmd#.",
+        ".#lmmhhahhmmmd#.",
+        ".#lmmmhhhmmmmd#.",
+        ".#lmmmmhmmmmmd#.",
+        ".#lmmmmmmmmmmd#.",
+        ".#dddddddddddd#.",
+        "..############..",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

@@ -17,16 +17,21 @@ ShatteredSky/
 │   ├── BALANCE.md                         [P6] full balance table
 │   ├── BUILD_GUIDE.md                     [P6] packaging, install, BDS/Realms
 │   └── TESTING.md                         [P6] full testing checklist (commands)
+├── textures_src/                          [P2] Texel 0.9.2 texture sources (specs + families): blocks/, items/, armor/
 ├── tools/
 │   ├── pngkit.py                          [P1] dependency-free PNG canvas
-│   ├── make_textures.py                   [P1] placeholder art generator (pack icon now; 16×16 sets from P2)
-│   ├── validate.py                        [P1] JSON, manifest, namespace, import and lang checks
+│   ├── make_textures.py                   [P1] pack icon (mob/model placeholders from P3)
+│   ├── build_textures.py                  [P2] textures_src -> RP PNGs, flipbooks, docs/ART_BRIEFS.md
+│   ├── gen_content.py                     [P2] content tables -> blocks, items, recipes, loot, worldgen, catalog, lang, atlases, geometry, attachables
+│   ├── validate.py                        [P1→P2] JSON, manifest, namespace, import, lang and cross-reference checks
 │   ├── package.py                         [P1] builds dist/*.mcaddon and *.mcpack
 │   ├── build_structures.py                [P6] text blueprints → .mcstructure (NBT)
 │   └── blueprints/*.txt                   [P3→P6] structure blueprints (layers + palette)
 ├── ShatteredSky_BP/                       behavior pack (below)
 └── ShatteredSky_RP/                       resource pack (below)
 ```
+
+**Phase 2 changes to the plan below:** block textures live flat in `textures/blocks/shsky/` (no realm subfolders). Block sounds use the `minecraft:sound` component, so there is no `blocks.json`. `goldwood_sapling` moved to Phase 3 with tree generation. Smithing recipes and the Void Upgrade Template arrived in Phase 2 (template duplication still comes in Phase 5). Phase 2 scripts are `core/util.js`, `core/player_state.js`, `components/index.js`, `components/blocks/{ore,slab,building}.js`, `components/items/tool.js`, `gear/{set_bonuses,damage}.js` and the generated `data/content.js`.
 
 ## ShatteredSky_BP
 

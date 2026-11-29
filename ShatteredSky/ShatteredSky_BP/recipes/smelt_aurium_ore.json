@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "shsky:smelt_aurium_ore"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "shsky:aurium_ore",
+    "output": "shsky:aurium_ingot"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_chestplate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "X X",
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:refined_glimmerite"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_chestplate",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:refined_glimmerite"
+      }
+    ]
+  }
+}

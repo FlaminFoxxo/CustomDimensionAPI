@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky ores",
+  "description": "Ore: the realm's host stone with clusters of the mineral, each lit with a hot pixel and a glint.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "host": "#CFC8B8",
+      "ore": "#F6E7A8",
+      "oreMid": "#E3C25A",
+      "oreShadow": "#9C7A2E",
+      "glint": "#8FC8F0",
+      "hot": "#FFFDF2"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "target": "block",
+        "color": "host",
+        "kind": "stone",
+        "seed": 11
+      },
+      {
+        "op": "pixels",
+        "id": "veins",
+        "target": "block",
+        "legend": {
+          "A": "ore",
+          "a": "oreMid",
+          "d": "oreShadow",
+          "g": "glint",
+          "w": "hot"
+        },
+        "rows": [
+          "................",
+          "..Aw............",
+          ".aAAd......Aa...",
+          "..ad......wAAd..",
+          "...........ad...",
+          "................",
+          "......aA........",
+          ".....aAgd.......",
+          "......dd....Aa..",
+          "...........AAgd.",
+          ".Aa.........dd..",
+          "aAwd............",
+          ".dd.....aAa.....",
+          "........AAwd....",
+          "........dad.....",
+          "................"
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "aurium-ore": {
+      "palette": {
+        "host": "#CFC8B8",
+        "ore": "#F6E7A8",
+        "oreMid": "#E3C25A",
+        "oreShadow": "#9C7A2E",
+        "glint": "#8FC8F0",
+        "hot": "#FFFDF2"
+      },
+      "description": "Aurium Ore: gold-white flecks with a sky-blue glint in Skystone."
+    },
+    "sky-fragment-ore": {
+      "palette": {
+        "host": "#8A8A8A",
+        "ore": "#BFE6FF",
+        "oreMid": "#8FC8F0",
+        "oreShadow": "#B88A2E",
+        "glint": "#FFFFFF",
+        "hot": "#FFFDF2"
+      },
+      "description": "Sky Fragment Ore: pale sky glass rimmed with gold in stone; one white star."
+    },
+    "end-stone-sky-fragment-ore": {
+      "palette": {
+        "host": "#DCD8A2",
+        "ore": "#BFE6FF",
+        "oreMid": "#8FC8F0",
+        "oreShadow": "#7A3FD0",
+        "glint": "#FFFFFF",
+        "hot": "#FFFDF2"
+      },
+      "description": "End Stone Sky Fragment Ore: sky glass with a violet rim in end stone."
+    },
+    "glimmerite-ore": {
+      "palette": {
+        "host": "#3B4A53",
+        "ore": "#9FF5EC",
+        "oreMid": "#3FE0D0",
+        "oreShadow": "#1F8C86",
+        "glint": "#C9A3FF",
+        "hot": "#EFFFFD"
+      },
+      "description": "Glimmerite Ore: teal hexagonal crystals in Umbral Stone."
+    },
+    "rotsteel-ore": {
+      "palette": {
+        "host": "#3B3342",
+        "ore": "#9AA872",
+        "oreMid": "#6F7F4E",
+        "oreShadow": "#4E5A3A",
+        "glint": "#9B45B8",
+        "hot": "#C9D19A"
+      },
+      "description": "Rotsteel Ore: olive metal veins with violet rot in rotted stone."
+    },
+    "voidglass-ore": {
+      "palette": {
+        "host": "#1D1828",
+        "ore": "#4E4775",
+        "oreMid": "#2A2442",
+        "oreShadow": "#000000",
+        "glint": "#FFFFFF",
+        "hot": "#E8E6FF"
+      },
+      "description": "Voidglass Ore: black glass crystals with white star specks in Voidstone."
+    }
+  }
+}

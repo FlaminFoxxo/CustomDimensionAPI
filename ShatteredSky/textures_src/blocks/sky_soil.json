@@ -1,0 +1,31 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "sky_soil",
+  "layout": "block",
+  "description": "Sky Soil: sandy beige-brown earth of the floating isles.",
+  "palette": {
+    "base": "#B39A72",
+    "light": "#CDB892",
+    "dark": "#8C7452"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "plain",
+      "seed": 2
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "colors": [
+        "light",
+        "dark"
+      ],
+      "density": 0.3,
+      "seed": 7
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:charged_stormslate",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:charged_stormslate.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:charged_stormslate",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#5C8FE0",
+      "minecraft:sound": {
+        "sound": "deepslate"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "stone"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:light_emission": 3,
+      "minecraft:loot": "loot_tables/shsky/blocks/charged_stormslate.json"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "goldwood_leaves",
+  "layout": "block",
+  "description": "Goldwood Leaves: gold-yellow leaves with gaps (alpha-tested).",
+  "palette": {
+    "leaf": "#E2B93B",
+    "light": "#F5DC6E",
+    "dark": "#B88A22"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "leaf",
+      "kind": "fur",
+      "seed": 9
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "colors": [
+        "light",
+        "dark"
+      ],
+      "density": 0.3,
+      "seed": 10
+    },
+    {
+      "op": "noise",
+      "target": "block",
+      "colors": [
+        "transparent"
+      ],
+      "density": 0.14,
+      "seed": 12
+    }
+  ]
+}

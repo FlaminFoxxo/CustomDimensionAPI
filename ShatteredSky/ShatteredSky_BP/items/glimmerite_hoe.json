@@ -1,0 +1,61 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:glimmerite_hoe",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:glimmerite_hoe",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 1800
+      },
+      "minecraft:damage": 1,
+      "minecraft:enchantable": {
+        "slot": "hoe",
+        "value": 12
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "shsky:refined_glimmerite"
+            ],
+            "repair_amount": "q.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_hoe",
+          "minecraft:diamond_tier",
+          "shsky:attuned_aurium",
+          "shsky:attuned_glimmerite",
+          "shsky:tier_glimmerite",
+          "minecraft:transformable_items"
+        ]
+      },
+      "shsky:tool": {
+        "tier": "glimmerite",
+        "kind": "hoe"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "q.any_tag('minecraft:is_hoe_item_destructible')"
+            },
+            "speed": 9
+          }
+        ]
+      }
+    }
+  }
+}

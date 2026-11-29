@@ -1,0 +1,46 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:rotsteel_ore",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:rotsteel_ore.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.5
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:rotsteel_ore",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#6F7F4E",
+      "minecraft:sound": {
+        "sound": "stone"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "stone"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "shsky:ore": {
+        "drop": "shsky:raw_rotsteel",
+        "xp": [
+          0,
+          0
+        ],
+        "fortune": true,
+        "loot_table": "shsky/blocks/rotsteel_ore",
+        "hint": "shsky.hint.attuned_aurium"
+      },
+      "minecraft:loot": "loot_tables/shsky/blocks/rotsteel_ore.json"
+    }
+  }
+}

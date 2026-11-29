@@ -1,0 +1,46 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "shsky:end_stone_sky_fragment_ore",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.shsky:end_stone_sky_fragment_ore.name",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 9
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "shsky:end_stone_sky_fragment_ore",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#DCD8A2",
+      "minecraft:sound": {
+        "sound": "stone"
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible",
+        "stone"
+      ],
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "shsky:ore": {
+        "drop": "shsky:sky_fragment",
+        "xp": [
+          3,
+          7
+        ],
+        "fortune": true,
+        "loot_table": "shsky/blocks/end_stone_sky_fragment_ore",
+        "hint": "shsky.hint.iron_pickaxe"
+      },
+      "minecraft:loot": "loot_tables/shsky/blocks/end_stone_sky_fragment_ore.json"
+    }
+  }
+}

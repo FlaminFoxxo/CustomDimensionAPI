@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "chiseled_sunstone",
+  "layout": "block",
+  "description": "Chiseled Sunstone: a sun disc with rays carved into a framed sandstone-gold block.",
+  "palette": {
+    "base": "#E2C98A",
+    "carve": "#B8924A",
+    "gold": "#FFD45A",
+    "hot": "#FFF4CC"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base",
+      "kind": "stone",
+      "seed": 14
+    },
+    {
+      "op": "bevel",
+      "target": "block",
+      "color": "base",
+      "light": "base~2",
+      "dark": "carve",
+      "depth": 1
+    },
+    {
+      "op": "pixels",
+      "target": "block",
+      "legend": {
+        "c": "carve",
+        "g": "gold",
+        "h": "hot"
+      },
+      "rows": [
+        "................",
+        "................",
+        ".......g........",
+        "...g...g...g....",
+        "....g.ccc.g.....",
+        ".....cgggc......",
+        "....cgghggc.....",
+        ".gggcghhhgcggg..",
+        "....cgghggc.....",
+        ".....cgggc......",
+        "....g.ccc.g.....",
+        "...g...g...g....",
+        ".......g........",
+        "................",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

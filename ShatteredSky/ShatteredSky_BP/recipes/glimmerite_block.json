@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:glimmerite_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:glimmerite_shard"
+      }
+    },
+    "result": {
+      "item": "shsky:glimmerite_block",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:glimmerite_shard"
+      }
+    ]
+  }
+}

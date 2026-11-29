@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:voidstone_brick_slab_from_voidstone_stonecut"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:voidstone",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:voidstone_brick_slab",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "shsky:voidstone"
+      }
+    ]
+  }
+}

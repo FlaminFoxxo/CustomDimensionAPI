@@ -1,0 +1,61 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "shsky:glimmerite_axe",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "shsky:glimmerite_axe",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 1800
+      },
+      "minecraft:damage": 7,
+      "minecraft:enchantable": {
+        "slot": "axe",
+        "value": 12
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "shsky:refined_glimmerite"
+            ],
+            "repair_amount": "q.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_axe",
+          "minecraft:diamond_tier",
+          "shsky:attuned_aurium",
+          "shsky:attuned_glimmerite",
+          "shsky:tier_glimmerite",
+          "minecraft:transformable_items"
+        ]
+      },
+      "shsky:tool": {
+        "tier": "glimmerite",
+        "kind": "axe"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "q.any_tag('minecraft:is_axe_item_destructible')"
+            },
+            "speed": 9
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:rotsteel_block_from_rotsteel_ingot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:rotsteel_ingot"
+      }
+    },
+    "result": {
+      "item": "shsky:rotsteel_block",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:rotsteel_ingot"
+      }
+    ]
+  }
+}

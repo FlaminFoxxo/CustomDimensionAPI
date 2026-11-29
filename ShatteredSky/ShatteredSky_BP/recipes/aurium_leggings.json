@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "shsky:aurium_leggings"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "X X",
+      "X X"
+    ],
+    "key": {
+      "X": {
+        "item": "shsky:aurium_ingot"
+      }
+    },
+    "result": {
+      "item": "shsky:aurium_leggings",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:aurium_ingot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "shsky:smelt_goldwood_log"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "shsky:goldwood_log",
+    "output": "minecraft:charcoal"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky storage",
+  "description": "Storage block: the material in a raised double frame with a centre diamond.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "base": "#E3C25A",
+      "accent": "#8FC8F0"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "id": "base",
+        "target": "block",
+        "color": "base",
+        "kind": "metal",
+        "seed": 6
+      },
+      {
+        "op": "bevel",
+        "target": "block",
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "color": "base",
+        "light": "base~2",
+        "dark": "base~-2",
+        "depth": 2
+      },
+      {
+        "op": "pixels",
+        "target": "block",
+        "legend": {
+          "o": "base~-2",
+          "a": "accent",
+          "h": "base~2"
+        },
+        "rows": [
+          "................",
+          "................",
+          "................",
+          "................",
+          "................",
+          ".......oo.......",
+          "......ohao......",
+          ".....ohaaao.....",
+          ".....oaaaao.....",
+          "......oaao......",
+          ".......oo.......",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "aurium-block": {
+      "palette": {
+        "base": "#E3C25A",
+        "accent": "#8FC8F0"
+      }
+    },
+    "rotsteel-block": {
+      "palette": {
+        "base": "#6F7F4E",
+        "accent": "#9B45B8"
+      }
+    },
+    "stormglass-block": {
+      "palette": {
+        "base": "#4F8CFF",
+        "accent": "#F2F7FF"
+      },
+      "patch": [
+        {
+          "do": "update",
+          "id": "base",
+          "set": {
+            "kind": "glow"
+          }
+        }
+      ]
+    },
+    "glimmerite-block": {
+      "palette": {
+        "base": "#3FE0D0",
+        "accent": "#7A3FD0"
+      },
+      "patch": [
+        {
+          "do": "update",
+          "id": "base",
+          "set": {
+            "kind": "glow"
+          }
+        }
+      ]
+    },
+    "voidglass-block": {
+      "palette": {
+        "base": "#2A2442",
+        "accent": "#FFFFFF"
+      },
+      "patch": [
+        {
+          "do": "update",
+          "id": "base",
+          "set": {
+            "kind": "plain"
+          }
+        }
+      ]
+    }
+  }
+}

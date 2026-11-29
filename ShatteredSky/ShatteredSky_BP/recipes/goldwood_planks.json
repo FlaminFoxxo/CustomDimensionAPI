@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:goldwood_planks"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:goldwood_log",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:goldwood_planks",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "shsky:goldwood_log"
+      }
+    ]
+  }
+}

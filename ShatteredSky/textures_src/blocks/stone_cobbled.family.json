@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "kind": "family",
+  "name": "Shattered Sky stone_cobbled",
+  "description": "Broken realm stone: rounded cobbles with dark cracks and lit tops.",
+  "base": {
+    "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+    "version": 1,
+    "layout": "block",
+    "palette": {
+      "base": "#CFC8B8"
+    },
+    "layers": [
+      {
+        "op": "material",
+        "target": "block",
+        "color": "base~-1",
+        "kind": "stone",
+        "seed": 5
+      },
+      {
+        "op": "pixels",
+        "target": "block",
+        "legend": {
+          "c": "base~-3",
+          "h": "base~1"
+        },
+        "rows": [
+          "c.....cc......c.",
+          ".h...c..ch....c.",
+          "..cccc...cccccc.",
+          "cc...h.c.....hcc",
+          ".....c.ch......c",
+          "..h..c..cccccccc",
+          "cccccc.....h.c..",
+          "....h.cc.....c..",
+          "......c.cccccc..",
+          ".h....c.c.h..ccc",
+          "cccccccc......c.",
+          "...c..h.cc....c.",
+          "...c......cccccc",
+          "ccccc.h...c.....",
+          "....c.....c..h..",
+          "....cccccccc...."
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "cobbled-skystone": {
+      "palette": {
+        "base": "#CFC8B8"
+      }
+    },
+    "cobbled-umbral-stone": {
+      "palette": {
+        "base": "#3B4A53"
+      }
+    }
+  }
+}

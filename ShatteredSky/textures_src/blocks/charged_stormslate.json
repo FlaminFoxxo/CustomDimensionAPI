@@ -1,0 +1,86 @@
+{
+  "$schema": "https://www.texel.dev.br/schema/skinspec.v1.json",
+  "version": 1,
+  "name": "charged_stormslate",
+  "layout": "block",
+  "description": "Charged Stormslate: storm slate split by electric cracks that pulse (4 frames).",
+  "palette": {
+    "base": "#4A5268",
+    "spark": "#7FB8FF",
+    "core": "#F2F7FF"
+  },
+  "layers": [
+    {
+      "op": "material",
+      "target": "block",
+      "color": "base~-1",
+      "kind": "stone",
+      "seed": 7
+    },
+    {
+      "op": "pixels",
+      "id": "cracks",
+      "target": "block",
+      "legend": {
+        "e": "spark",
+        "c": "core"
+      },
+      "rows": [
+        "e.......e.......",
+        ".e.....e.......e",
+        "..ee..c.......e.",
+        "....ee.......e..",
+        "....e.......c...",
+        "...e.......e....",
+        "..e.....eee.....",
+        "ec.....e...e....",
+        "......e.....ee..",
+        ".....e........ec",
+        "....c...........",
+        "...e.......ee...",
+        "..e.......c..e..",
+        ".e.......e....e.",
+        "e.......e......e",
+        ".......e........"
+      ]
+    }
+  ],
+  "animation": {
+    "frametime": 5,
+    "frames": [
+      {},
+      {
+        "patch": [
+          {
+            "do": "palette",
+            "set": {
+              "spark": "#A9D0FF",
+              "core": "#FFFFFF"
+            }
+          }
+        ]
+      },
+      {
+        "patch": [
+          {
+            "do": "palette",
+            "set": {
+              "spark": "#5C8FE0"
+            }
+          }
+        ]
+      },
+      {
+        "patch": [
+          {
+            "do": "palette",
+            "set": {
+              "spark": "#3F6FC0",
+              "core": "#A9C8FF"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

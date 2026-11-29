@@ -1,0 +1,26 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "shsky:glimmerite_brick_wall_from_glimmerite_bricks_stonecut"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "shsky:glimmerite_bricks",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "shsky:glimmerite_brick_wall",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "shsky:glimmerite_bricks"
+      }
+    ]
+  }
+}
