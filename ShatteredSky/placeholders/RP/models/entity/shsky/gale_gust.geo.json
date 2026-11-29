@@ -4,8 +4,8 @@
     {
       "description": {
         "identifier": "geometry.shsky.gale_gust",
-        "texture_width": 64,
-        "texture_height": 64,
+        "texture_width": 128,
+        "texture_height": 128,
         "visible_bounds_width": 1,
         "visible_bounds_height": 1,
         "visible_bounds_offset": [
@@ -50,8 +50,8 @@
                     0
                   ],
                   "uv_size": [
-                    4,
-                    4
+                    10,
+                    10
                   ]
                 },
                 "south": {
@@ -60,8 +60,8 @@
                     0
                   ],
                   "uv_size": [
-                    4,
-                    4
+                    10,
+                    10
                   ]
                 },
                 "east": {
@@ -70,8 +70,8 @@
                     0
                   ],
                   "uv_size": [
-                    4,
-                    4
+                    10,
+                    10
                   ]
                 },
                 "west": {
@@ -80,8 +80,8 @@
                     0
                   ],
                   "uv_size": [
-                    4,
-                    4
+                    10,
+                    10
                   ]
                 },
                 "up": {
@@ -90,8 +90,8 @@
                     0
                   ],
                   "uv_size": [
-                    4,
-                    4
+                    10,
+                    10
                   ]
                 },
                 "down": {
@@ -100,8 +100,8 @@
                     0
                   ],
                   "uv_size": [
-                    4,
-                    4
+                    10,
+                    10
                   ]
                 }
               }

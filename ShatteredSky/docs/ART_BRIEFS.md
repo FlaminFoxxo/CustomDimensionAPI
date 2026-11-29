@@ -35,7 +35,6 @@ and keep this brief as the target. Mob, boss and model briefs are added with the
 | `sky_soil` | block | Sky Soil: sandy beige-brown earth of the floating isles. | base `#B39A72`, light `#CDB892`, dark `#8C7452` |
 | `skybloom` | plant | Skybloom: a pale-gold star-shaped flower on a slim stem. | petal `#F6E7A8`, core `#FFFFFF`, stem `#7DBE6A`, dark `#5E9E50` |
 | `skygrass` | block_bottom_top | Skygrass: pale gold-green meadow grass over Sky Soil; the side shows a ragged grass fringe. | grass `#C3D27A`, grassLight `#E2E89C`, grassDark `#98AC52`, soil `#B39A72`, soilLight `#CDB892`, soilDark `#8C7452` |
-| `skyshards_portal` | block | Skyshards Portal: a swirl of sky blue and Lumenari gold (4 frames). | sky `#8FC8F0`, light `#DDF2FF`, gold `#F3DFA2` |
 | `starstone` | block | Starstone: Voidstone shot through with glowing white star specks. | base `#1D1828`, star `#FFFFFF`, glow `#C9C4FF` |
 | `skystone_bricks` | block | Running-bond bricks: lit top rows, shadowed bottoms, mortar a few steps darker. | base `#CFC8B8` |
 | `umbral_bricks` | block | Running-bond bricks: lit top rows, shadowed bottoms, mortar a few steps darker. | base `#3B4A53` |

@@ -28,6 +28,7 @@ Most files are **generated**; edit the source, not the output:
 | `textures_src/**/*.json` (Texel 0.9.2 specs and families) | `tools/build_textures.py` | Every block, item and armor PNG, `flipbook_textures.json`, `docs/ART_BRIEFS.md` |
 | Tables in `tools/gen_content.py` | `tools/gen_content.py` | Blocks, items, recipes, block loot tables, features and feature rules, item catalog, `en_US.lang`, texture atlases, block geometries, armor attachables, `scripts/data/content.js` |
 | `tools/content_skyshards.py`, `tools/entities.py` (called by `gen_content.py`) | `tools/gen_content.py` | Skyshards blocks, items, recipes, biome, fogs, music, chest loot; every entity (BP + RP), spawn rules, mob loot, render controllers, spawn eggs |
+| `tools/make_portal_texture.py` | itself | The animated Skyshards portal swirl (`textures_src/blocks/skyshards_portal.png` + flipbook), which `build_textures.py` then copies like any hand-made texture |
 | `tools/placeholders.py` | `tools/placeholders.py` | Stand-in models, animations and textures in `placeholders/RP/` for any model the Blockbench session hasn't delivered yet ([`docs/MODEL_BRIEFS.md`](docs/MODEL_BRIEFS.md)). `package.py` adds a stand-in only when the real file is missing |
 | `ShatteredSky_BP/scripts/**` (except `data/`), manifests, `dimensions/` | hand-written | — |
 

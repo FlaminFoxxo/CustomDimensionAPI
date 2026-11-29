@@ -7,14 +7,16 @@ placeholder into the built .mcaddon only when the real file (made in Blockbench)
 models replace stand-ins automatically and the two never conflict in git.
 
 Each stand-in uses the exact geometry identifier, the required bone names, every listed animation and the
-texture path from the brief: coloured boxes on a small palette texture, with glow pixels semi-transparent
-(entity_emissive_alpha) where the brief asks for glow.
+texture path from the brief: shaded, speckled colour cells (one per colour, faces sized per cube, eyes on the
+head's front), with glow parts semi-transparent (entity_emissive_alpha) where the brief asks for glow.
 """
 
 from __future__ import annotations
 
 import json
+import random
 import shutil
+import zlib
 import sys
 from pathlib import Path
 
@@ -23,8 +25,8 @@ from pngkit import Canvas, hex_color  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "placeholders" / "RP"
-CELL = 4  # px per colour cell in the placeholder texture
-TEX = 64
+CELL = 16  # px per colour cell in the placeholder texture
+TEX = 128
 
 # bone: (parent, pivot, [cubes as (origin, size)], colour, glow)
 Bone = tuple
@@ -160,25 +162,71 @@ BLOCK_MODELS: dict[str, dict[str, list]] = {
 }
 
 
-def face_uv(cell: tuple[int, int]) -> dict:
-    u, v = cell
-    uv = {"uv": [u, v], "uv_size": [CELL, CELL]}
-    return {f: dict(uv) for f in ("north", "south", "east", "west", "up", "down")}
+FACE_BONES = {"skywhale": "head", "shardling": "head", "stormhawk": "head", "sunmoth": "head", "gale_wisp": "core"}
+FACE_DIMS = {"north": (0, 1), "south": (0, 1), "east": (2, 1), "west": (2, 1), "up": (0, 2), "down": (0, 2)}
+
+
+def cell_origin(idx: int) -> tuple[int, int]:
+    per_row = TEX // CELL
+    return (idx % per_row) * CELL, (idx // per_row) * CELL
+
+
+def cube_uv(size: list, cell: tuple[int, int], face_cell: tuple[int, int] | None) -> dict:
+    """Per-face UVs: each face samples its colour cell at roughly one texel per model unit (up to the
+    16 px cell), so small mobs look like vanilla-density pixel art and big ones stay textured. The
+    front (north) face of a face bone uses the whole face cell, which has eyes painted on."""
+    out = {}
+    for face, (a, b) in FACE_DIMS.items():
+        if face == "north" and face_cell:
+            out[face] = {"uv": list(face_cell), "uv_size": [CELL, CELL]}
+            continue
+        w = max(1, min(CELL, round(abs(size[a]))))
+        h = max(1, min(CELL, round(abs(size[b]))))
+        out[face] = {"uv": list(cell), "uv_size": [w, h]}
+    return out
+
+
+def paint_cell(canvas: Canvas, origin: tuple[int, int], rgb: tuple[int, int, int], alpha: int, seed: int,
+               face: bool = False) -> None:
+    """Fills a cell with a lit-from-above gradient, speckle noise and a darker lower rim; face cells add eyes."""
+    rng = random.Random(seed)
+    ox, oy = origin
+    for y in range(CELL):
+        for x in range(CELL):
+            light = 14 - y * 2                       # brighter at the top
+            n = rng.choice((0, 0, 0, 6, -6, 12, -12, -20))
+            if y >= CELL - 2:
+                n -= 16                              # underside rim
+            px = tuple(max(0, min(255, c + light + n)) for c in rgb)
+            canvas.set(ox + x, oy + y, px + (alpha,))
+    if face:
+        for ex in (4, 10):                           # two 2x2 eyes with a highlight
+            for dx in range(2):
+                for dy in range(2):
+                    canvas.set(ox + ex + dx, oy + 6 + dy, (24, 26, 36, 255))
+            canvas.set(ox + ex, oy + 6, (235, 245, 255, 255))
 
 
 def build_entity(name: str, spec: dict) -> None:
-    colors: list[tuple[str, bool]] = []
+    keys: list[tuple[str, bool, bool]] = []          # (colour, glow, is_face_cell)
+    face_bone = FACE_BONES.get(name)
+
+    def key_index(key: tuple[str, bool, bool]) -> int:
+        if key not in keys:
+            keys.append(key)
+        return keys.index(key)
+
     bones_json = []
     for bone, (parent, pivot, cubes, color, glow) in spec["bones"].items():
-        if (color, glow) not in colors:
-            colors.append((color, glow))
-        idx = colors.index((color, glow))
-        cell = ((idx % (TEX // CELL)) * CELL, (idx // (TEX // CELL)) * CELL)
+        cell = cell_origin(key_index((color, glow, False)))
+        face_cell = cell_origin(key_index((color, glow, True))) if bone == face_bone else None
         b = {"name": bone, "pivot": pivot}
         if parent:
             b["parent"] = parent
         if cubes:
-            b["cubes"] = [{"origin": o, "size": s, "uv": face_uv(cell)} for o, s in cubes]
+            # Only the first cube of a face bone gets the eyes.
+            b["cubes"] = [{"origin": o, "size": sz, "uv": cube_uv(sz, cell, face_cell if i == 0 else None)}
+                          for i, (o, sz) in enumerate(cubes)]
         if bone == "body" and spec.get("locators"):
             b["locators"] = spec["locators"]
         bones_json.append(b)
@@ -190,14 +238,10 @@ def build_entity(name: str, spec: dict) -> None:
     write(OUT / "models" / "entity" / "shsky" / f"{name}.geo.json", geo)
     for tex_name, remap in [(name, {}), *spec.get("variants", {}).items()]:
         canvas = Canvas(TEX, TEX, (0, 0, 0, 0))
-        for idx, (color, glow) in enumerate(colors):
-            cx, cy = (idx % (TEX // CELL)) * CELL, (idx // (TEX // CELL)) * CELL
+        for idx, (color, glow, is_face) in enumerate(keys):
             alpha = 100 if glow else spec.get("alpha", 255)
-            base = hex_color(remap.get(color, color), alpha)
-            for y in range(CELL):
-                for x in range(CELL):
-                    shade = 12 if (x + y) % 3 == 0 else (-10 if (x * y) % 4 == 1 else 0)
-                    canvas.set(cx + x, cy + y, tuple(max(0, min(255, c + shade)) for c in base[:3]) + (base[3],))
+            rgb = hex_color(remap.get(color, color), alpha)[:3]
+            paint_cell(canvas, cell_origin(idx), rgb, alpha, seed=zlib.crc32(f"{name}{color}".encode()), face=is_face)
         canvas.save(OUT / "textures" / "entity" / "shsky" / f"{tex_name}.png")
     if spec["anims"]:
         animations = {}
