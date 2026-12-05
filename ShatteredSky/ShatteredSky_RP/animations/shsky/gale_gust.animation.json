@@ -1,0 +1,15 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.shsky.gale_gust.spin": {
+			"loop": true,
+			"animation_length": 0.4,
+			"bones": {
+				"swirl": {
+					"rotation": ["math.sin(q.anim_time*900)*8", "q.anim_time*-900", "math.cos(q.anim_time*900)*8"],
+					"scale": "1+math.sin(q.anim_time*1800)*0.05"
+				}
+			}
+		}
+	}
+}
