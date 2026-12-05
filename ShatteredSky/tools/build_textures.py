@@ -79,7 +79,8 @@ def main(argv: list[str]) -> int:
             if dest.exists():
                 shutil.rmtree(dest)
             dest.mkdir(parents=True)
-        for source in sorted(src_dir.glob("*.json")):
+        # Specs only: <name>.png.flipbook.json files are settings for hand-made strips, handled below.
+        for source in sorted(f for f in src_dir.glob("*.json") if not f.name.endswith(".flipbook.json")):
             doc = json.loads(source.read_text())
             is_family = doc.get("kind") == "family"
             with tempfile.TemporaryDirectory() as tmp:

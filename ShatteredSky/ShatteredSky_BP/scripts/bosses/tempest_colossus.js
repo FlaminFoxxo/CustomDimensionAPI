@@ -466,7 +466,8 @@ function loop() {
       setShield(boss, false);
       f.staggerUntil = now() + CONFIG.staggerTicks;
       boss.teleport(STAGGER_SPOT);
-      boss.playAnimation("animation.shsky.tempest_colossus.stagger");
+      // The stagger animation loops, so stop it when the stagger ends.
+      boss.playAnimation("animation.shsky.tempest_colossus.stagger", { stopExpression: `q.anim_time >= ${CONFIG.staggerTicks / 20}`, blendOutTime: 0.3 });
       f.dim.playSound("random.anvil_land", CENTER, { volume: 1.5, pitch: 0.5 });
       announce(partyPlayers(), "shsky.boss.tempest.shield_down");
     } else if (!f.shielded && now() > f.staggerUntil) {
@@ -480,7 +481,7 @@ function loop() {
     }
   }
 
-  if (f.busy || now() < f.nextAttackTick) return;
+  if (f.busy || now() < f.nextAttackTick || now() < f.staggerUntil) return; // no attacks while staggered
   const gap = CONFIG.attackGap[f.enraged ? 2 : f.phase === 2 ? 1 : 0];
   f.nextAttackTick = now() + gap;
   /** @type {(() => void)[]} */
