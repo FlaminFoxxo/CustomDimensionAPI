@@ -1,0 +1,134 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.shsky.stormhawk.fly": {
+			"loop": true,
+			"animation_length": 0.6,
+			"bones": {
+				"wing_left": {
+					"rotation": [0, 0, "math.sin(q.anim_time*600)*38"]
+				},
+				"wing_left_tip": {
+					"rotation": [0, 0, "math.sin(q.anim_time*600-50)*24"]
+				},
+				"wing_right": {
+					"rotation": [0, 0, "math.sin(q.anim_time*600)*-38"]
+				},
+				"wing_right_tip": {
+					"rotation": [0, 0, "math.sin(q.anim_time*600-50)*-24"]
+				},
+				"body": {
+					"position": [0, "math.sin(q.anim_time*600+180)*0.6", 0]
+				},
+				"tail": {
+					"rotation": ["math.sin(q.anim_time*600)*4", 0, 0]
+				},
+				"leg_left": {
+					"rotation": [55, 0, 0]
+				},
+				"leg_right": {
+					"rotation": [55, 0, 0]
+				}
+			}
+		},
+		"animation.shsky.stormhawk.glide": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"body": {
+					"rotation": [0, 0, "math.sin(q.anim_time*180)*6"],
+					"position": [0, "math.sin(q.anim_time*180+90)*0.4", 0]
+				},
+				"wing_left": {
+					"rotation": [0, 0, "-6+math.sin(q.anim_time*360)*2"]
+				},
+				"wing_right": {
+					"rotation": [0, 0, "6-math.sin(q.anim_time*360)*2"]
+				},
+				"wing_left_tip": {
+					"rotation": [0, 0, "4+math.sin(q.anim_time*360-40)*2"]
+				},
+				"wing_right_tip": {
+					"rotation": [0, 0, "-4-math.sin(q.anim_time*360-40)*2"]
+				},
+				"tail": {
+					"rotation": [0, "math.sin(q.anim_time*180)*-8", 0]
+				},
+				"leg_left": {
+					"rotation": [55, 0, 0]
+				},
+				"leg_right": {
+					"rotation": [55, 0, 0]
+				}
+			}
+		},
+		"animation.shsky.stormhawk.dive": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"wing_left": {
+					"rotation": [0, -78, -8]
+				},
+				"wing_left_tip": {
+					"rotation": [0, 12, 0]
+				},
+				"wing_right": {
+					"rotation": [0, 78, 8]
+				},
+				"wing_right_tip": {
+					"rotation": [0, -12, 0]
+				},
+				"body": {
+					"rotation": [35, 0, "math.sin(q.anim_time*720)*2"]
+				},
+				"head": {
+					"rotation": [-25, 0, 0]
+				},
+				"tail": {
+					"rotation": [-8, 0, 0]
+				},
+				"leg_left": {
+					"rotation": [70, 0, 0]
+				},
+				"leg_right": {
+					"rotation": [70, 0, 0]
+				}
+			}
+		},
+		"animation.shsky.stormhawk.perch": {
+			"loop": true,
+			"animation_length": 3,
+			"bones": {
+				"wing_left": {
+					"rotation": [0, -78, -8]
+				},
+				"wing_left_tip": {
+					"rotation": [0, 12, 0]
+				},
+				"wing_right": {
+					"rotation": [0, 78, 8]
+				},
+				"wing_right_tip": {
+					"rotation": [0, -12, 0]
+				},
+				"head": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, 35, 0],
+						"1.2": [0, 35, 0],
+						"1.6": [0, -30, 0],
+						"2.4": [0, -30, 0],
+						"2.8": [5, 0, 0],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"tail": {
+					"rotation": ["-10+math.sin(q.anim_time*120)*3", 0, 0]
+				},
+				"body": {
+					"rotation": [-8, 0, 0]
+				}
+			}
+		}
+	}
+}
