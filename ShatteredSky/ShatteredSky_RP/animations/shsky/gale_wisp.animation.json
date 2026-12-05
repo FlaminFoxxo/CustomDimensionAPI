@@ -1,0 +1,87 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.shsky.gale_wisp.float": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"core": {
+					"position": [0, "math.sin(q.anim_time*180)*0.6", 0],
+					"scale": "1+math.sin(q.anim_time*360)*0.06"
+				},
+				"swirl_1": {
+					"rotation": [0, "q.anim_time*180", 0],
+					"position": [0, "math.sin(q.anim_time*180-30)*0.5", 0]
+				},
+				"swirl_2": {
+					"rotation": [0, "q.anim_time*-360", 0],
+					"position": [0, "math.sin(q.anim_time*180-60)*0.5", 0]
+				},
+				"swirl_3": {
+					"rotation": [0, "q.anim_time*540", 0],
+					"position": [0, "math.sin(q.anim_time*180-90)*0.5", 0]
+				},
+				"tail": {
+					"rotation": ["math.sin(q.anim_time*180)*12", "math.sin(q.anim_time*360)*10", 0]
+				}
+			}
+		},
+		"animation.shsky.gale_wisp.attack": {
+			"animation_length": 0.5,
+			"bones": {
+				"core": {
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.2": [0.7, 0.7, 0.7],
+						"0.3": [1.4, 1.4, 1.4],
+						"0.5": [1, 1, 1]
+					}
+				},
+				"swirl_1": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, 360, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.2": [0.45, 0.8, 0.45],
+						"0.3": [1.7, 1.2, 1.7],
+						"0.5": [1, 1, 1]
+					}
+				},
+				"swirl_2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, -360, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.2": [0.4, 0.8, 0.4],
+						"0.3": [1.8, 1.2, 1.8],
+						"0.5": [1, 1, 1]
+					}
+				},
+				"swirl_3": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, 360, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.2": [0.5, 0.8, 0.5],
+						"0.3": [1.6, 1.2, 1.6],
+						"0.5": [1, 1, 1]
+					}
+				},
+				"tail": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.2": [-25, 0, 0],
+						"0.3": [30, 0, 0],
+						"0.5": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}
