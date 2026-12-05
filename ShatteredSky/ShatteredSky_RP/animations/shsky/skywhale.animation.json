@@ -1,0 +1,95 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.shsky.skywhale.swim": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"body": {
+					"rotation": ["math.sin(q.anim_time*90)*2", 0, "math.sin(q.anim_time*90+90)*1.5"],
+					"position": [0, "math.sin(q.anim_time*90)*1.5", 0]
+				},
+				"head": {
+					"rotation": ["math.sin(q.anim_time*90-60)*-2.5", 0, 0]
+				},
+				"jaw": {
+					"rotation": ["math.max(0, math.sin(q.anim_time*90-90))*4", 0, 0]
+				},
+				"tail_base": {
+					"rotation": ["math.sin(q.anim_time*90-60)*7", 0, 0]
+				},
+				"tail_mid": {
+					"rotation": ["math.sin(q.anim_time*90-120)*9", 0, 0]
+				},
+				"tail_fluke": {
+					"rotation": ["math.sin(q.anim_time*90-180)*14", 0, 0]
+				},
+				"fin_left": {
+					"rotation": ["math.sin(q.anim_time*90+90)*8", "math.sin(q.anim_time*90)*6", "math.sin(q.anim_time*90)*14"]
+				},
+				"fin_right": {
+					"rotation": ["math.sin(q.anim_time*90+90)*8", "math.sin(q.anim_time*90)*-6", "math.sin(q.anim_time*90)*-14"]
+				}
+			}
+		},
+		"animation.shsky.skywhale.idle": {
+			"loop": true,
+			"animation_length": 6,
+			"bones": {
+				"body": {
+					"rotation": ["math.sin(q.anim_time*60)*1", 0, "math.sin(q.anim_time*60+90)*1.5"],
+					"position": [0, "math.sin(q.anim_time*60)*1.2", 0]
+				},
+				"head": {
+					"rotation": ["math.sin(q.anim_time*60-60)*-1", 0, 0]
+				},
+				"tail_base": {
+					"rotation": ["math.sin(q.anim_time*60-60)*3", 0, 0]
+				},
+				"tail_mid": {
+					"rotation": ["math.sin(q.anim_time*60-120)*4", 0, 0]
+				},
+				"tail_fluke": {
+					"rotation": ["math.sin(q.anim_time*60-180)*6", 0, 0]
+				},
+				"fin_left": {
+					"rotation": [0, 0, "math.sin(q.anim_time*60)*5"]
+				},
+				"fin_right": {
+					"rotation": [0, 0, "math.sin(q.anim_time*60)*-5"]
+				}
+			}
+		},
+		"animation.shsky.skywhale.bump": {
+			"animation_length": 0.6,
+			"bones": {
+				"head": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.15": [8, 0, 0],
+						"0.3": [-4, 0, 0],
+						"0.45": [2, 0, 0],
+						"0.6": [0, 0, 0]
+					}
+				},
+				"jaw": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.15": [0, 0, 0],
+						"0.3": [10, 0, 0],
+						"0.5": [0, 0, 0],
+						"0.6": [0, 0, 0]
+					}
+				},
+				"tail_fluke": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.2": [-10, 0, 0],
+						"0.4": [6, 0, 0],
+						"0.6": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}
