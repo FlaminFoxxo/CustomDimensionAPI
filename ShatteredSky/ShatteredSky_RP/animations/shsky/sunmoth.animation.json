@@ -1,0 +1,27 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.shsky.sunmoth.flutter": {
+			"loop": true,
+			"animation_length": 0.25,
+			"bones": {
+				"wing_left_upper": {
+					"rotation": [0, 0, "math.sin(q.anim_time*1440)*55"]
+				},
+				"wing_left_lower": {
+					"rotation": [0, 0, "math.sin(q.anim_time*1440-25)*48"]
+				},
+				"wing_right_upper": {
+					"rotation": [0, 0, "math.sin(q.anim_time*1440)*-55"]
+				},
+				"wing_right_lower": {
+					"rotation": [0, 0, "math.sin(q.anim_time*1440-25)*-48"]
+				},
+				"body": {
+					"rotation": ["math.sin(q.anim_time*1440+90)*3", 0, 0],
+					"position": [0, "math.sin(q.anim_time*1440+180)*0.3", 0]
+				}
+			}
+		}
+	}
+}
